@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""info.json (sons da historia) + voz.wav -> mix.wav   Tudo sintetizado aqui: sem amostra de terceiros.
+  som.py [--musica trilha.mp3] [--sem-musica]"""
+import argparse, json, os, subprocess, wave, numpy as np
+a = argparse.ArgumentParser(); a.add_argument('--musica'); a.add_argument('--sem-musica', action='store_true'); a.add_argument('--clima', default='misterio', choices=['misterio', 'alegre', 'tenso']); a = a.parse_args()
+R = 48000; D = json.load(open('tempos.json'))['duracao']; N = int(D * R); info = json.load(open('info.json')); rng = np.random.default_rng(4)
+db = lambda x: 10 ** (x / 20); tt = lambda d: np.arange(int(d * R)) / R
+def le(f):
+    b = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', str(R), '-'], capture_output=True, check=True).stdout; x = np.frombuffer(b, np.float32).astype(float); return np.pad(x, (0, max(0, N - len(x))))[:N]
+def filtro(x, lo=0, hi=R / 2):
+    X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / R); g = 1 / (1 + (f / hi) ** 6)
+    if lo: g *= 1 / (1 + (lo / np.maximum(f, 1)) ** 6)
+    return np.fft.irfft(X * g, len(x))
+ru = lambda d: rng.standard_normal(int(d * R)); norm = lambda x: x / (np.abs(x).max() + 1e-9)
+def tom(fs, d, q, ks=(1,), am=(1,)): t = tt(d); return sum(A * np.sin(2 * np.pi * fs * k * t) for k, A in zip(ks, am)) * np.exp(-q * t)
+def whoosh(d=.45): return norm(filtro(ru(d), 300, 2400) * np.sin(np.pi * tt(d) / d) ** 2)
+def impacto(d=.7): t = tt(d); return norm(np.sin(2 * np.pi * (48 * t + 9 * (1 - np.exp(-22 * t)))) * np.exp(-7 * t) + filtro(ru(d), 0, 900) * np.exp(-28 * t) * 2)
+def clique(d=.12): return norm(filtro(ru(d), 1200, 6000) * np.exp(-90 * tt(d)) + .7 * tom(420, d, 60))
+def sino(d=1.6): return norm(tom(1180, d, 3.4, (1, 2.01, 2.76, 5.4), (1, .6, .5, .2)))
+def ting(d=1.): return norm(tom(1760, d, 6, (1, 1.5, 2), (1, .5, .3)))
+def passo(d=.16): return norm(filtro(ru(d), 60, 520) * np.exp(-38 * tt(d)))
+def rangido(d=.8): t = tt(d); f = 260 + 90 * np.sin(2 * np.pi * 1.4 * t); return norm(filtro(np.sign(np.sin(2 * np.pi * np.cumsum(f) / R)) * (np.sin(2 * np.pi * 23 * t) > 0), 300, 2600) * np.sin(np.pi * t / d))
+def explosao(d=1.8): return norm(filtro(ru(d), 25, 700) * np.exp(-2.6 * tt(d)) + .8 * tom(42, d, 3))
+def pop(d=.1): t = tt(d); return norm(np.sin(2 * np.pi * (380 * t + 2600 * t * t)) * np.exp(-26 * t))
+def ronco(d=1.5): t = tt(d); return norm(filtro(ru(d), 70, 420) * (.5 + .5 * np.sin(2 * np.pi * 27 * t)) * np.sin(np.pi * t / d) ** 2)
+def virada(d=1.8): t = tt(d); return norm(sum(np.sin(2 * np.pi * f * t) for f in (55, 82.4, 116.5)) * np.exp(-1.8 * t) + impacto(d) * .6)
+def cadeado(d=.3): x = np.zeros(int(d * R)); [x.__setitem__(slice(i, i + len(k)), x[i:i + len(k)] + k) for i, k in ((0, clique()), (int(.12 * R), clique()))]; return norm(x)
+def vento(d=4): return norm(filtro(ru(d), 120, 700) * (.6 + .4 * np.sin(2 * np.pi * .3 * tt(d))) * np.minimum(1, np.minimum(tt(d), d - tt(d)) / .6))
+def mar(d=4): return norm(filtro(ru(d), 80, 1500) * (.35 + .65 * np.sin(np.pi * tt(d) / 3.6) ** 2) * np.minimum(1, np.minimum(tt(d), d - tt(d)) / .4))
+def grilos(d=4): t = tt(d); return norm(np.sin(2 * np.pi * 4300 * t) * (np.sin(2 * np.pi * 31 * t) > 0) * ((t % .9) < .34) * np.minimum(1, np.minimum(t, d - t) / .4))
+SONS = {k: v for k, v in list(globals().items()) if k in 'whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos'.split()}
+voz = le('voz.wav') if os.path.exists('voz.wav') else None
+quadro = int(.05 * R)
+def rms_fala(x): r = np.sqrt((x[:len(x) // quadro * quadro].reshape(-1, quadro) ** 2).mean(1)); return np.sqrt((r[r > r.max() * .1] ** 2).mean()) + 1e-9
+ref = .1
+if voz is not None: voz *= ref / rms_fala(voz)
+sfx = np.zeros(N); corta = []
+for s in info['sons']:
+    if s['som'] == 'corta-musica': corta.append((s['t'], s.get('dura', 1.5))); continue
+    if s['som'] not in SONS: raise SystemExit(f"som '{s['som']}' não existe. Há: {', '.join(SONS)}")
+    x = SONS[s['som']](**({'d': s['dura']} if 'dura' in s else {})) * db(s.get('db', 0)) * ref * 1.9; i = int(s['t'] * R)
+    if i < 0 or i >= N: raise SystemExit(f"som '{s['som']}' em {s['t']:.2f}s está fora do vídeo ({D:.2f}s)")
+    x = x[:N - i]; sfx[i:i + len(x)] += x
+if a.sem_musica: mus = np.zeros(N)
+elif a.musica: mus = le(a.musica)
+else:
+    bpm, notas = {'misterio': (92, [57, 60, 64, 60, 56, 60, 64, 60]), 'alegre': (116, [60, 64, 67, 64, 65, 69, 72, 69]), 'tenso': (104, [50, 50, 53, 50, 56, 50, 53, 49])}[a.clima]
+    mus = np.zeros(N); b = 60 / bpm / 2; hz = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def soma(x, t): i = int(t * R); mus[i:i + len(x)] += x[:max(0, N - i)]
+    for k in range(int(D / b)):
+        soma(tom(hz(notas[k % 8]), .5, 9, (1, 2, 3), (1, .35, .12)) * .5, k * b)
+        if k % 4 == 0: soma(tom(hz(notas[(k // 8 * 4) % 8] - 24), .9, 3.5, (1, 2), (1, .4)), k * b)
+        if k % 4 == 2: soma(filtro(ru(.08), 3000, 9000) * np.exp(-60 * tt(.08)) * .25, k * b)
+if np.abs(mus).max() > 0: mus *= ref * db(-13) / rms_fala(mus)
+env = np.ones(N)
+for t, d in corta: env[int(t * R):int((t + d) * R)] = 0
+k = int(.06 * R); env = np.convolve(env, np.ones(k) / k, 'same'); fim = int(.4 * R); env[-fim:] *= np.linspace(1, 0, fim); sfx[-fim:] *= np.linspace(1, 0, fim) ** .5
+mix = sfx + mus * env + (voz if voz is not None else 0)
+w = wave.open('mix.wav', 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(R); mix *= .7 / max(.7, np.abs(mix).max()); w.writeframes((mix * 32767).astype('<i2').tobytes()); w.close()
+print(f"mix.wav {D:.1f}s | {len(info['sons'])} sons | música 13 dB abaixo da voz" + ('' if voz is not None else ' | SEM VOZ'))
