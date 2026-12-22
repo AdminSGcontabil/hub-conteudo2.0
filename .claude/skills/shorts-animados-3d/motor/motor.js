@@ -1,0 +1,144 @@
+import * as T from 'three';
+import { desenhar, L, A, SOLA } from './personagens.js';
+import * as C from './cenario.js';
+
+import { lim, suave, chega, mola, entre } from './curvas.js';
+const mix = (a, b, u) => a + (b - a) * u, mix3 = (a, b, u) => a.map((v, i) => mix(v, b[i], u));
+
+const q = new URLSearchParams(location.search), W = +(q.get('w') || 720), H = Math.round(W * 16 / 9), FPS = 30;
+const tempos = await (await fetch('/tempos.json')).json();
+const { default: H0 } = await import('/historia.js');
+await document.fonts.load('60px Legenda', 'ÃÇabc');
+
+// ---------- tempo: tudo ancorado na fala ----------
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
+const tempo = {
+  duracao: tempos.duracao, frases: tempos.frases,
+  frase: n => { const f = tempos.frases[n - 1]; if (!f) throw Error(`frase ${n} não existe`); return f.ini; },
+  fim: n => tempos.frases[n - 1].fim,
+  palavra(n, p) { const w = tempos.palavras.find(w => w.frase === n && norm(w.p) === norm(p)); if (!w) throw Error(`"${p}" não está na frase ${n}`); return w.ini; },
+};
+const quando = e => typeof e === 'number' ? tempo.frase(e) : e.palavra ? tempo.palavra(e.frase, e.palavra) + (e.mais || 0) : tempo.frase(e.frase) + (e.mais || 0);
+
+// ---------- cena ----------
+const gl = new T.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, alpha: false }); gl.setSize(W, H, false);
+gl.shadowMap.enabled = true; gl.shadowMap.type = T.PCFSoftShadowMap; gl.autoClear = false;
+const cena = new T.Scene(), cam = new T.PerspectiveCamera(40, W / H, .1, 900);
+const hemi = new T.HemisphereLight(), sol = new T.DirectionalLight(); cena.add(hemi, sol, sol.target);
+sol.castShadow = true; sol.shadow.mapSize.set(2048, 2048); sol.shadow.bias = -.0006; sol.shadow.normalBias = .03;
+cena.fog = new T.Fog('#000', 10, 100);
+const mundo = await H0.mundo({ T, cena, ...C }) || {};
+
+// ---------- atores: cartões 2D ----------
+const cartoes = {}, ESC = 2.2 / A;
+const matSombra = new T.MeshBasicMaterial({ map: C.tela(128, 128, c => { const g = c.createRadialGradient(64, 64, 0, 64, 64, 64); g.addColorStop(0, '#0009'); g.addColorStop(1, '#0000'); c.fillStyle = g; c.fillRect(0, 0, 128, 128); }), transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4 });
+function cartao(chave) {
+  if (cartoes[chave]) return cartoes[chave];
+  const k = document.createElement('canvas'); k.width = L * 1.5; k.height = A * 1.5; const c = k.getContext('2d'); c.scale(1.5, 1.5);
+  const t = new T.CanvasTexture(k); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8;
+  const geo = new T.PlaneGeometry(L * ESC, A * ESC); geo.translate(0, (A / 2 - (A - SOLA)) * ESC, 0);
+  const m = new T.Mesh(geo, new T.MeshBasicMaterial({ map: t, alphaTest: .5, side: T.DoubleSide, fog: true })); m.castShadow = true;
+  m.userData.geo = C.geoRecorte(t);
+  const s = new T.Mesh(new T.PlaneGeometry(1, .7), matSombra); s.rotation.x = -Math.PI / 2; s.userData.semTinta = true;
+  cena.add(m, s); return cartoes[chave] = { m, s, c, t, chave: '' };
+}
+const arred = v => typeof v === 'number' ? Math.round(v * 60) / 60 : Array.isArray(v) ? v.map(arred) : v;
+function atores(lista, t, tom) {
+  for (const k in cartoes) cartoes[k].m.visible = cartoes[k].s.visible = false;
+  lista.forEach((a, i) => {
+    const ficha = H0.elenco[a.quem]; if (!ficha) throw Error(`"${a.quem}" não está no elenco`);
+    const k = cartao(a.quem + '#' + (a.copia || 0)), fase = i * 1.7 + a.quem.length;
+    const p = { piscar: ((t + fase) % 3.1) < .12, ...a.pose };
+    // vida: respiração e balanço em todo quadro
+    p.cabeca = (p.cabeca || 0) + Math.sin(t * 1.9 + fase) * .022; p.inclina = (p.inclina || 0) + Math.sin(t * 1.3 + fase) * .008;
+    const id = JSON.stringify(p, (_, v) => typeof v === 'function' ? v.toString() : arred(v));
+    if (id !== k.chave) { desenhar(k.c, ficha, p); k.t.needsUpdate = true; k.chave = id; }
+    k.m.visible = true; k.m.position.set(...a.pos); const e = a.escala || 1; k.m.scale.set(e, e * (1 + Math.sin(t * 2.4 + fase) * .006), e);
+    k.m.rotation.y = Math.atan2(cam.position.x - a.pos[0], cam.position.z - a.pos[2]);
+    k.m.material.color.set(a.tom || tom);
+    k.s.visible = !a.semSombra; k.s.position.set(a.pos[0], a.pos[1] + .015, a.pos[2]); k.s.scale.setScalar(e);
+  });
+}
+
+// ---------- passes: cor -> normal+profundidade -> tinta -> foco+cor final ----------
+const alvo = (o = {}) => new T.WebGLRenderTarget(W, H, { type: T.HalfFloatType, ...o });
+const rCor = alvo({ samples: 4 }), rGeo = alvo({ minFilter: T.NearestFilter, magFilter: T.NearestFilter }), rTinta = alvo();
+const matGeo = new T.ShaderMaterial({ side: T.DoubleSide, vertexShader: 'varying vec3 n;varying float z;void main(){n=normalMatrix*normal;vec4 p=modelViewMatrix*vec4(position,1.);z=-p.z;gl_Position=projectionMatrix*p;}', fragmentShader: 'varying vec3 n;varying float z;void main(){vec3 k=normalize(n);gl_FragColor=vec4(gl_FrontFacing?k:-k,z);}' });
+const VS = 'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}';
+const px = new T.Vector2(1 / W, 1 / H), U = {
+  a: { cor: { value: rCor.texture }, geo: { value: rGeo.texture }, px: { value: px }, r: { value: Math.max(1, W / 540) }, tinta: { value: new T.Color() }, forca: { value: 1 } },
+  b: { cor: { value: rTinta.texture }, geo: { value: rGeo.texture }, px: { value: px }, foco: { value: 5 }, abre: { value: 0 }, max: { value: W / 72 }, sat: { value: 1.15 }, vin: { value: .35 }, clarao: { value: 0 }, t: { value: 0 } },
+};
+const passe = (u, f) => { const s = new T.Scene(); s.add(new T.Mesh(new T.PlaneGeometry(2, 2), new T.ShaderMaterial({ uniforms: u, vertexShader: VS, fragmentShader: f, depthTest: false, depthWrite: false }))); s.children[0].frustumCulled = false; return s; };
+const Z = 'float iz(vec4 g){return g.a<.001?0.:1./g.a;}';
+const cTinta = passe(U.a, `uniform sampler2D cor,geo;uniform vec2 px;uniform float r,forca;uniform vec3 tinta;varying vec2 u;${Z}
+bool mundo(vec4 g){return g.a>.001&&dot(g.rgb,g.rgb)>.2;}
+void main(){vec4 c=texture2D(geo,u);float e=0.;if(mundo(c)){float i=iz(c);
+ for(int k=0;k<4;k++){vec2 d=(k==0?vec2(1,0):k==1?vec2(0,1):k==2?vec2(.7,.7):vec2(.7,-.7))*px*r;vec4 p=texture2D(geo,u+d),q=texture2D(geo,u-d);
+  float s=(2.*i-iz(p)-iz(q))/i;e=max(e,smoothstep(.05,.12,s));
+  if(mundo(p))e=max(e,smoothstep(.35,.6,1.-dot(c.rgb,p.rgb))*.85);if(mundo(q))e=max(e,smoothstep(.35,.6,1.-dot(c.rgb,q.rgb))*.85);}
+ e*=1.-smoothstep(60.,220.,c.a);}
+ gl_FragColor=vec4(mix(texture2D(cor,u).rgb,tinta,e*forca),1.);}`);
+const cFim = passe(U.b, `uniform sampler2D cor,geo;uniform vec2 px;uniform float foco,abre,max,sat,vin,clarao,t;varying vec2 u;${Z}
+float coc(vec2 p){return min(max,abs(iz(texture2D(geo,p))-1./foco)*abre);}
+void main(){vec3 s=texture2D(cor,u).rgb;float n=1.,c0=coc(u);
+ if(abre>0.)for(int k=1;k<40;k++){float f=float(k),d=sqrt(f/40.)*max,a=f*2.39996;vec2 p=u+vec2(cos(a),sin(a))*d*px;float c=min(coc(p),c0+2.);float w=smoothstep(d-1.,d+1.,c);s+=texture2D(cor,p).rgb*w;n+=w;}
+ s/=n;float l=dot(s,vec3(.3,.6,.1));s=mix(vec3(l),s,sat);vec2 v=(u-.5)*vec2(.8,1.);s*=1.-vin*smoothstep(.1,.42,dot(v,v)*1.4);
+ s+=(fract(sin(dot(u*991.+t,vec2(12.98,78.23)))*43758.5)-.5)*.004;s=mix(s,vec3(1.),clarao);
+ gl_FragColor=linearToOutputTexel(vec4(clamp(s,0.,1.),1.));}`);
+const orto = new T.OrthographicCamera();
+
+function pintar() {
+  gl.setRenderTarget(rCor); gl.setClearColor(cena.fog.color, 1); gl.clear(); gl.render(cena, cam);
+  const volta = [];
+  cena.traverse(o => { if (o.userData.semTinta && o.visible) { o.visible = false; volta.push(() => o.visible = true); } else if (o.isMesh) { const m = o.material; o.material = o.userData.geo || matGeo; volta.push(() => o.material = m); } });
+  gl.shadowMap.enabled = false; const auto = gl.shadowMap.autoUpdate; gl.shadowMap.autoUpdate = false;
+  gl.setRenderTarget(rGeo); gl.setClearColor(0, 0); gl.clear(); gl.render(cena, cam);
+  gl.shadowMap.enabled = true; gl.shadowMap.autoUpdate = auto; volta.forEach(f => f());
+  gl.setRenderTarget(rTinta); gl.clear(); gl.render(cTinta, orto); gl.setRenderTarget(null); gl.clear(); gl.render(cFim, orto);
+}
+
+// ---------- planos ----------
+const planos = H0.planos.map(p => ({ ...p, ini: quando(p.em) }));
+planos.forEach((p, i) => { p.ini = i ? p.ini - 2 / FPS : 0; if (i && p.ini <= planos[i - 1].ini) throw Error(`plano ${i + 1} começa antes do anterior`); });
+planos.forEach((p, i) => p.fim = planos[i + 1]?.ini ?? tempo.duracao);
+const ruido = (t, s) => Math.sin(t * 1.1 + s) * .6 + Math.sin(t * 2.3 + s * 2) * .4;
+function camera(p, t) {
+  const u = entre(t, p.ini, p.fim), ks = typeof p.camera === 'function' ? [p.camera(u, t, tempo)] : p.camera;
+  let k = ks[0]; for (let i = 1; i < ks.length; i++) { const a = ks[i - 1], b = ks[i], ua = a.u ?? 0, ub = b.u ?? 1; if (u >= ua) { const v = (b.curva || suave)(entre(u, ua, ub)); k = { pos: mix3(a.pos, b.pos, v), alvo: mix3(a.alvo, b.alvo, v), fov: mix(a.fov || 40, b.fov || 40, v), giro: mix(a.giro || 0, b.giro || 0, v), foco: a.foco && b.foco ? mix(a.foco, b.foco, v) : b.foco || a.foco }; } }
+  const d = Math.hypot(...k.pos.map((v, i) => v - k.alvo[i])), vivo = d * .004;
+  const tr = (p.tremor || []).reduce((s, x) => { const dt = t - quando(x.em); return s + (dt >= 0 && dt < .5 ? (x.forca || 1) * Math.exp(-9 * dt) * Math.sin(dt * 75) : 0); }, 0) * d * .02;
+  cam.position.set(k.pos[0] + ruido(t, 1) * vivo + tr, k.pos[1] + ruido(t, 4) * vivo + tr * .7, k.pos[2]); cam.fov = k.fov || 40; cam.updateProjectionMatrix();
+  cam.lookAt(...k.alvo); cam.rotateZ((k.giro || 0) + tr * .05); cam.updateMatrixWorld();
+  U.b.foco.value = k.foco || d; U.b.abre.value = (p.desfoque || 0) * W / 12;
+}
+function luz(nome, alvoCam) {
+  const l = typeof nome === 'object' ? nome : H0.luzes[nome]; if (!l) throw Error(`luz "${nome}" não existe`);
+  hemi.color.set(l.ceu); hemi.groundColor.set(l.chao); hemi.intensity = l.ambiente ?? 1.4; sol.color.set(l.sol); sol.intensity = l.forca ?? 2;
+  const dir = new T.Vector3(...l.dir).normalize(), r = l.area || 14, s = sol.shadow.camera; sol.target.position.set(...alvoCam); sol.position.copy(sol.target.position).addScaledVector(dir, 60);
+  Object.assign(s, { left: -r, right: r, top: r, bottom: -r, near: 1, far: 140 }); s.updateProjectionMatrix();
+  cena.fog.color.set(l.nevoa); cena.fog.near = l.perto ?? 20; cena.fog.far = l.longe ?? 160; U.a.tinta.value.set(l.tinta || '#1d1420'); U.b.sat.value = l.sat ?? 1.15; U.b.vin.value = l.vinheta ?? .35; return l;
+}
+
+// ---------- legenda: uma palavra por vez ----------
+const fora = document.createElement('canvas'); fora.width = W; fora.height = H; const c2 = fora.getContext('2d');
+function legenda(t) {
+  const o = H0.legenda || {}; if (o === false) return; const ps = tempos.palavras; let i = -1; for (let k = 0; k < ps.length && ps[k].ini <= t; k++) i = k; if (i < 0) return;
+  const w = ps[i], prox = ps[i + 1]; if (t > w.fim + .25 && (!prox || prox.ini - w.fim > .3)) return;
+  const txt = w.p.toUpperCase(); let s = H * .047; c2.font = `${s}px Legenda`; const larg = c2.measureText(txt).width; if (larg > W * .84) s *= W * .84 / larg;
+  s *= .86 + .14 * chega((t - w.ini) / .09); c2.font = `${s}px Legenda`; c2.textAlign = 'center'; c2.textBaseline = 'middle'; c2.lineJoin = 'round';
+  c2.lineWidth = s * .2; c2.strokeStyle = '#140d18'; c2.strokeText(txt, W / 2, H * .705 + s * .05); c2.strokeText(txt, W / 2, H * .705);
+  c2.fillStyle = o.destaques?.[norm(w.p)] || o.falas?.[w.frase] || '#fff'; c2.fillText(txt, W / 2, H * .705);
+}
+
+window.quadro = f => {
+  const t = f / FPS, p = [...planos].reverse().find(p => t >= p.ini - 1e-6), u = entre(t, p.ini, p.fim);
+  const ctx = { t, u, dt: t - p.ini, tempo, mundo, plano: p, fala: n => { const w = tempos.palavras.find(w => t >= w.ini && t < w.fim && (n == null || w.frase === n)); return w ? .35 + .65 * Math.abs(Math.sin((t - w.ini) * 17)) : 0; } };
+  camera(p, t); const l = luz(typeof p.luz === 'function' ? p.luz(ctx) : p.luz, (typeof p.camera === 'function' ? p.camera(u, t, tempo) : p.camera[0]).alvo);
+  H0.animar?.(ctx); p.animar?.(ctx); atores(p.atores?.(ctx) || [], t, l.cartao || '#ffffff');
+  U.b.clarao.value = p.clarao ? .85 * (1 - chega((t - p.ini) / .2)) : 0; U.b.t.value = f % 97;
+  pintar(); c2.drawImage(gl.domElement, 0, 0); legenda(t); return fora;
+};
+window.jpg = f => window.quadro(f).toDataURL('image/jpeg', .94);
+window.info = { quadros: Math.round(tempo.duracao * FPS), planos: planos.map(p => ({ nome: p.nome, ini: p.ini, fim: p.fim })), sons: (H0.sons?.({ tempo }) || []) };
+document.body.append(fora); window.quadro(0); window.pronto = true;
