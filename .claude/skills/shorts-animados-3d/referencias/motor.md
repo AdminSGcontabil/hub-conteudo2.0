@@ -43,6 +43,7 @@ Rosto, objeto ou chapéu novo entra em `motor/personagens.js`.
 | "motor não iniciou" | erro em historia.js; a mensagem vem junto |
 | Personagem cortado na borda | câmera perto demais; recue ou centralize o `alvo` |
 | Objeto "vaza" para outro plano | faltou redefinir no `animar` global |
+| Chapéu ou mão com corte reto | saiu da prancheta; `inclina` até 0,12 com braços abertos |
 | Céu acima da parede | aumente `h` da sala |
 | Tudo com sombra dura estranha | `area` pequena ou `dir` baixa demais |
 | Quadro lento | menos `desfoque`; `--w 720` para teste |
@@ -52,3 +53,5 @@ Rosto, objeto ou chapéu novo entra em `motor/personagens.js`.
 - **Plateia:** `const novo = cartaz(ficha, pose)` e depois `novo(x, z, pai, escala)`. Todos dividem uma textura, então centenas saem barato. Não mudam de pose: use atrás dos atores.
 - **Plantação:** `plantacao(x0, x1, z0, z1, pai, { cor, escura, alt })` devolve as fileiras; balance `position.x` no `animar` global.
 - **Perseguição:** faça `camera` virar função e some a mesma velocidade à câmera, ao veículo e aos atores.
+
+Segundo exemplo, mais rico (18 planos, bichos, multidão, perseguição): `exemplo/emus/`. Consulte quando precisar de cena com movimento.
