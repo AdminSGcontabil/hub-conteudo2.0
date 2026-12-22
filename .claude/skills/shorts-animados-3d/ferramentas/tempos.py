@@ -50,6 +50,16 @@ def casa(ouvidas, base):
         for k in range(i, j): r[k] = [s + (t-s)*(k-i)/(j-i), s + (t-s)*(k-i+1)/(j-i)]
         i = j
     return r
+def palavras_json(f):
+    """alinhamento por letra (ElevenLabs) ou por palavra: {"words": [{"text", "startSeconds", "endSeconds"}]} (Magnific)"""
+    j = json.load(open(f))
+    if 'words' in j: return [[w['text'], w['startSeconds'], w['endSeconds']] for w in j['words']]
+    j = j.get('alignment', j); ov, at = [], None
+    for ch, s, e in zip(j['characters'], j['character_start_times_seconds'], j['character_end_times_seconds']):
+        if ch.isspace(): at = None; continue
+        if at is None: at = ['', s, e]; ov.append(at)
+        at[0] += ch; at[2] = e
+    return ov
 modo = 'rascunho'
 if a.trechos:
     arqs = sorted(f for f in glob.glob(os.path.join(a.trechos, '*')) if f.endswith(('.wav', '.mp3', '.m4a')))
@@ -63,16 +73,13 @@ if a.trechos:
         tr = [(s, min(e, d - sil)) for s, e in falas(w) if s < d - sil]
         T += [[t + x, t + y] for x, y in distribui([p for k, p in palavras if k == n], tr)]; t += d; lista.write(f"file '{w}'\n")
     lista.close(); subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{tmp}/l.txt', '-c', 'copy', 'voz.wav']); total = dur('voz.wav'); modo = 'trechos'
+elif a.alinhamento and not a.voz:  # só os tempos (o áudio chega depois)
+    ov = palavras_json(a.alinhamento); base = [(ov[0][1], ov[-1][2])]; total = base[0][1] + a.final; T = casa(ov, base); modo = 'alinhamento'
 elif a.voz:
-    base = falas(a.voz); total = max(dur(a.voz), base[-1][1] + a.final)
+    base = falas(a.voz); total = base[-1][1] + a.final
     subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', a.voz, '-af', f'apad=whole_dur={total}', '-ar', '48000', '-ac', '1', 'voz.tmp.wav']); os.replace('voz.tmp.wav', 'voz.wav')
     if a.alinhamento:
-        j = json.load(open(a.alinhamento)); j = j.get('alignment', j); ov, at = [], None
-        for ch, s, e in zip(j['characters'], j['character_start_times_seconds'], j['character_end_times_seconds']):
-            if ch.isspace(): at = None; continue
-            if at is None: at = ['', s, e]; ov.append(at)
-            at[0] += ch; at[2] = e
-        T = casa(ov, base); modo = 'alinhamento'
+        T = casa(palavras_json(a.alinhamento), base); modo = 'alinhamento'
     else:
         try:
             from faster_whisper import WhisperModel

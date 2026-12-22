@@ -1,5 +1,6 @@
 // Texturas pintadas em canvas + peças de cenário. Unidade = metro.
 import * as T from 'three';
+import { desenhar, L, A, SOLA } from './personagens.js';
 let sem = 7; export const acaso = () => (sem = (sem * 16807) % 2147483647) / 2147483647;
 export const semear = n => { sem = n; };
 
@@ -49,4 +50,19 @@ export function ceu(topo, base, { estrelas = 0, nuvens = 0, corNuvem = '#ffffff'
     for (let i = 0; i < estrelas; i++) { c.fillStyle = `rgba(255,255,255,${.3 + acaso() * .7})`; const s = 1 + acaso() * 2.4; c.fillRect(acaso() * w, acaso() * h * .5, s, s); }
     c.fillStyle = corNuvem; for (let i = 0; i < nuvens; i++) { c.globalAlpha = .35 + acaso() * .5; c.beginPath(); c.ellipse(acaso() * w, h * (.12 + acaso() * .34), 60 + acaso() * 190, 5 + acaso() * 10, 0, 0, 7); c.fill(); } c.globalAlpha = 1; });
   const m = new T.Mesh(new T.SphereGeometry(400, 32, 20), new T.MeshBasicMaterial({ map: t, side: T.BackSide, fog: false, depthWrite: false })); m.userData.semTinta = true; m.renderOrder = -10; return m;
+}
+// Recorte com transparência (cartões, plantas): material do passe de profundidade
+export const geoRecorte = t => new T.ShaderMaterial({ uniforms: { map: { value: t } }, side: T.DoubleSide, vertexShader: 'varying vec2 u;varying float z;void main(){u=uv;vec4 p=modelViewMatrix*vec4(position,1.);z=-p.z;gl_Position=projectionMatrix*p;}', fragmentShader: 'uniform sampler2D map;varying vec2 u;varying float z;void main(){if(texture2D(map,u).a<.5)discard;gl_FragColor=vec4(0.,0.,0.,z);}' });
+// Plateia: cartões fixos que dividem UMA textura (barato para multidões). cartaz(ficha, pose) devolve um criador (x,z,pai,escala)
+export function cartaz(ficha, pose = {}) {
+  const t = tela(L, A, c => desenhar(c, ficha, pose)), g = new T.PlaneGeometry(L * .0022, A * .0022); g.translate(0, (A / 2 - (A - SOLA)) * .0022, 0);
+  const m = new T.MeshBasicMaterial({ map: t, alphaTest: .5, side: T.DoubleSide }), geo = geoRecorte(t);
+  return Object.assign((x, z, pai, e = 1) => { const o = new T.Mesh(g, m); o.position.set(x, 0, z); o.scale.setScalar(e); o.castShadow = true; o.userData.geo = geo; pai?.add(o); return o; }, { material: m });
+}
+// Plantação em fileiras recortadas, de x0 a x1 e de z0 (frente) a z1 (fundo). Devolve as fileiras para balançar no animar
+export function plantacao(x0, x1, z0, z1, pai, { cor = '#e0a92e', escura = '#a86f1c', alt = 1.05, passo = .75 } = {}) {
+  const w = x1 - x0, t = tela(1024, 256, (c, W, H) => { for (let i = 0; i < 190; i++) { const x = acaso() * W, h = H * (.55 + acaso() * .38), dx = (acaso() - .5) * 26; for (const X of [x - W, x, x + W]) { c.strokeStyle = acaso() < .4 ? escura : cor; c.lineWidth = 5; c.beginPath(); c.moveTo(X, H); c.quadraticCurveTo(X, H - h * .6, X + dx, H - h); c.stroke(); c.fillStyle = i % 3 ? '#f4c95a' : cor; c.beginPath(); c.ellipse(X + dx, H - h + 12, 7, 23, dx * .012, 0, 7); c.fill(); } } });
+  t.wrapS = T.RepeatWrapping; const m = mat(t, { alphaTest: .5, side: T.DoubleSide }), geo = geoRecorte(t), fs = [];
+  for (let z = z0, i = 0; z > z1; z -= passo * (1 + i * .045), i++) { const g = new T.PlaneGeometry(w, alt); g.translate(0, alt / 2, 0); const u = g.attributes.uv, d = acaso(); for (let k = 0; k < u.count; k++) u.setX(k, u.getX(k) * w / 4 + d); const o = new T.Mesh(g, m); o.position.set((x0 + x1) / 2, 0, z); o.receiveShadow = true; o.userData.geo = geo; o.userData.x = o.position.x; pai.add(o); fs.push(o); }
+  return fs;
 }

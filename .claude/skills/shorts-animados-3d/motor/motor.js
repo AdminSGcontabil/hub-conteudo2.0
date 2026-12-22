@@ -38,7 +38,7 @@ function cartao(chave) {
   const t = new T.CanvasTexture(k); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8;
   const geo = new T.PlaneGeometry(L * ESC, A * ESC); geo.translate(0, (A / 2 - (A - SOLA)) * ESC, 0);
   const m = new T.Mesh(geo, new T.MeshBasicMaterial({ map: t, alphaTest: .5, side: T.DoubleSide, fog: true })); m.castShadow = true;
-  m.userData.geo = new T.ShaderMaterial({ uniforms: { map: { value: t } }, side: T.DoubleSide, vertexShader: 'varying vec2 u;varying float z;void main(){u=uv;vec4 p=modelViewMatrix*vec4(position,1.);z=-p.z;gl_Position=projectionMatrix*p;}', fragmentShader: 'uniform sampler2D map;varying vec2 u;varying float z;void main(){if(texture2D(map,u).a<.5)discard;gl_FragColor=vec4(0.,0.,0.,z);}' });
+  m.userData.geo = C.geoRecorte(t);
   const s = new T.Mesh(new T.PlaneGeometry(1, .7), matSombra); s.rotation.x = -Math.PI / 2; s.userData.semTinta = true;
   cena.add(m, s); return cartoes[chave] = { m, s, c, t, chave: '' };
 }

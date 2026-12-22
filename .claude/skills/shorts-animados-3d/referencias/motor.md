@@ -46,3 +46,9 @@ Rosto, objeto ou chapéu novo entra em `motor/personagens.js`.
 | Céu acima da parede | aumente `h` da sala |
 | Tudo com sombra dura estranha | `area` pequena ou `dir` baixa demais |
 | Quadro lento | menos `desfoque`; `--w 720` para teste |
+
+## Bichos, plateias e plantação
+- **Bicho:** `emu({ corpo, escuro, pescoco, chapeu })`, de `/motor/personagens.js`, vai direto no `elenco`. Poses próprias: `come`, `bico`, `mastiga`. Para outro animal, crie uma ficha `{ desenho(c, p) {...} }` na mesma prancheta (600x1000, solas em y=960, olhando para a direita), usando `forma`, `traco` e `junta`.
+- **Plateia:** `const novo = cartaz(ficha, pose)` e depois `novo(x, z, pai, escala)`. Todos dividem uma textura, então centenas saem barato. Não mudam de pose: use atrás dos atores.
+- **Plantação:** `plantacao(x0, x1, z0, z1, pai, { cor, escura, alt })` devolve as fileiras; balance `position.x` no `animar` global.
+- **Perseguição:** faça `camera` virar função e some a mesma velocidade à câmera, ao veículo e aos atores.

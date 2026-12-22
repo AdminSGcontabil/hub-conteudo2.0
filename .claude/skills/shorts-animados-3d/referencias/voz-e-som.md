@@ -6,14 +6,14 @@ Pergunte uma vez qual o usuário prefere:
 2. **Voz sintética** por conector ou conta dele (ElevenLabs ou outra). Costuma ser paga: diga o custo antes. Gere **uma frase por arquivo**, com a mesma voz e os mesmos ajustes. Para clonar voz, só a do próprio usuário ou com autorização.
 3. **Rascunho grátis** (`espeak-ng -v pt-br -s 165 -w trechos/01.wav "..."`). Robótica: serve para testar tempo, não para publicar.
 
-Um áudio por frase dá fronteira de frase exata, e trocar uma frase não mexe nas outras. Dentro da frase, a palavra é estimada pelas sílabas. Com `faster-whisper` instalado ou com o alinhamento da ElevenLabs, o tempo é por palavra. Se `tempos.py` avisar que os tempos são aproximados, não prometa sincronia exata.
+Um áudio por frase dá fronteira de frase exata, e trocar uma frase não mexe nas outras. Dentro da frase, a palavra é estimada pelas sílabas. Com `faster-whisper` ou com o alinhamento da ElevenLabs ou da Magnific (`audio_timing_get`, salvo como `{"words": [...]}`), o tempo é por palavra; nesse caso gere a narração inteira de uma vez, que soa mais natural. `--alinhamento` funciona até sem `--voz`, para animar antes de o áudio chegar. Se `tempos.py` avisar que os tempos são aproximados, não prometa sincronia exata.
 
 `som.py` iguala o nível da voz e nunca muda sua velocidade. Acelerou ou regravou a voz? Rode `tempos.py`, a folha, o render e `som.py` de novo.
 
 ## Efeitos
 Declare em `sons` da história, sempre ancorados: `{ t: T.palavra(6,'sino'), som: 'sino', db: -7 }`.
 
-`whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos` e `corta-musica` (silencia a trilha por `dura` segundos).
+`whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos metralha motor correria emu` e `corta-musica` (silencia a trilha por `dura` segundos).
 
 - Toda ação visível tem som. Passagem rápida de câmera: `whoosh`. Objeto que surge: `pop`.
 - Ambiente (`mar`, `grilos`, `vento`) entre -13 e -18 dB, com `dura`.

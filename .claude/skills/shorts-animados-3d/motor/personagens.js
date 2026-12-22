@@ -3,16 +3,17 @@ export const L = 600, A = 1000, SOLA = 960;
 const TINTA = '#1d1420';
 const lim = (v, a, b) => Math.max(a, Math.min(b, v));
 
-function traco(c, pts, larg, cor = TINTA) {
+export const TINTA_COR = TINTA;
+export function traco(c, pts, larg, cor = TINTA) {
   c.lineWidth = larg; c.strokeStyle = cor; c.lineCap = c.lineJoin = 'round';
   c.beginPath(); pts.forEach((p, i) => i ? c.lineTo(...p) : c.moveTo(...p)); c.stroke();
 }
-function forma(c, cor, larg, fn) {
+export function forma(c, cor, larg, fn) {
   c.beginPath(); fn(); c.fillStyle = cor; c.fill();
   if (larg) { c.lineWidth = larg; c.strokeStyle = TINTA; c.lineJoin = 'round'; c.stroke(); }
 }
 // cotovelo/joelho: IK de dois ossos
-function junta(a, b, osso, lado) {
+export function junta(a, b, osso, lado) {
   const dx = b[0] - a[0], dy = b[1] - a[1], d = Math.hypot(dx, dy) || 1;
   const h = Math.sqrt(Math.max(0, osso * osso - d * d / 4));
   return [(a[0] + b[0]) / 2 - dy / d * h * lado, (a[1] + b[1]) / 2 + dx / d * h * lado];
@@ -85,6 +86,7 @@ function rosto(c, p) {
    itemE/itemD | passo (rad) | anda 0..1 | inclina (rad) | cabeca (rad) | agacha 0..1 */
 export function desenhar(c, f, p) {
   c.clearRect(0, 0, L, A); c.save();
+  if (f.desenho) { c.translate(300, SOLA); if (p.virar < 0) c.scale(-1, 1); c.rotate(p.inclina || 0); c.translate(-300, -SOLA); f.desenho(c, p); return c.restore(); }
   const ag = (p.agacha || 0) * 120, anda = p.anda || 0, passo = p.passo || 0;
   const bob = anda * Math.abs(Math.sin(passo)) * -14;
   c.translate(300, SOLA); c.rotate(p.inclina || 0); c.translate(-300, -SOLA);
@@ -119,3 +121,31 @@ export function desenhar(c, f, p) {
   c.save(); if (p.virar < 0) c.scale(-1, 1); (typeof f.chapeu === 'function' ? f.chapeu : CHAPEUS[f.chapeu || 'nenhum'])(c, f.corCabelo); c.restore();
   c.restore(); c.restore();
 }
+
+// Emu. Ficha com `desenho` próprio: serve de molde para outros bichos. Olha para a direita; virar < 0 espelha.
+// pose: rosto (neutro, esperto, susto, rindo, raiva) | come 0..1 | bico 0..1 | anda, passo | olhar | piscar | mastiga
+export const emu = ({ corpo = '#7a5a43', escuro = '#553a2c', pescoco = '#8fb0c4', chapeu } = {}) => ({ desenho(c, p) {
+  const anda = p.anda || 0, passo = p.passo || 0, come = p.come || 0, bob = -Math.abs(Math.sin(passo)) * 26 * anda, y = 560 + bob;
+  for (const s of [-1, 1]) {
+    const f = passo + (s > 0 ? Math.PI : 0), q = [270 + s * 34, y + 90], pe = [280 + s * 30 + Math.sin(f) * 120 * anda, SOLA - 10 - Math.max(0, Math.cos(f)) * 90 * anda], j = junta(q, pe, 165, 1);
+    traco(c, [q, j, pe], 24); traco(c, [q, j, pe], 10, '#b89a72'); traco(c, [[pe[0] - 14, pe[1]], [pe[0] + 44, pe[1]]], 15); traco(c, [pe, [pe[0] + 34, pe[1] - 14]], 11);
+  }
+  const H = [430 + come * 60 + anda * 30, 235 + come * 500 + bob * 1.4 + anda * 40], b = [368, y - 50], m = [400 + come * 40 - anda * 10, (b[1] + H[1]) / 2 + 30];
+  const curva = (w, cor) => { c.lineWidth = w; c.strokeStyle = cor; c.lineCap = 'round'; c.beginPath(); c.moveTo(...b); c.quadraticCurveTo(...m, ...H); c.stroke(); };
+  curva(76, TINTA); curva(46, pescoco);
+  forma(c, corpo, 15, () => { const n = 22; for (let i = 0; i <= n; i++) { const a = i / n * Math.PI * 2, r = i % 2 ? 1 : 1.13, x = 262 + Math.cos(a) * 168 * r, yy = y + Math.sin(a) * 122 * r; i ? c.lineTo(x, yy) : c.moveTo(x, yy); } c.closePath(); });
+  for (let i = 0; i < 15; i++) { const x = 140 + (i * 67) % 235, yy = y - 70 + (i * 41) % 140; traco(c, [[x, yy], [x - 34, yy + 26]], 9, escuro); }
+  c.save(); c.translate(...H); c.rotate((p.cabeca || 0) + come * .5);
+  const ab = Math.max(p.bico || 0, p.mastiga ? .35 + .35 * Math.sin(p.mastiga) : 0) * 30;
+  forma(c, '#4a3a3a', 11, () => { c.moveTo(40, 14); c.lineTo(132, 26 + ab); c.lineTo(38, 44 + ab * .4); c.closePath(); }); forma(c, '#5f4c4a', 11, () => { c.moveTo(38, -14); c.quadraticCurveTo(110, -10, 138, 22); c.lineTo(38, 24); c.closePath(); });
+  for (const k of [-40, -14, 12]) traco(c, [[k, -58], [k - 14, -98 + Math.abs(k)]], 9);
+  forma(c, escuro, 14, () => c.arc(0, 0, 66, 0, 7));
+  const o = p.olhar || [0, 0], r = p.rosto || 'neutro', R = r === 'susto' ? 40 : 33;
+  for (const x of [-2, 46]) {
+    if (p.piscar || r === 'rindo') { c.beginPath(); c.arc(x, -6, 24, Math.PI + .2, -.2); c.lineWidth = 9; c.strokeStyle = '#fff'; c.stroke(); continue; }
+    forma(c, '#fff', 9, () => c.arc(x, -10, R, 0, 7)); forma(c, TINTA, 0, () => c.arc(x + 8 + o[0] * 12, -8 + o[1] * 12, r === 'susto' ? 8 : 12, 0, 7));
+    if (r === 'esperto' || r === 'raiva') { forma(c, escuro, 0, () => { c.arc(x, -10, R + 1, Math.PI, 0); c.closePath(); }); const d = r === 'raiva' ? 10 : 0; traco(c, [[x - R, -10 - d * (x < 20 ? 1 : -1)], [x + R, -10 + d * (x < 20 ? 1 : -1)]], 9); }
+  }
+  if (chapeu) { c.translate(4, 4); c.scale(.56, .56); chapeu(c); }
+  c.restore();
+} });

@@ -28,7 +28,11 @@ def cadeado(d=.3): x = np.zeros(int(d * R)); [x.__setitem__(slice(i, i + len(k))
 def vento(d=4): return norm(filtro(ru(d), 120, 700) * (.6 + .4 * np.sin(2 * np.pi * .3 * tt(d))) * np.minimum(1, np.minimum(tt(d), d - tt(d)) / .6))
 def mar(d=4): return norm(filtro(ru(d), 80, 1500) * (.35 + .65 * np.sin(np.pi * tt(d) / 3.6) ** 2) * np.minimum(1, np.minimum(tt(d), d - tt(d)) / .4))
 def grilos(d=4): t = tt(d); return norm(np.sin(2 * np.pi * 4300 * t) * (np.sin(2 * np.pi * 31 * t) > 0) * ((t % .9) < .34) * np.minimum(1, np.minimum(t, d - t) / .4))
-SONS = {k: v for k, v in list(globals().items()) if k in 'whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos'.split()}
+def metralha(d=.6): x = np.zeros(int((d + .3) * R)); k = filtro(ru(.2), 60, 3200) * np.exp(-34 * tt(.2)); [x.__setitem__(slice(i, i + len(k)), x[i:i + len(k)] + k * (.7 + .3 * rng.random())) for i in range(0, int(d * R), int(R / 9))]; return norm(x)
+def motor(d=2): t = tt(d); return norm(filtro(sum(np.sin(2 * np.pi * 31 * k * t + .6 * np.sin(2 * np.pi * 5 * t)) / k for k in range(1, 9)) * (.7 + .3 * np.sign(np.sin(2 * np.pi * 15.5 * t))), 40, 900) * np.minimum(1, np.minimum(t, d - t) / .15))
+def correria(d=1): x = np.zeros(int((d + .2) * R)); [x.__setitem__(slice(i, i + int(.16 * R)), x[i:i + int(.16 * R)] + passo() * (.5 + .5 * rng.random())) for i in rng.integers(0, int(d * R), int(d * 22))]; return norm(x)
+def emu(d=.5): t = tt(d); return norm(np.sin(2 * np.pi * (95 * t + 6 * np.sin(2 * np.pi * 4 * t))) * np.sin(np.pi * t / d) ** .5 * (1 + .5 * np.sin(2 * np.pi * 190 * t)))
+SONS = {k: v for k, v in list(globals().items()) if k in 'whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos metralha motor correria emu'.split()}
 voz = le('voz.wav') if os.path.exists('voz.wav') else None
 quadro = int(.05 * R)
 def rms_fala(x): r = np.sqrt((x[:len(x) // quadro * quadro].reshape(-1, quadro) ** 2).mean(1)); return np.sqrt((r[r > r.max() * .1] ** 2).mean()) + 1e-9
