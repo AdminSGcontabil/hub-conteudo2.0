@@ -7,6 +7,8 @@
 - Poucos cenários: 2 a 4.
 
 ## Estrutura (60 s)
+Este é o molde "escalada". Não use em dois vídeos seguidos: há outros sete em `monetizacao.md`.
+
 | Tempo | Parte | Função |
 |---|---|---|
 | 0-2 s | Gancho | O fato estranho, já em ação. Sem "você sabia", sem apresentação |

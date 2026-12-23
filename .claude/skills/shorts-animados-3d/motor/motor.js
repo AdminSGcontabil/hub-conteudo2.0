@@ -5,7 +5,7 @@ import * as C from './cenario.js';
 import { lim, suave, chega, mola, entre } from './curvas.js';
 const mix = (a, b, u) => a + (b - a) * u, mix3 = (a, b, u) => a.map((v, i) => mix(v, b[i], u));
 
-const q = new URLSearchParams(location.search), W = +(q.get('w') || 720), H = Math.round(W * 16 / 9), FPS = 30;
+const q = new URLSearchParams(location.search), DEITADO = q.get('f') === '16x9', W = +(q.get('w') || 720), H = Math.round(DEITADO ? W * 9 / 16 : W * 16 / 9), BASE = Math.min(W, H), YL = DEITADO ? .88 : .705, FPS = 30;
 const tempos = await (await fetch('/tempos.json')).json();
 const { default: H0 } = await import('/historia.js');
 await document.fonts.load('60px Legenda', 'ÃÇabc');
@@ -66,8 +66,8 @@ const rCor = alvo({ samples: 4 }), rGeo = alvo({ minFilter: T.NearestFilter, mag
 const matGeo = new T.ShaderMaterial({ side: T.DoubleSide, vertexShader: 'varying vec3 n;varying float z;void main(){n=normalMatrix*normal;vec4 p=modelViewMatrix*vec4(position,1.);z=-p.z;gl_Position=projectionMatrix*p;}', fragmentShader: 'varying vec3 n;varying float z;void main(){vec3 k=normalize(n);gl_FragColor=vec4(gl_FrontFacing?k:-k,z);}' });
 const VS = 'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}';
 const px = new T.Vector2(1 / W, 1 / H), U = {
-  a: { cor: { value: rCor.texture }, geo: { value: rGeo.texture }, px: { value: px }, r: { value: Math.max(1, W / 540) }, tinta: { value: new T.Color() }, forca: { value: 1 } },
-  b: { cor: { value: rTinta.texture }, geo: { value: rGeo.texture }, px: { value: px }, foco: { value: 5 }, abre: { value: 0 }, max: { value: W / 72 }, sat: { value: 1.15 }, vin: { value: .35 }, clarao: { value: 0 }, t: { value: 0 } },
+  a: { cor: { value: rCor.texture }, geo: { value: rGeo.texture }, px: { value: px }, r: { value: Math.max(1, BASE / 540) }, tinta: { value: new T.Color() }, forca: { value: 1 } },
+  b: { cor: { value: rTinta.texture }, geo: { value: rGeo.texture }, px: { value: px }, foco: { value: 5 }, abre: { value: 0 }, max: { value: BASE / 72 }, sat: { value: 1.15 }, vin: { value: .35 }, clarao: { value: 0 }, t: { value: 0 } },
 };
 const passe = (u, f) => { const s = new T.Scene(); s.add(new T.Mesh(new T.PlaneGeometry(2, 2), new T.ShaderMaterial({ uniforms: u, vertexShader: VS, fragmentShader: f, depthTest: false, depthWrite: false }))); s.children[0].frustumCulled = false; return s; };
 const Z = 'float iz(vec4 g){return g.a<.001?0.:1./g.a;}';
@@ -110,7 +110,7 @@ function camera(p, t) {
   const tr = (p.tremor || []).reduce((s, x) => { const dt = t - quando(x.em); return s + (dt >= 0 && dt < .5 ? (x.forca || 1) * Math.exp(-9 * dt) * Math.sin(dt * 75) : 0); }, 0) * d * .02;
   cam.position.set(k.pos[0] + ruido(t, 1) * vivo + tr, k.pos[1] + ruido(t, 4) * vivo + tr * .7, k.pos[2]); cam.fov = k.fov || 40; cam.updateProjectionMatrix();
   cam.lookAt(...k.alvo); cam.rotateZ((k.giro || 0) + tr * .05); cam.updateMatrixWorld();
-  U.b.foco.value = k.foco || d; U.b.abre.value = (p.desfoque || 0) * W / 12;
+  U.b.foco.value = k.foco || d; U.b.abre.value = (p.desfoque || 0) * BASE / 12;
 }
 function luz(nome, alvoCam) {
   const l = typeof nome === 'object' ? nome : H0.luzes[nome]; if (!l) throw Error(`luz "${nome}" não existe`);
@@ -125,10 +125,10 @@ const fora = document.createElement('canvas'); fora.width = W; fora.height = H; 
 function legenda(t) {
   const o = H0.legenda || {}; if (o === false) return; const ps = tempos.palavras; let i = -1; for (let k = 0; k < ps.length && ps[k].ini <= t; k++) i = k; if (i < 0) return;
   const w = ps[i], prox = ps[i + 1]; if (t > w.fim + .25 && (!prox || prox.ini - w.fim > .3)) return;
-  const txt = w.p.toUpperCase(); let s = H * .047; c2.font = `${s}px Legenda`; const larg = c2.measureText(txt).width; if (larg > W * .84) s *= W * .84 / larg;
+  const txt = w.p.toUpperCase(); let s = DEITADO ? H * .06 : H * .047; c2.font = `${s}px Legenda`; const larg = c2.measureText(txt).width; if (larg > W * .84) s *= W * .84 / larg;
   s *= .86 + .14 * chega((t - w.ini) / .09); c2.font = `${s}px Legenda`; c2.textAlign = 'center'; c2.textBaseline = 'middle'; c2.lineJoin = 'round';
-  c2.lineWidth = s * .2; c2.strokeStyle = '#140d18'; c2.strokeText(txt, W / 2, H * .705 + s * .05); c2.strokeText(txt, W / 2, H * .705);
-  c2.fillStyle = o.destaques?.[norm(w.p)] || o.falas?.[w.frase] || '#fff'; c2.fillText(txt, W / 2, H * .705);
+  c2.lineWidth = s * .2; c2.strokeStyle = '#140d18'; c2.strokeText(txt, W / 2, H * YL + s * .05); c2.strokeText(txt, W / 2, H * YL);
+  c2.fillStyle = o.destaques?.[norm(w.p)] || o.falas?.[w.frase] || '#fff'; c2.fillText(txt, W / 2, H * YL);
 }
 
 window.quadro = f => {

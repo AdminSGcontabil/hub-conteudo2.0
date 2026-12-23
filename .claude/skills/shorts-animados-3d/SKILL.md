@@ -16,6 +16,7 @@ Resultado: MP4 1080x1920, 30 fps, 25 a 75 s, narração em português, legenda d
 - Nada de pessoa real viva como personagem, marca ou logo.
 - Nunca prometa views, seguidores ou renda.
 - Serviço pago (voz sintética, geração de imagem) só com o ok do usuário, já informando o custo.
+- **Nada de vídeo de molde.** Se o vídeo vai para um canal, siga `referencias/monetizacao.md`: contribuição do autor, fonte à vista e estrutura diferente do vídeo anterior. Nunca garanta monetização.
 - **Duas paradas obrigatórias:** roteiro e folha de quadros. Entre elas, trabalhe sem perguntar.
 
 ## Etapas
@@ -23,8 +24,18 @@ Resultado: MP4 1080x1920, 30 fps, 25 a 75 s, narração em português, legenda d
 ### 1. Tema
 Sem tema, ofereça 5 ideias, cada uma com título, primeira frase, virada final e a cena mais forte. Critérios em `referencias/roteiro.md`. Já tem roteiro ou narração: pule para a etapa que falta.
 
+Pergunte uma coisa ao usuário: **"o que você acha dessa história, ou o que mais te intriga nela?"** A resposta entra no roteiro com as palavras dele. Não invente opinião em nome dele.
+
 ### 2. Roteiro → PARADA 1
-Leia `referencias/roteiro.md`. Entregue o roteiro com **3 aberturas** para escolher, a duração estimada, as fontes (se for real) e um parágrafo dizendo o que se vê. Espere a aprovação.
+Leia `referencias/roteiro.md` e escolha a estrutura em `referencias/monetizacao.md`. Preencha `ficha.json` e confira a repetição antes de mostrar:
+
+```bash
+python3 <skill>/ferramentas/variedade.py ficha.json roteiro.txt --registro <repositório>/canal/registro.json
+```
+
+Se acusar, mude o roteiro, não a ficha. Depois da entrega, rode de novo com `--gravar`.
+
+ Entregue o roteiro com **3 aberturas** para escolher, a duração estimada, as fontes (se for real) e um parágrafo dizendo o que se vê. Espere a aprovação.
 
 ### 3. Voz e tempo
 Leia `referencias/voz-e-som.md`. Monte o projeto fora da pasta da skill:
@@ -63,11 +74,11 @@ node ferramentas/render.mjs folha      # início, meio e fim de cada plano em fo
 
 ```bash
 node ferramentas/render.mjs video   # em segundo plano; retoma se cair
-python3 ferramentas/som.py --clima misterio
+python3 ferramentas/som.py --clima misterio   # a trilha varia com o roteiro; --semente nome fixa outra
 bash ferramentas/finalizar.sh saida.mp4
 ```
 
 O `som.py` lê os sons que o render exporta em `info.json`: mudou `historia.js`, rode a folha antes dele. Abra `conferencia.jpg` e leia a conferência impressa. Entregue o MP4 com título, descrição e 3 a 5 hashtags. Diga o que não verificou: você não ouve o áudio, então peça que o usuário escute antes de postar.
 
 ## Canal
-Para série ou calendário, leia `referencias/canal.md`. Guarde o elenco num `elenco.js` compartilhado para o personagem ser o mesmo em todo vídeo.
+Para série ou calendário, leia `referencias/canal.md`. Vídeo longo em 16:9: `--deitado` no `render.mjs`. Guarde o elenco num `elenco.js` compartilhado para o personagem ser o mesmo em todo vídeo.

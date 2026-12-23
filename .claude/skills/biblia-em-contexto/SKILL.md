@@ -31,6 +31,7 @@ Veja `referencias/historias.md` (seleção pronta) e `referencias/conteudo.md` (
 - Tom respeitoso. Humor cabe na situação, nunca na fé de quem assiste. Violência e abuso (Jz19, 2Sm11, 2Sm13) pedem outro tratamento ou outro tema.
 
 ## 4. Produzir
+- **Para canal que quer monetizar:** leia `../shorts-animados-3d/referencias/monetizacao.md`. Recontar o capítulo não basta: junte a leitura do usuário, o contexto histórico e o que se discute.
 - **Short animado:** siga a skill `shorts-animados-3d`, com as duas paradas para aprovação.
 - **Vídeo com as imagens do app:** são cenas horizontais e retratos em estilo de documentário. As de pacote medem cerca de 1024x572; em vídeo vertical, faça movimento sobre recorte e confira a nitidez.
 - Imagem do app é ilustração por IA. Mantenha a marca "reconstrução hipotética" ou avise na descrição.
