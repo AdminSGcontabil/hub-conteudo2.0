@@ -13,7 +13,7 @@ Um áudio por frase dá fronteira de frase exata, e trocar uma frase não mexe n
 ## Efeitos
 Declare em `sons` da história, sempre ancorados: `{ t: T.palavra(6,'sino'), som: 'sino', db: -7 }`.
 
-`whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos metralha motor correria emu mugido` e `corta-musica` (silencia a trilha por `dura` segundos).
+`whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos metralha motor correria emu mugido zurro` e `corta-musica` (silencia a trilha por `dura` segundos).
 
 - Toda ação visível tem som. Passagem rápida de câmera: `whoosh`. Objeto que surge: `pop`.
 - Ambiente (`mar`, `grilos`, `vento`) entre -13 e -18 dB, com `dura`.

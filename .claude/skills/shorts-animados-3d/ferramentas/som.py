@@ -32,8 +32,9 @@ def metralha(d=.6): x = np.zeros(int((d + .3) * R)); k = filtro(ru(.2), 60, 3200
 def motor(d=2): t = tt(d); return norm(filtro(sum(np.sin(2 * np.pi * 31 * k * t + .6 * np.sin(2 * np.pi * 5 * t)) / k for k in range(1, 9)) * (.7 + .3 * np.sign(np.sin(2 * np.pi * 15.5 * t))), 40, 900) * np.minimum(1, np.minimum(t, d - t) / .15))
 def correria(d=1): x = np.zeros(int((d + .2) * R)); [x.__setitem__(slice(i, i + int(.16 * R)), x[i:i + int(.16 * R)] + passo() * (.5 + .5 * rng.random())) for i in rng.integers(0, int(d * R), int(d * 22))]; return norm(x)
 def mugido(d=.9): t = tt(d); f = 128 + 34 * np.sin(np.pi * np.minimum(1, t / d * 1.25)); x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / R)) + .5 * np.sin(4 * np.pi * np.cumsum(f) / R); return norm(filtro(x, 90, 750) * np.sin(np.pi * t / d) ** .6)
+def zurro(d=.8): t = tt(d); f = np.where(t % .4 < .22, 520, 270) * (1 + .06 * np.sin(2 * np.pi * 9 * t)); x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / R)) + .4 * ru(d); return norm(filtro(x, 250, 2100) * np.sin(np.pi * t / d) ** .5 * (.6 + .4 * np.sin(2 * np.pi * 33 * t)))
 def emu(d=.5): t = tt(d); return norm(np.sin(2 * np.pi * (95 * t + 6 * np.sin(2 * np.pi * 4 * t))) * np.sin(np.pi * t / d) ** .5 * (1 + .5 * np.sin(2 * np.pi * 190 * t)))
-SONS = {k: v for k, v in list(globals().items()) if k in 'whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos metralha motor correria emu mugido'.split()}
+SONS = {k: v for k, v in list(globals().items()) if k in 'whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos metralha motor correria emu mugido zurro'.split()}
 voz = le('voz.wav') if os.path.exists('voz.wav') else None
 quadro = int(.05 * R)
 def rms_fala(x): r = np.sqrt((x[:len(x) // quadro * quadro].reshape(-1, quadro) ** 2).mean(1)); return np.sqrt((r[r > r.max() * .1] ** 2).mean()) + 1e-9

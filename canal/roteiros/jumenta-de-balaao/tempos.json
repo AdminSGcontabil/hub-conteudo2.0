@@ -1,0 +1,1201 @@
+{
+ "duracao": 79.532,
+ "modo": "alinhamento",
+ "frases": [
+  {
+   "texto": "Três pancadas. Foi o que essa jumenta ganhou por salvar o dono.",
+   "ini": 0,
+   "fim": 4.48
+  },
+  {
+   "texto": "Eu sou a Zefa, e vou defender a colega.",
+   "ini": 4.96,
+   "fim": 7.68
+  },
+  {
+   "texto": "O dono era Balaão, um vidente famoso, chamado pra amaldiçoar um povo.",
+   "ini": 8.32,
+   "fim": 13.84
+  },
+  {
+   "texto": "No caminho, um anjo com uma espada fechou a estrada.",
+   "ini": 14.4,
+   "fim": 18.4
+  },
+  {
+   "texto": "O vidente não viu nada.",
+   "ini": 18.64,
+   "fim": 20.44
+  },
+  {
+   "texto": "A jumenta viu. Saiu pro campo. Apanhou.",
+   "ini": 20.64,
+   "fim": 24.08
+  },
+  {
+   "texto": "O anjo voltou, numa passagem entre dois muros.",
+   "ini": 24.64,
+   "fim": 28
+  },
+  {
+   "texto": "Ela se espremeu e amassou o pé dele. Apanhou de novo.",
+   "ini": 28.4,
+   "fim": 32.48
+  },
+  {
+   "texto": "Na terceira, não tinha pra onde ir. Ela deitou.",
+   "ini": 32.96,
+   "fim": 36.48
+  },
+  {
+   "texto": "Ele pegou a vara.",
+   "ini": 36.96,
+   "fim": 38.08
+  },
+  {
+   "texto": "Aí a jumenta falou: o que foi que eu te fiz?",
+   "ini": 38.48,
+   "fim": 41.76
+  },
+  {
+   "texto": "E olha a cena: o homem respondeu. Discutiu com ela. E perdeu.",
+   "ini": 42.16,
+   "fim": 47.6
+  },
+  {
+   "texto": "Só então ele viu o anjo, que avisou: sem ela, você já tava morto.",
+   "ini": 48.16,
+   "fim": 53.2
+  },
+  {
+   "texto": "Agora, a fonte.",
+   "ini": 54.08,
+   "fim": 55.6
+  },
+  {
+   "texto": "Em mil novecentos e sessenta e sete, acharam na Jordânia um texto antigo, escrito em gesso.",
+   "ini": 56.16,
+   "fim": 62.64
+  },
+  {
+   "texto": "Ele fala de um vidente chamado Balaão, filho de Beor.",
+   "ini": 63.12,
+   "fim": 66.96
+  },
+  {
+   "texto": "Não prova a história. Mas mostra que o nome dele corria por lá.",
+   "ini": 67.44,
+   "fim": 71.68
+  },
+  {
+   "texto": "Pra mim, essa história é sobre quem apanha por avisar.",
+   "ini": 72.24,
+   "fim": 76
+  },
+  {
+   "texto": "Todo mundo já bateu na jumenta errada.",
+   "ini": 76.48,
+   "fim": 79.12
+  }
+ ],
+ "palavras": [
+  {
+   "p": "Três",
+   "ini": 0,
+   "fim": 0.32,
+   "frase": 1
+  },
+  {
+   "p": "pancadas.",
+   "ini": 0.4,
+   "fim": 1.52,
+   "frase": 1
+  },
+  {
+   "p": "Foi",
+   "ini": 1.76,
+   "fim": 1.92,
+   "frase": 1
+  },
+  {
+   "p": "o",
+   "ini": 1.96,
+   "fim": 2,
+   "frase": 1
+  },
+  {
+   "p": "que",
+   "ini": 2.04,
+   "fim": 2.08,
+   "frase": 1
+  },
+  {
+   "p": "essa",
+   "ini": 2.2,
+   "fim": 2.32,
+   "frase": 1
+  },
+  {
+   "p": "jumenta",
+   "ini": 2.36,
+   "fim": 2.8,
+   "frase": 1
+  },
+  {
+   "p": "ganhou",
+   "ini": 2.88,
+   "fim": 3.28,
+   "frase": 1
+  },
+  {
+   "p": "por",
+   "ini": 3.36,
+   "fim": 3.44,
+   "frase": 1
+  },
+  {
+   "p": "salvar",
+   "ini": 3.52,
+   "fim": 3.92,
+   "frase": 1
+  },
+  {
+   "p": "o",
+   "ini": 3.96,
+   "fim": 4,
+   "frase": 1
+  },
+  {
+   "p": "dono.",
+   "ini": 4.08,
+   "fim": 4.48,
+   "frase": 1
+  },
+  {
+   "p": "Eu",
+   "ini": 4.96,
+   "fim": 5.04,
+   "frase": 2
+  },
+  {
+   "p": "sou",
+   "ini": 5.12,
+   "fim": 5.2,
+   "frase": 2
+  },
+  {
+   "p": "a",
+   "ini": 5.28,
+   "fim": 5.36,
+   "frase": 2
+  },
+  {
+   "p": "Zefa,",
+   "ini": 5.44,
+   "fim": 5.92,
+   "frase": 2
+  },
+  {
+   "p": "e",
+   "ini": 6.08,
+   "fim": 6.16,
+   "frase": 2
+  },
+  {
+   "p": "vou",
+   "ini": 6.24,
+   "fim": 6.4,
+   "frase": 2
+  },
+  {
+   "p": "defender",
+   "ini": 6.48,
+   "fim": 6.96,
+   "frase": 2
+  },
+  {
+   "p": "a",
+   "ini": 7.013,
+   "fim": 7.067,
+   "frase": 2
+  },
+  {
+   "p": "colega.",
+   "ini": 7.12,
+   "fim": 7.68,
+   "frase": 2
+  },
+  {
+   "p": "O",
+   "ini": 8.32,
+   "fim": 8.4,
+   "frase": 3
+  },
+  {
+   "p": "dono",
+   "ini": 8.56,
+   "fim": 8.96,
+   "frase": 3
+  },
+  {
+   "p": "era",
+   "ini": 9.04,
+   "fim": 9.2,
+   "frase": 3
+  },
+  {
+   "p": "Balaão,",
+   "ini": 9.28,
+   "fim": 10.08,
+   "frase": 3
+  },
+  {
+   "p": "um",
+   "ini": 10.12,
+   "fim": 10.16,
+   "frase": 3
+  },
+  {
+   "p": "vidente",
+   "ini": 10.24,
+   "fim": 10.64,
+   "frase": 3
+  },
+  {
+   "p": "famoso,",
+   "ini": 10.72,
+   "fim": 11.44,
+   "frase": 3
+  },
+  {
+   "p": "chamado",
+   "ini": 11.68,
+   "fim": 12.24,
+   "frase": 3
+  },
+  {
+   "p": "pra",
+   "ini": 12.32,
+   "fim": 12.4,
+   "frase": 3
+  },
+  {
+   "p": "amaldiçoar",
+   "ini": 12.48,
+   "fim": 13.2,
+   "frase": 3
+  },
+  {
+   "p": "um",
+   "ini": 13.24,
+   "fim": 13.28,
+   "frase": 3
+  },
+  {
+   "p": "povo.",
+   "ini": 13.36,
+   "fim": 13.84,
+   "frase": 3
+  },
+  {
+   "p": "No",
+   "ini": 14.4,
+   "fim": 14.48,
+   "frase": 4
+  },
+  {
+   "p": "caminho,",
+   "ini": 14.56,
+   "fim": 15.36,
+   "frase": 4
+  },
+  {
+   "p": "um",
+   "ini": 15.44,
+   "fim": 15.52,
+   "frase": 4
+  },
+  {
+   "p": "anjo",
+   "ini": 15.6,
+   "fim": 16,
+   "frase": 4
+  },
+  {
+   "p": "com",
+   "ini": 16.08,
+   "fim": 16.16,
+   "frase": 4
+  },
+  {
+   "p": "uma",
+   "ini": 16.24,
+   "fim": 16.32,
+   "frase": 4
+  },
+  {
+   "p": "espada",
+   "ini": 16.48,
+   "fim": 16.88,
+   "frase": 4
+  },
+  {
+   "p": "fechou",
+   "ini": 16.96,
+   "fim": 17.44,
+   "frase": 4
+  },
+  {
+   "p": "a",
+   "ini": 17.48,
+   "fim": 17.52,
+   "frase": 4
+  },
+  {
+   "p": "estrada.",
+   "ini": 17.68,
+   "fim": 18.4,
+   "frase": 4
+  },
+  {
+   "p": "O",
+   "ini": 18.64,
+   "fim": 18.72,
+   "frase": 5
+  },
+  {
+   "p": "vidente",
+   "ini": 18.84,
+   "fim": 19.28,
+   "frase": 5
+  },
+  {
+   "p": "não",
+   "ini": 19.32,
+   "fim": 19.44,
+   "frase": 5
+  },
+  {
+   "p": "viu",
+   "ini": 19.52,
+   "fim": 19.68,
+   "frase": 5
+  },
+  {
+   "p": "nada.",
+   "ini": 19.76,
+   "fim": 20.44,
+   "frase": 5
+  },
+  {
+   "p": "A",
+   "ini": 20.64,
+   "fim": 20.72,
+   "frase": 6
+  },
+  {
+   "p": "jumenta",
+   "ini": 20.76,
+   "fim": 21.2,
+   "frase": 6
+  },
+  {
+   "p": "viu.",
+   "ini": 21.28,
+   "fim": 21.68,
+   "frase": 6
+  },
+  {
+   "p": "Saiu",
+   "ini": 22.08,
+   "fim": 22.4,
+   "frase": 6
+  },
+  {
+   "p": "pro",
+   "ini": 22.48,
+   "fim": 22.64,
+   "frase": 6
+  },
+  {
+   "p": "campo.",
+   "ini": 22.84,
+   "fim": 23.12,
+   "frase": 6
+  },
+  {
+   "p": "Apanhou.",
+   "ini": 23.44,
+   "fim": 24.08,
+   "frase": 6
+  },
+  {
+   "p": "O",
+   "ini": 24.64,
+   "fim": 24.72,
+   "frase": 7
+  },
+  {
+   "p": "anjo",
+   "ini": 24.8,
+   "fim": 25.04,
+   "frase": 7
+  },
+  {
+   "p": "voltou,",
+   "ini": 25.24,
+   "fim": 25.84,
+   "frase": 7
+  },
+  {
+   "p": "numa",
+   "ini": 25.92,
+   "fim": 26.08,
+   "frase": 7
+  },
+  {
+   "p": "passagem",
+   "ini": 26.16,
+   "fim": 26.72,
+   "frase": 7
+  },
+  {
+   "p": "entre",
+   "ini": 26.88,
+   "fim": 27.04,
+   "frase": 7
+  },
+  {
+   "p": "dois",
+   "ini": 27.12,
+   "fim": 27.36,
+   "frase": 7
+  },
+  {
+   "p": "muros.",
+   "ini": 27.52,
+   "fim": 28,
+   "frase": 7
+  },
+  {
+   "p": "Ela",
+   "ini": 28.4,
+   "fim": 28.56,
+   "frase": 8
+  },
+  {
+   "p": "se",
+   "ini": 28.64,
+   "fim": 28.72,
+   "frase": 8
+  },
+  {
+   "p": "espremeu",
+   "ini": 28.8,
+   "fim": 29.44,
+   "frase": 8
+  },
+  {
+   "p": "e",
+   "ini": 29.6,
+   "fim": 29.68,
+   "frase": 8
+  },
+  {
+   "p": "amassou",
+   "ini": 29.76,
+   "fim": 30.24,
+   "frase": 8
+  },
+  {
+   "p": "o",
+   "ini": 30.32,
+   "fim": 30.4,
+   "frase": 8
+  },
+  {
+   "p": "pé",
+   "ini": 30.48,
+   "fim": 30.56,
+   "frase": 8
+  },
+  {
+   "p": "dele.",
+   "ini": 30.68,
+   "fim": 31.12,
+   "frase": 8
+  },
+  {
+   "p": "Apanhou",
+   "ini": 31.28,
+   "fim": 31.76,
+   "frase": 8
+  },
+  {
+   "p": "de",
+   "ini": 31.84,
+   "fim": 31.92,
+   "frase": 8
+  },
+  {
+   "p": "novo.",
+   "ini": 32,
+   "fim": 32.48,
+   "frase": 8
+  },
+  {
+   "p": "Na",
+   "ini": 32.96,
+   "fim": 33.04,
+   "frase": 9
+  },
+  {
+   "p": "terceira,",
+   "ini": 33.12,
+   "fim": 33.92,
+   "frase": 9
+  },
+  {
+   "p": "não",
+   "ini": 34,
+   "fim": 34.08,
+   "frase": 9
+  },
+  {
+   "p": "tinha",
+   "ini": 34.24,
+   "fim": 34.48,
+   "frase": 9
+  },
+  {
+   "p": "pra",
+   "ini": 34.56,
+   "fim": 34.72,
+   "frase": 9
+  },
+  {
+   "p": "onde",
+   "ini": 34.88,
+   "fim": 35.04,
+   "frase": 9
+  },
+  {
+   "p": "ir.",
+   "ini": 35.16,
+   "fim": 35.36,
+   "frase": 9
+  },
+  {
+   "p": "Ela",
+   "ini": 35.68,
+   "fim": 35.84,
+   "frase": 9
+  },
+  {
+   "p": "deitou.",
+   "ini": 35.92,
+   "fim": 36.48,
+   "frase": 9
+  },
+  {
+   "p": "Ele",
+   "ini": 36.96,
+   "fim": 37.12,
+   "frase": 10
+  },
+  {
+   "p": "pegou",
+   "ini": 37.2,
+   "fim": 37.44,
+   "frase": 10
+  },
+  {
+   "p": "a",
+   "ini": 37.52,
+   "fim": 37.6,
+   "frase": 10
+  },
+  {
+   "p": "vara.",
+   "ini": 37.68,
+   "fim": 38.08,
+   "frase": 10
+  },
+  {
+   "p": "Aí",
+   "ini": 38.48,
+   "fim": 38.72,
+   "frase": 11
+  },
+  {
+   "p": "a",
+   "ini": 38.76,
+   "fim": 38.8,
+   "frase": 11
+  },
+  {
+   "p": "jumenta",
+   "ini": 38.84,
+   "fim": 39.28,
+   "frase": 11
+  },
+  {
+   "p": "falou:",
+   "ini": 39.36,
+   "fim": 39.76,
+   "frase": 11
+  },
+  {
+   "p": "o",
+   "ini": 40.16,
+   "fim": 40.24,
+   "frase": 11
+  },
+  {
+   "p": "que",
+   "ini": 40.32,
+   "fim": 40.4,
+   "frase": 11
+  },
+  {
+   "p": "foi",
+   "ini": 40.56,
+   "fim": 40.72,
+   "frase": 11
+  },
+  {
+   "p": "que",
+   "ini": 40.76,
+   "fim": 40.8,
+   "frase": 11
+  },
+  {
+   "p": "eu",
+   "ini": 40.84,
+   "fim": 40.88,
+   "frase": 11
+  },
+  {
+   "p": "te",
+   "ini": 40.96,
+   "fim": 41.12,
+   "frase": 11
+  },
+  {
+   "p": "fiz?",
+   "ini": 41.2,
+   "fim": 41.76,
+   "frase": 11
+  },
+  {
+   "p": "E",
+   "ini": 42.16,
+   "fim": 42.24,
+   "frase": 12
+  },
+  {
+   "p": "olha",
+   "ini": 42.32,
+   "fim": 42.48,
+   "frase": 12
+  },
+  {
+   "p": "a",
+   "ini": 42.52,
+   "fim": 42.56,
+   "frase": 12
+  },
+  {
+   "p": "cena:",
+   "ini": 42.64,
+   "fim": 43.44,
+   "frase": 12
+  },
+  {
+   "p": "o",
+   "ini": 43.52,
+   "fim": 43.6,
+   "frase": 12
+  },
+  {
+   "p": "homem",
+   "ini": 43.72,
+   "fim": 44,
+   "frase": 12
+  },
+  {
+   "p": "respondeu.",
+   "ini": 44.08,
+   "fim": 44.96,
+   "frase": 12
+  },
+  {
+   "p": "Discutiu",
+   "ini": 45.28,
+   "fim": 45.92,
+   "frase": 12
+  },
+  {
+   "p": "com",
+   "ini": 46,
+   "fim": 46.16,
+   "frase": 12
+  },
+  {
+   "p": "ela.",
+   "ini": 46.24,
+   "fim": 46.56,
+   "frase": 12
+  },
+  {
+   "p": "E",
+   "ini": 46.88,
+   "fim": 46.96,
+   "frase": 12
+  },
+  {
+   "p": "perdeu.",
+   "ini": 47.04,
+   "fim": 47.6,
+   "frase": 12
+  },
+  {
+   "p": "Só",
+   "ini": 48.16,
+   "fim": 48.32,
+   "frase": 13
+  },
+  {
+   "p": "então",
+   "ini": 48.44,
+   "fim": 48.72,
+   "frase": 13
+  },
+  {
+   "p": "ele",
+   "ini": 48.84,
+   "fim": 48.96,
+   "frase": 13
+  },
+  {
+   "p": "viu",
+   "ini": 49.04,
+   "fim": 49.2,
+   "frase": 13
+  },
+  {
+   "p": "o",
+   "ini": 49.24,
+   "fim": 49.28,
+   "frase": 13
+  },
+  {
+   "p": "anjo,",
+   "ini": 49.36,
+   "fim": 49.84,
+   "frase": 13
+  },
+  {
+   "p": "que",
+   "ini": 49.88,
+   "fim": 49.92,
+   "frase": 13
+  },
+  {
+   "p": "avisou:",
+   "ini": 50,
+   "fim": 50.56,
+   "frase": 13
+  },
+  {
+   "p": "sem",
+   "ini": 50.96,
+   "fim": 51.2,
+   "frase": 13
+  },
+  {
+   "p": "ela,",
+   "ini": 51.28,
+   "fim": 51.76,
+   "frase": 13
+  },
+  {
+   "p": "você",
+   "ini": 51.8,
+   "fim": 52,
+   "frase": 13
+  },
+  {
+   "p": "já",
+   "ini": 52.08,
+   "fim": 52.24,
+   "frase": 13
+  },
+  {
+   "p": "tava",
+   "ini": 52.32,
+   "fim": 52.56,
+   "frase": 13
+  },
+  {
+   "p": "morto.",
+   "ini": 52.72,
+   "fim": 53.2,
+   "frase": 13
+  },
+  {
+   "p": "Agora,",
+   "ini": 54.08,
+   "fim": 54.8,
+   "frase": 14
+  },
+  {
+   "p": "a",
+   "ini": 54.84,
+   "fim": 54.88,
+   "frase": 14
+  },
+  {
+   "p": "fonte.",
+   "ini": 55.04,
+   "fim": 55.6,
+   "frase": 14
+  },
+  {
+   "p": "Em",
+   "ini": 56.16,
+   "fim": 56.32,
+   "frase": 15
+  },
+  {
+   "p": "mil",
+   "ini": 56.4,
+   "fim": 56.48,
+   "frase": 15
+  },
+  {
+   "p": "novecentos",
+   "ini": 56.56,
+   "fim": 57.2,
+   "frase": 15
+  },
+  {
+   "p": "e",
+   "ini": 57.28,
+   "fim": 57.36,
+   "frase": 15
+  },
+  {
+   "p": "sessenta",
+   "ini": 57.44,
+   "fim": 57.76,
+   "frase": 15
+  },
+  {
+   "p": "e",
+   "ini": 57.84,
+   "fim": 58,
+   "frase": 15
+  },
+  {
+   "p": "sete,",
+   "ini": 58.12,
+   "fim": 58.64,
+   "frase": 15
+  },
+  {
+   "p": "acharam",
+   "ini": 58.72,
+   "fim": 59.2,
+   "frase": 15
+  },
+  {
+   "p": "na",
+   "ini": 59.28,
+   "fim": 59.36,
+   "frase": 15
+  },
+  {
+   "p": "Jordânia",
+   "ini": 59.44,
+   "fim": 60,
+   "frase": 15
+  },
+  {
+   "p": "um",
+   "ini": 60.08,
+   "fim": 60.16,
+   "frase": 15
+  },
+  {
+   "p": "texto",
+   "ini": 60.24,
+   "fim": 60.56,
+   "frase": 15
+  },
+  {
+   "p": "antigo,",
+   "ini": 60.64,
+   "fim": 61.36,
+   "frase": 15
+  },
+  {
+   "p": "escrito",
+   "ini": 61.48,
+   "fim": 61.84,
+   "frase": 15
+  },
+  {
+   "p": "em",
+   "ini": 61.92,
+   "fim": 62,
+   "frase": 15
+  },
+  {
+   "p": "gesso.",
+   "ini": 62.08,
+   "fim": 62.64,
+   "frase": 15
+  },
+  {
+   "p": "Ele",
+   "ini": 63.12,
+   "fim": 63.28,
+   "frase": 16
+  },
+  {
+   "p": "fala",
+   "ini": 63.36,
+   "fim": 63.68,
+   "frase": 16
+  },
+  {
+   "p": "de",
+   "ini": 63.72,
+   "fim": 63.76,
+   "frase": 16
+  },
+  {
+   "p": "um",
+   "ini": 63.84,
+   "fim": 63.88,
+   "frase": 16
+  },
+  {
+   "p": "vidente",
+   "ini": 63.92,
+   "fim": 64.48,
+   "frase": 16
+  },
+  {
+   "p": "chamado",
+   "ini": 64.56,
+   "fim": 64.96,
+   "frase": 16
+  },
+  {
+   "p": "Balaão,",
+   "ini": 65.04,
+   "fim": 65.92,
+   "frase": 16
+  },
+  {
+   "p": "filho",
+   "ini": 66,
+   "fim": 66.24,
+   "frase": 16
+  },
+  {
+   "p": "de",
+   "ini": 66.32,
+   "fim": 66.4,
+   "frase": 16
+  },
+  {
+   "p": "Beor.",
+   "ini": 66.48,
+   "fim": 66.96,
+   "frase": 16
+  },
+  {
+   "p": "Não",
+   "ini": 67.44,
+   "fim": 67.52,
+   "frase": 17
+  },
+  {
+   "p": "prova",
+   "ini": 67.68,
+   "fim": 68,
+   "frase": 17
+  },
+  {
+   "p": "a",
+   "ini": 68.04,
+   "fim": 68.08,
+   "frase": 17
+  },
+  {
+   "p": "história.",
+   "ini": 68.2,
+   "fim": 68.84,
+   "frase": 17
+  },
+  {
+   "p": "Mas",
+   "ini": 69.04,
+   "fim": 69.28,
+   "frase": 17
+  },
+  {
+   "p": "mostra",
+   "ini": 69.4,
+   "fim": 69.76,
+   "frase": 17
+  },
+  {
+   "p": "que",
+   "ini": 69.84,
+   "fim": 69.92,
+   "frase": 17
+  },
+  {
+   "p": "o",
+   "ini": 69.96,
+   "fim": 70,
+   "frase": 17
+  },
+  {
+   "p": "nome",
+   "ini": 70.12,
+   "fim": 70.24,
+   "frase": 17
+  },
+  {
+   "p": "dele",
+   "ini": 70.4,
+   "fim": 70.64,
+   "frase": 17
+  },
+  {
+   "p": "corria",
+   "ini": 70.72,
+   "fim": 71.12,
+   "frase": 17
+  },
+  {
+   "p": "por",
+   "ini": 71.2,
+   "fim": 71.36,
+   "frase": 17
+  },
+  {
+   "p": "lá.",
+   "ini": 71.48,
+   "fim": 71.68,
+   "frase": 17
+  },
+  {
+   "p": "Pra",
+   "ini": 72.24,
+   "fim": 72.4,
+   "frase": 18
+  },
+  {
+   "p": "mim,",
+   "ini": 72.48,
+   "fim": 72.96,
+   "frase": 18
+  },
+  {
+   "p": "essa",
+   "ini": 73.04,
+   "fim": 73.2,
+   "frase": 18
+  },
+  {
+   "p": "história",
+   "ini": 73.28,
+   "fim": 73.84,
+   "frase": 18
+  },
+  {
+   "p": "é",
+   "ini": 73.92,
+   "fim": 74,
+   "frase": 18
+  },
+  {
+   "p": "sobre",
+   "ini": 74.08,
+   "fim": 74.32,
+   "frase": 18
+  },
+  {
+   "p": "quem",
+   "ini": 74.4,
+   "fim": 74.56,
+   "frase": 18
+  },
+  {
+   "p": "apanha",
+   "ini": 74.8,
+   "fim": 75.12,
+   "frase": 18
+  },
+  {
+   "p": "por",
+   "ini": 75.2,
+   "fim": 75.28,
+   "frase": 18
+  },
+  {
+   "p": "avisar.",
+   "ini": 75.36,
+   "fim": 76,
+   "frase": 18
+  },
+  {
+   "p": "Todo",
+   "ini": 76.48,
+   "fim": 76.8,
+   "frase": 19
+  },
+  {
+   "p": "mundo",
+   "ini": 76.88,
+   "fim": 77.2,
+   "frase": 19
+  },
+  {
+   "p": "já",
+   "ini": 77.24,
+   "fim": 77.36,
+   "frase": 19
+  },
+  {
+   "p": "bateu",
+   "ini": 77.44,
+   "fim": 77.76,
+   "frase": 19
+  },
+  {
+   "p": "na",
+   "ini": 77.84,
+   "fim": 77.92,
+   "frase": 19
+  },
+  {
+   "p": "jumenta",
+   "ini": 77.96,
+   "fim": 78.32,
+   "frase": 19
+  },
+  {
+   "p": "errada.",
+   "ini": 78.44,
+   "fim": 79.12,
+   "frase": 19
+  }
+ ]
+}
