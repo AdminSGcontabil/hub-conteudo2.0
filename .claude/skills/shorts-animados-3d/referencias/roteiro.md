@@ -40,3 +40,5 @@ Escreva uma de cada tipo:
 - [ ] Tirando uma frase qualquer, a história quebra? Se não quebra, corte a frase.
 - [ ] A virada foi plantada antes, sem ser entregue?
 - [ ] Todo fato apresentado como real tem fonte?
+- [ ] O que é encenação minha está marcado como encenação ao mostrar o roteiro?
+- [ ] Contei as palavras com o ritmo da voz escolhida? (Joana: 2,3 por segundo; Duarte: cerca de 2,6)

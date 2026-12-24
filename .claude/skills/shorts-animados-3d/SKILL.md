@@ -1,6 +1,6 @@
 ---
 name: shorts-animados-3d
-description: Cria shorts verticais animados em 3D desenhados por código (personagens 2D de cabeça redonda em mundo 3D, contorno a tinta, câmera de cinema, narração e legenda palavra por palavra), do tema ao MP4 pronto. Use quando o usuário pedir short animado, vídeo de história animada, desenho animado para Shorts, Reels ou TikTok, "vídeo estilo relatando histórias", ou der um tema, roteiro ou narração para animar. Não usa gerador de vídeo por IA.
+description: Cria shorts verticais animados em 3D desenhados por código (personagens 2D de cabeça redonda em mundo 3D, contorno a tinta, câmera de cinema, narração e legenda palavra por palavra), do tema ao MP4 pronto. Use quando o usuário pedir short animado, vídeo de história animada, desenho animado para Shorts, Reels ou TikTok, "vídeo estilo relatando histórias", ou der um tema, roteiro ou narração para animar, ou pedir capa, legenda, título, descrição ou tags de um vídeo do canal. Não usa gerador de vídeo por IA.
 ---
 
 # Shorts animados em 3D, do tema ao MP4
@@ -68,7 +68,9 @@ Leia `referencias/motor.md` e use `historia.js` (vem com o exemplo pronto) como 
 node ferramentas/render.mjs folha      # início, meio e fim de cada plano em folha.jpg
 ```
 
-**Olhe a folha** e passe `referencias/revisao.md`. Corrija até cada plano ter nota 8 ou mais, e só então mostre ao usuário com uma linha por plano. Ajuste pedido é ajuste cirúrgico: mexa só no plano citado.
+**Olhe a folha** e passe `referencias/revisao.md`. **Estilo ou personagem novo:** antes da folha inteira, mostre o elenco parado e uma cena curta em movimento, e espere a reação. Aprovado, o personagem não muda de cara até o último quadro.
+
+Corrija até cada plano ter nota 8 ou mais, e só então mostre ao usuário com uma linha por plano. Ajuste pedido é ajuste cirúrgico: mexa só no plano citado.
 
 ### 7. Som, render e entrega
 
@@ -78,7 +80,7 @@ python3 ferramentas/som.py --clima misterio   # a trilha varia com o roteiro; --
 bash ferramentas/finalizar.sh saida.mp4
 ```
 
-O `som.py` lê os sons que o render exporta em `info.json`: mudou `historia.js`, rode a folha antes dele. Abra `conferencia.jpg` e leia a conferência impressa. Entregue o MP4 com título, descrição e 3 a 5 hashtags. Diga o que não verificou: você não ouve o áudio, então peça que o usuário escute antes de postar.
+O `som.py` lê os sons que o render exporta em `info.json`: mudou `historia.js`, rode a folha antes dele. Abra `conferencia.jpg` e leia a conferência impressa. Entregue o MP4 com o pacote de `referencias/publicacao.md`: capa (`ferramentas/capa.mjs`), título, descrição, tags, legenda do Instagram e comentário fixado. Diga o que não verificou: você não ouve o áudio, então peça que o usuário escute antes de postar.
 
 ## Canal
 Para série ou calendário, leia `referencias/canal.md`. Vídeo longo em 16:9: `--deitado` no `render.mjs`. Guarde o elenco num `elenco.js` compartilhado para o personagem ser o mesmo em todo vídeo.

@@ -24,6 +24,7 @@ Veja `referencias/historias.md` (seleção pronta) e `referencias/conteudo.md` (
 
 ## 3. Escrever
 - Leia o capítulo com `--texto`. **O versículo manda**; resumo, cenas e curiosidades são apoio.
+- **Não misture relatos.** Os magos chegam a uma casa (Mt 2), não à manjedoura de Lucas 2. O que o texto não diz é tradição ou encenação: diga qual.
 - Conte com palavras próprias. Cite no máximo uma frase curta do texto por vídeo.
 - Diga de onde vem cada coisa: "o texto conta", "uma inscrição mostra", "estudiosos discutem". Nunca transforme hipótese em certeza.
 - Em tema disputado entre tradições, mostre as leituras sem escolher a certa.
@@ -37,7 +38,7 @@ Veja `referencias/historias.md` (seleção pronta) e `referencias/conteudo.md` (
 - Imagem do app é ilustração por IA. Mantenha a marca "reconstrução hipotética" ou avise na descrição.
 
 ## 5. Entregar
-Na descrição: referência bíblica (ex.: Daniel 5) e, se houver citação literal, o crédito:
+Siga `../shorts-animados-3d/referencias/publicacao.md`. Na descrição: referência bíblica (ex.: Daniel 5) e, se houver citação literal, o crédito:
 
 > Texto bíblico: Biblica® Open Nova Bíblia Viva™, © 2007, 2010 Biblica, Inc. Licença CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)
 
