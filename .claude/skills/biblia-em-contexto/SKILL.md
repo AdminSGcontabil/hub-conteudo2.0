@@ -33,12 +33,12 @@ Veja `referencias/historias.md` (seleção pronta) e `referencias/conteudo.md` (
 
 ## 4. Produzir
 - **Para canal que quer monetizar:** leia `../shorts-animados-3d/referencias/monetizacao.md`. Recontar o capítulo não basta: junte a leitura do usuário, o contexto histórico e o que se discute.
-- **Short animado:** siga a skill `shorts-animados-3d`, com as duas paradas para aprovação.
+- **Short animado:** siga a skill `historias-biblicas-qualidade` (ilustração anime/comic). O estilo 3D de `shorts-animados-3d` só quando o usuário pedir.
 - **Vídeo com as imagens do app:** são cenas horizontais e retratos em estilo de documentário. As de pacote medem cerca de 1024x572; em vídeo vertical, faça movimento sobre recorte e confira a nitidez.
 - Imagem do app é ilustração por IA. Mantenha a marca "reconstrução hipotética" ou avise na descrição.
 
 ## 5. Entregar
-Siga `../shorts-animados-3d/referencias/publicacao.md`. Na descrição: referência bíblica (ex.: Daniel 5) e, se houver citação literal, o crédito:
+Siga a seção 9 de `../historias-biblicas-qualidade/SKILL.md`. Na descrição: referência bíblica (ex.: Daniel 5) e, se houver citação literal, o crédito:
 
 > Texto bíblico: Biblica® Open Nova Bíblia Viva™, © 2007, 2010 Biblica, Inc. Licença CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0)
 

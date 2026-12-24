@@ -2,6 +2,8 @@
 
 **Regra do usuário (24/12/2026):** a Zefa entra só nos vídeos que combinam com ela. Os outros temas usam um personagem que combine com o assunto, ou a Cida, que serve para qualquer um. Nem todo vídeo precisa de apresentador.
 
+**Estilo novo (24/12/2026):** os desenhos daqui são do estilo 3D. Nos vídeos bíblicos, cada um precisa ser redesenhado em anime/comic e aprovado antes (skill `historias-biblicas-qualidade`). A Zefa passa a usar lacinho vermelho.
+
 | Personagem | Quem é | Use em | Arquivo |
 |---|---|---|---|
 | **Cida** (geral) | arqueóloga curiosa, de lupa | qualquer tema, fontes, arqueologia, assunto sério | `elenco-tematico.js` |

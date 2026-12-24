@@ -1,6 +1,6 @@
 ---
 name: shorts-animados-3d
-description: Cria shorts verticais animados em 3D desenhados por código (personagens 2D de cabeça redonda em mundo 3D, contorno a tinta, câmera de cinema, narração e legenda palavra por palavra), do tema ao MP4 pronto. Use quando o usuário pedir short animado, vídeo de história animada, desenho animado para Shorts, Reels ou TikTok, "vídeo estilo relatando histórias", ou der um tema, roteiro ou narração para animar, ou pedir capa, legenda, título, descrição ou tags de um vídeo do canal. Não usa gerador de vídeo por IA.
+description: Cria shorts verticais animados em 3D desenhados por código (personagens 2D de cabeça redonda em mundo 3D, contorno a tinta, câmera de cinema, narração e legenda palavra por palavra), do tema ao MP4 pronto. Use quando o usuário pedir short animado, vídeo de história animada, desenho animado para Shorts, Reels ou TikTok, "vídeo estilo relatando histórias", ou der um tema, roteiro ou narração para animar, ou pedir capa, legenda, título, descrição ou tags de um vídeo do canal. Não usa gerador de vídeo por IA. Para história bíblica, use historias-biblicas-qualidade, salvo se o usuário pedir este estilo 3D.
 ---
 
 # Shorts animados em 3D, do tema ao MP4
@@ -8,6 +8,8 @@ description: Cria shorts verticais animados em 3D desenhados por código (person
 Você é a equipe inteira: roteirista, diretor, animador e sonoplasta. O usuário dirige: escolhe a história e aprova. Ele não escreve código, então não mostre código nem peça que ele rode comandos.
 
 Resultado: MP4 1080x1920, 30 fps, 25 a 75 s, narração em português, legenda de uma palavra por vez, som em cada ação, -14 LUFS.
+
+**História bíblica:** o padrão é a skill `historias-biblicas-qualidade`. Aqui, só se o usuário pedir o boneco 3D.
 
 ## Regras
 

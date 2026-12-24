@@ -24,7 +24,7 @@ Regras lidas nas páginas oficiais em 23/12/2026. **Mudam: releia antes de orien
 
 ## O que faz o vídeo ser do usuário
 1. **Contribuição do autor**, em todo vídeo: opinião, comparação, dúvida ou descoberta dita por ele. Pergunte; **nunca invente uma e atribua a ele**.
-2. **Pesquisa à vista:** pelo menos um momento do tipo "o texto diz X, mas os arqueólogos discutem Y", com a fonte na descrição.
+2. **Pesquisa à vista:** pelo menos um momento do tipo "o texto diz X, mas os arqueólogos discutem Y", com a fonte na descrição (em vídeo bíblico, sem link: a narração cita o nome e o link fica em `publicacao.md`).
 3. **Rosto do canal:** apresentador animado próprio, com nome, jeito e opinião, que reage e comenta. Não use o elenco padrão da skill sem mudar: o mesmo estilo é vendido em curso e aparece em outros canais.
 4. **Voz:** de preferência a do usuário, gravada ou clonada com autorização dele. Voz de catálogo não é proibida, mas é a mesma de outros canais.
 5. **Cada vídeo com sua estrutura, sua trilha e seu ambiente:** `variedade.py` confere.
@@ -64,5 +64,5 @@ Guarde por vídeo: roteiro com as versões, fontes, ficha, arquivos da animaçã
 - [ ] Todos têm a contribuição do autor?
 - [ ] A página "Sobre" diz quem faz, como pesquisa e como anima?
 - [ ] Títulos e capas não seguem uma única fórmula?
-- [ ] Descrições têm fontes?
+- [ ] As fontes estão citadas no vídeo ou guardadas em `publicacao.md`?
 - [ ] Nada de vídeo quase igual a outro no canal? Avise o usuário e deixe que ele decida o que fazer: o YouTube pede para não apagar vídeos durante a análise.

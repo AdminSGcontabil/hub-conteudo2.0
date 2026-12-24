@@ -1,5 +1,7 @@
 # Pacote de publicação
 
+> Vídeo bíblico: capa, descrição, tags e comentário seguem `../../historias-biblicas-qualidade/SKILL.md` (capa azul-marinho e dourado, descrição curta **sem links**, 20 tags). Isto vale para os demais.
+
 Entregue junto com o MP4 final e guarde em `canal/roteiros/<vídeo>/publicacao.md`: capa, título, descrição, tags, legenda do Instagram e comentário fixado.
 
 ## Capa
