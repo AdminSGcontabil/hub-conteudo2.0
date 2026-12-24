@@ -2,7 +2,7 @@
 
 - **Uma promessa só:** "histórias absurdas em um minuto". Todo vídeo cumpre.
 - **Longo e short:** o longo gera receita, o short traz gente. Planeje o longo primeiro.
-- **Mesma cara:** apresentador, voz e legenda fixos. Mudam história, estrutura, ambiente, trilha e fecho.
+- **Mesma cara:** estilo do desenho e legenda fixos. O apresentador vem do elenco em `canal/apresentadores/LEIA.md`, escolhido pelo tema, e cada um mantém a própria voz. Mudam história, estrutura, ambiente, trilha e fecho.
 - **Fila de temas:** mantenha 10 em `temas.md`, com título, gancho, virada, fonte e nota de 0 a 10 para gancho, imagem e virada. Produza os que somam 24 ou mais.
 - **Publicação:** capa, título, descrição, tags e legenda em `publicacao.md`.
 - **Medir:** além de views, olhe comentários, salvamentos e pedidos de continuação.

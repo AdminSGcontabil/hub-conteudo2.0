@@ -1,10 +1,10 @@
 // Três apresentadores do canal. Prancheta 600x1000, solas em y=960.
 import { forma, traco, junta, TINTA_COR as TI } from '/motor/personagens.js';
-const lim = (v, a, b) => Math.max(a, Math.min(b, v)), E = p => p.rosto || 'neutro';
-const curva = (c, cor, larg, fn) => { c.beginPath(); fn(); c.lineCap = c.lineJoin = 'round'; c.lineWidth = larg; c.strokeStyle = cor; c.stroke(); };
-const membro = (c, pts, larg, cor) => { traco(c, pts, larg + 20); traco(c, pts, larg, cor); };
+export const lim = (v, a, b) => Math.max(a, Math.min(b, v)), E = p => p.rosto || 'neutro';
+export const curva = (c, cor, larg, fn) => { c.beginPath(); fn(); c.lineCap = c.lineJoin = 'round'; c.lineWidth = larg; c.strokeStyle = cor; c.stroke(); };
+export const membro = (c, pts, larg, cor) => { traco(c, pts, larg + 20); traco(c, pts, larg, cor); };
 // olhos: lista de [x, y, r]; pálpebra e sobrancelha mudam com a emoção
-function olhos(c, L, p, { pele, sob = TI, grossa = 13, iris = TI }) {
+export function olhos(c, L, p, { pele, sob = TI, grossa = 13, iris = TI }) {
   const e = E(p), o = p.olhar || [0, 0];
   L.forEach(([x, y, r], i) => { const s = i ? 1 : -1;
     if (e === 'rindo' || e === 'feliz' && p.piscar || p.piscar && e !== 'susto') { curva(c, TI, 12, () => e === 'rindo' ? c.arc(x, y + r * .4, r * .8, Math.PI * 1.1, Math.PI * 1.9) : c.arc(x, y - r * .3, r * .8, .15, Math.PI - .15)); }
@@ -12,14 +12,14 @@ function olhos(c, L, p, { pele, sob = TI, grossa = 13, iris = TI }) {
       const cai = { esperto: i ? .2 : .85, raiva: .55, triste: .4, tedio: .9 }[e] || 0; if (cai) { c.save(); c.beginPath(); c.ellipse(x, y, R * .92 + 5, R + 5, 0, 0, 7); c.clip(); c.translate(x, y - R + cai * R); c.rotate(e === 'raiva' ? -s * .4 : e === 'triste' ? s * .35 : 0); c.fillStyle = pele; c.fillRect(-R * 2, -R * 3, R * 4, R * 3); traco(c, [[-R * 1.6, 0], [R * 1.6, 0]], 10); c.restore(); } }
     const sobe = { susto: -26, esperto: i ? -24 : 4, feliz: -8, rindo: -12, raiva: 12, triste: -4 }[e] || 0, g = { raiva: s * 16, triste: -s * 15, esperto: i ? -6 : 5 }[e] || 0; curva(c, sob, grossa, () => { c.moveTo(x - r, y - r - 20 + sobe - g); c.quadraticCurveTo(x, y - r - 34 + sobe, x + r, y - r - 20 + sobe + g); }); });
 }
-function boca(c, x, y, w, p) {
+export function boca(c, x, y, w, p) {
   const e = E(p), f = lim(p.fala || 0, 0, 1);
   if (f > .05 || e === 'susto' || e === 'rindo') { const h = e === 'susto' ? w * .5 : w * (.18 + .5 * Math.max(f, e === 'rindo' ? .7 : 0)), l = e === 'susto' ? w * .42 : w * .72; c.save(); forma(c, '#5b1626', 10, () => e === 'susto' ? c.ellipse(x, y + 4, l, h, 0, 0, 7) : (c.moveTo(x - l, y - 6), c.quadraticCurveTo(x, y + 4, x + l, y - 6), c.quadraticCurveTo(x + l * .7, y + h * 1.7, x, y + h * 1.7), c.quadraticCurveTo(x - l * .7, y + h * 1.7, x - l, y - 6))); c.clip(); c.fillStyle = '#e8737a'; c.beginPath(); c.ellipse(x, y + h * 1.7, l * .6, h * .7, 0, 0, 7); c.fill(); if (e !== 'susto') { c.fillStyle = '#fffdf6'; c.fillRect(x - l * .7, y - 12, l * 1.4, 16); } c.restore(); return; }
   const k = { feliz: 20, neutro: 7, esperto: 10, triste: -18, raiva: -12, tedio: 0 }[e] ?? 6; curva(c, TI, 11, () => { c.moveTo(x - w * .6, y + (e === 'esperto' ? 8 : 0)); c.quadraticCurveTo(x, y + k * 1.6, x + w * .6, y - (e === 'esperto' ? 14 : 0)); });
 }
-const braco = (c, s, o, p, { manga, larg = 44, pele, osso = 118, punho }) => { const m = p[s < 0 ? 'maoE' : 'maoD'] || [s * 46, 190], d = Math.hypot(...m), k = Math.min(1, osso * 1.96 / d), h = [o[0] + m[0] * k, o[1] + m[1] * k], j = junta(o, h, osso, m[1] < 0 ? s : -s); membro(c, [o, j, h], larg, manga); if (punho) { const a = Math.atan2(h[1] - j[1], h[0] - j[0]); c.save(); c.translate(...h); c.rotate(a); forma(c, punho, 9, () => c.roundRect(-20, -larg * .72, 26, larg * 1.44, 8)); c.restore(); } return h; };
-const mao = (c, h, pele, dedo) => { forma(c, pele, 10, () => c.arc(...h, 27, 0, 7)); if (dedo) { traco(c, [h, [h[0], h[1] - 52]], 32); traco(c, [h, [h[0], h[1] - 52]], 15, pele); } };
-const pernas = (c, p, { q, y, abre, cor, larg, pe }) => { const a = p.anda || 0, t = p.passo || 0; for (const s of [-1, 1]) { const f = t + (s > 0 ? Math.PI : 0), P = [q + s * abre + Math.sin(f) * 46 * a, 936 - Math.max(0, Math.cos(f)) * 30 * a]; membro(c, [[q + s * abre, y], P], larg, cor); pe(c, P, s); } };
+export const braco = (c, s, o, p, { manga, larg = 44, pele, osso = 118, punho }) => { const m = p[s < 0 ? 'maoE' : 'maoD'] || [s * 46, 190], d = Math.hypot(...m), k = Math.min(1, osso * 1.96 / d), h = [o[0] + m[0] * k, o[1] + m[1] * k], j = junta(o, h, osso, m[1] < 0 ? s : -s); membro(c, [o, j, h], larg, manga); if (punho) { const a = Math.atan2(h[1] - j[1], h[0] - j[0]); c.save(); c.translate(...h); c.rotate(a); forma(c, punho, 9, () => c.roundRect(-20, -larg * .72, 26, larg * 1.44, 8)); c.restore(); } return h; };
+export const mao = (c, h, pele, dedo) => { forma(c, pele, 10, () => c.arc(...h, 27, 0, 7)); if (dedo) { traco(c, [h, [h[0], h[1] - 52]], 32); traco(c, [h, [h[0], h[1] - 52]], 15, pele); } };
+export const pernas = (c, p, { q, y, abre, cor, larg, pe }) => { const a = p.anda || 0, t = p.passo || 0; for (const s of [-1, 1]) { const f = t + (s > 0 ? Math.PI : 0), P = [q + s * abre + Math.sin(f) * 46 * a, 936 - Math.max(0, Math.cos(f)) * 30 * a]; membro(c, [[q + s * abre, y], P], larg, cor); pe(c, P, s); } };
 
 // ---------- 1. Seu Tinta: escriba velho, magro, manchado de tinta
 export const tinta = { desenho(c, p) {
@@ -50,7 +50,7 @@ export const tinta = { desenho(c, p) {
   c.restore();
   mao(c, hE, pele); const hD = braco(c, 1, [386, 486], p, { manga: man, larg: 46, punho: '#e8c56a' }); p.itemD === 'rolo' && rolo(c, ...hD); mao(c, hD, pele, p.dedo);
 } };
-const rolo = (c, x, y) => { c.save(); c.translate(x, y - 62); c.rotate(.1); c.scale(.72, .72); forma(c, '#f6e8c0', 13, () => c.rect(-62, -104, 124, 208)); for (let i = 0; i < 5; i++) traco(c, [[-40, -70 + i * 32], [i % 2 ? 16 : 40, -70 + i * 32]], 9, '#6b4a3a'); for (const q of [-108, 108]) { traco(c, [[-84, q], [84, q]], 36); traco(c, [[-84, q], [84, q]], 17, '#a5522f'); } c.restore(); };
+export const rolo = (c, x, y) => { c.save(); c.translate(x, y - 62); c.rotate(.1); c.scale(.72, .72); forma(c, '#f6e8c0', 13, () => c.rect(-62, -104, 124, 208)); for (let i = 0; i < 5; i++) traco(c, [[-40, -70 + i * 32], [i % 2 ? 16 : 40, -70 + i * 32]], 9, '#6b4a3a'); for (const q of [-108, 108]) { traco(c, [[-84, q], [84, q]], 36); traco(c, [[-84, q], [84, q]], 17, '#a5522f'); } c.restore(); };
 
 // ---------- 2. Zefa: jumenta em pé, teimosa, com alforje de documentos
 export const zefa = { desenho(c, p) {
