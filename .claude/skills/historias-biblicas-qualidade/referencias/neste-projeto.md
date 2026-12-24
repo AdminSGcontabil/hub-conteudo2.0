@@ -30,6 +30,12 @@ Simulado na Magnific em 24/12/2026. Mudam: simule de novo com `simulate_cost` e 
 
 A montagem com cenas geradas (camadas, legenda dourada, mistura do som) **ainda não tem ferramenta pronta**: o `render.mjs` só desenha o mundo 3D. Crie-a no primeiro vídeo e guarde em `ferramentas/`.
 
+## Lições do teste de 24/12/2026
+- Nano Banana 3 com a folha como referência "SOMENTE para o estilo de traço" manteve o estilo e acertou a cena de primeira.
+- **O gerador de vídeo inventa fato.** O Kling abriu a caixa e criou um rastro mágico de luz da estrela, que o texto não diz. Peça uma ação só e simples, diga o que fica igual ("a caixa continua fechada") e ponha `magic light, glowing trail, opening box, turning around` no `negativePrompt`. Confira o clipe quadro a quadro contra o versículo.
+- O clipe sai em 24 fps: converta para 30 na montagem.
+- Fichas aprovadas e folhas: `canal/apresentadores/estilo-anime/`.
+
 ## Decisões
 - **Fidelidade:** opinião do autor, arqueologia e tradição podem entrar, desde que a narração diga que não são o texto bíblico.
 - **Fontes externas:** ficam em `publicacao.md`, nunca como link na descrição. Se importar para a história, a narração cita o nome da fonte.
