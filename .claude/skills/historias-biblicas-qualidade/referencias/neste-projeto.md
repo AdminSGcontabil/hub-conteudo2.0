@@ -39,5 +39,5 @@ A montagem com cenas geradas (camadas, legenda dourada, mistura do som) **ainda 
 - **Palavra-chave no comentário:** uma por vídeo, e só prometa o que será entregue.
 - **Apresentadores:** o elenco e o tema de cada um continuam em `canal/apresentadores/LEIA.md`. Precisam ser redesenhados neste estilo e aprovados antes do uso. A Zefa usa **lacinho vermelho** (no 3D era um lenço).
 - **Época:** nada de objeto moderno na história. Cena de hoje, como um presépio na sala, só quando o vídeo falar de hoje.
-- **Marca:** o escudo com Leão e Cordeiro ainda não está no repositório. Peça o arquivo ao usuário; não invente um.
+- **Marca:** escudo com Leão e Cordeiro enviado pelo usuário em `canal/marca/` (`logo-original.png` e `logo-transparente.png`, 805x952). Cores medidas: azul `#1a3f64`, dourado `#c7a255`, creme `#fff6e9`. Use o arquivo como está: não redesenhe nem gere outro por IA. Onde ele aparece (perfil, capa, fim do vídeo) é decisão do usuário.
 - Voz, gancho e revisão: diga ao usuário que você não ouve o áudio.
