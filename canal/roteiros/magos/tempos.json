@@ -1,0 +1,1135 @@
+{
+ "duracao": 72.679,
+ "modo": "alinhamento",
+ "frases": [
+  {
+   "texto": "Eles fizeram a pergunta certa pra pior pessoa possível.",
+   "ini": 0.0,
+   "fim": 3.88
+  },
+  {
+   "texto": "Onde tá o rei que acabou de nascer?",
+   "ini": 4.16,
+   "fim": 6.0
+  },
+  {
+   "texto": "Perguntaram isso em Jerusalém. Onde já tinha um rei.",
+   "ini": 6.24,
+   "fim": 9.6
+  },
+  {
+   "texto": "Herodes ficou perturbado, e chamou os sacerdotes.",
+   "ini": 10.08,
+   "fim": 13.36
+  },
+  {
+   "texto": "Onde nasce o Messias? Em Belém, responderam. Tava escrito.",
+   "ini": 13.84,
+   "fim": 18.08
+  },
+  {
+   "texto": "Sabiam o endereço. E o texto não conta que algum deles foi até lá.",
+   "ini": 18.4,
+   "fim": 22.72
+  },
+  {
+   "texto": "Aí Herodes chama os visitantes, em segredo.",
+   "ini": 23.2,
+   "fim": 26.0
+  },
+  {
+   "texto": "Achem o menino e me avisem. Eu também quero adorar.",
+   "ini": 26.48,
+   "fim": 29.68
+  },
+  {
+   "texto": "Era mentira.",
+   "ini": 30.16,
+   "fim": 30.96
+  },
+  {
+   "texto": "A estrela vai na frente, e para. Eles entram na casa. Casa, não estábulo.",
+   "ini": 31.28,
+   "fim": 36.88
+  },
+  {
+   "texto": "Se ajoelham. Ouro, incenso e mirra.",
+   "ini": 37.2,
+   "fim": 40.32
+  },
+  {
+   "texto": "Três presentes. Mas Mateus nunca disse que eram três pessoas.",
+   "ini": 40.64,
+   "fim": 44.68
+  },
+  {
+   "texto": "Em Roma, uma catacumba mostra dois. Outra mostra quatro.",
+   "ini": 44.88,
+   "fim": 48.92
+  },
+  {
+   "texto": "E coroa? Também não tem. Mateus fala em magos, sábios do Oriente.",
+   "ini": 49.12,
+   "fim": 54.08
+  },
+  {
+   "texto": "De noite, um sonho avisa: não voltem pra Herodes.",
+   "ini": 54.48,
+   "fim": 58.08
+  },
+  {
+   "texto": "Eles vão embora por outro caminho. E o rei fica esperando.",
+   "ini": 58.4,
+   "fim": 61.92
+  },
+  {
+   "texto": "A vingança dele foi terrível. Mas o menino já tava longe.",
+   "ini": 62.24,
+   "fim": 66.24
+  },
+  {
+   "texto": "Pra mim, Herodes não tinha medo de um bebê.",
+   "ini": 66.56,
+   "fim": 69.12
+  },
+  {
+   "texto": "Tinha medo de perder a cadeira.",
+   "ini": 69.52,
+   "fim": 71.52
+  }
+ ],
+ "palavras": [
+  {
+   "p": "Eles",
+   "ini": 0.0,
+   "fim": 0.24,
+   "frase": 1
+  },
+  {
+   "p": "fizeram",
+   "ini": 0.32,
+   "fim": 0.56,
+   "frase": 1
+  },
+  {
+   "p": "a",
+   "ini": 0.6,
+   "fim": 0.64,
+   "frase": 1
+  },
+  {
+   "p": "pergunta",
+   "ini": 0.72,
+   "fim": 1.12,
+   "frase": 1
+  },
+  {
+   "p": "certa",
+   "ini": 1.28,
+   "fim": 1.68,
+   "frase": 1
+  },
+  {
+   "p": "pra",
+   "ini": 1.76,
+   "fim": 1.84,
+   "frase": 1
+  },
+  {
+   "p": "pior",
+   "ini": 2.0,
+   "fim": 2.4,
+   "frase": 1
+  },
+  {
+   "p": "pessoa",
+   "ini": 2.48,
+   "fim": 2.88,
+   "frase": 1
+  },
+  {
+   "p": "possível.",
+   "ini": 2.96,
+   "fim": 3.88,
+   "frase": 1
+  },
+  {
+   "p": "Onde",
+   "ini": 4.16,
+   "fim": 4.4,
+   "frase": 2
+  },
+  {
+   "p": "tá",
+   "ini": 4.48,
+   "fim": 4.56,
+   "frase": 2
+  },
+  {
+   "p": "o",
+   "ini": 4.6,
+   "fim": 4.64,
+   "frase": 2
+  },
+  {
+   "p": "rei",
+   "ini": 4.72,
+   "fim": 4.8,
+   "frase": 2
+  },
+  {
+   "p": "que",
+   "ini": 4.84,
+   "fim": 4.88,
+   "frase": 2
+  },
+  {
+   "p": "acabou",
+   "ini": 4.96,
+   "fim": 5.2,
+   "frase": 2
+  },
+  {
+   "p": "de",
+   "ini": 5.24,
+   "fim": 5.28,
+   "frase": 2
+  },
+  {
+   "p": "nascer?",
+   "ini": 5.36,
+   "fim": 6.0,
+   "frase": 2
+  },
+  {
+   "p": "Perguntaram",
+   "ini": 6.24,
+   "fim": 6.88,
+   "frase": 3
+  },
+  {
+   "p": "isso",
+   "ini": 6.96,
+   "fim": 7.12,
+   "frase": 3
+  },
+  {
+   "p": "em",
+   "ini": 7.16,
+   "fim": 7.2,
+   "frase": 3
+  },
+  {
+   "p": "Jerusalém.",
+   "ini": 7.28,
+   "fim": 8.12,
+   "frase": 3
+  },
+  {
+   "p": "Onde",
+   "ini": 8.32,
+   "fim": 8.56,
+   "frase": 3
+  },
+  {
+   "p": "já",
+   "ini": 8.64,
+   "fim": 8.8,
+   "frase": 3
+  },
+  {
+   "p": "tinha",
+   "ini": 8.88,
+   "fim": 9.12,
+   "frase": 3
+  },
+  {
+   "p": "um",
+   "ini": 9.2,
+   "fim": 9.24,
+   "frase": 3
+  },
+  {
+   "p": "rei.",
+   "ini": 9.28,
+   "fim": 9.6,
+   "frase": 3
+  },
+  {
+   "p": "Herodes",
+   "ini": 10.08,
+   "fim": 10.56,
+   "frase": 4
+  },
+  {
+   "p": "ficou",
+   "ini": 10.64,
+   "fim": 10.8,
+   "frase": 4
+  },
+  {
+   "p": "perturbado,",
+   "ini": 11.04,
+   "fim": 11.92,
+   "frase": 4
+  },
+  {
+   "p": "e",
+   "ini": 12.08,
+   "fim": 12.16,
+   "frase": 4
+  },
+  {
+   "p": "chamou",
+   "ini": 12.2,
+   "fim": 12.48,
+   "frase": 4
+  },
+  {
+   "p": "os",
+   "ini": 12.52,
+   "fim": 12.56,
+   "frase": 4
+  },
+  {
+   "p": "sacerdotes.",
+   "ini": 12.6,
+   "fim": 13.36,
+   "frase": 4
+  },
+  {
+   "p": "Onde",
+   "ini": 13.84,
+   "fim": 14.08,
+   "frase": 5
+  },
+  {
+   "p": "nasce",
+   "ini": 14.16,
+   "fim": 14.4,
+   "frase": 5
+  },
+  {
+   "p": "o",
+   "ini": 14.48,
+   "fim": 14.587,
+   "frase": 5
+  },
+  {
+   "p": "Messias?",
+   "ini": 14.693,
+   "fim": 15.2,
+   "frase": 5
+  },
+  {
+   "p": "Em",
+   "ini": 15.6,
+   "fim": 15.68,
+   "frase": 5
+  },
+  {
+   "p": "Belém,",
+   "ini": 15.76,
+   "fim": 16.32,
+   "frase": 5
+  },
+  {
+   "p": "responderam.",
+   "ini": 16.4,
+   "fim": 17.04,
+   "frase": 5
+  },
+  {
+   "p": "Tava",
+   "ini": 17.36,
+   "fim": 17.52,
+   "frase": 5
+  },
+  {
+   "p": "escrito.",
+   "ini": 17.64,
+   "fim": 18.08,
+   "frase": 5
+  },
+  {
+   "p": "Sabiam",
+   "ini": 18.4,
+   "fim": 18.96,
+   "frase": 6
+  },
+  {
+   "p": "o",
+   "ini": 19.0,
+   "fim": 19.04,
+   "frase": 6
+  },
+  {
+   "p": "endereço.",
+   "ini": 19.12,
+   "fim": 19.76,
+   "frase": 6
+  },
+  {
+   "p": "E",
+   "ini": 20.08,
+   "fim": 20.12,
+   "frase": 6
+  },
+  {
+   "p": "o",
+   "ini": 20.16,
+   "fim": 20.24,
+   "frase": 6
+  },
+  {
+   "p": "texto",
+   "ini": 20.32,
+   "fim": 20.64,
+   "frase": 6
+  },
+  {
+   "p": "não",
+   "ini": 20.72,
+   "fim": 20.96,
+   "frase": 6
+  },
+  {
+   "p": "conta",
+   "ini": 21.08,
+   "fim": 21.28,
+   "frase": 6
+  },
+  {
+   "p": "que",
+   "ini": 21.32,
+   "fim": 21.36,
+   "frase": 6
+  },
+  {
+   "p": "algum",
+   "ini": 21.44,
+   "fim": 21.76,
+   "frase": 6
+  },
+  {
+   "p": "deles",
+   "ini": 21.84,
+   "fim": 22.08,
+   "frase": 6
+  },
+  {
+   "p": "foi",
+   "ini": 22.12,
+   "fim": 22.24,
+   "frase": 6
+  },
+  {
+   "p": "até",
+   "ini": 22.32,
+   "fim": 22.48,
+   "frase": 6
+  },
+  {
+   "p": "lá.",
+   "ini": 22.56,
+   "fim": 22.72,
+   "frase": 6
+  },
+  {
+   "p": "Aí",
+   "ini": 23.2,
+   "fim": 23.44,
+   "frase": 7
+  },
+  {
+   "p": "Herodes",
+   "ini": 23.52,
+   "fim": 23.92,
+   "frase": 7
+  },
+  {
+   "p": "chama",
+   "ini": 24.0,
+   "fim": 24.16,
+   "frase": 7
+  },
+  {
+   "p": "os",
+   "ini": 24.24,
+   "fim": 24.32,
+   "frase": 7
+  },
+  {
+   "p": "visitantes,",
+   "ini": 24.48,
+   "fim": 25.12,
+   "frase": 7
+  },
+  {
+   "p": "em",
+   "ini": 25.28,
+   "fim": 25.36,
+   "frase": 7
+  },
+  {
+   "p": "segredo.",
+   "ini": 25.44,
+   "fim": 26.0,
+   "frase": 7
+  },
+  {
+   "p": "Achem",
+   "ini": 26.48,
+   "fim": 26.8,
+   "frase": 8
+  },
+  {
+   "p": "o",
+   "ini": 26.84,
+   "fim": 26.88,
+   "frase": 8
+  },
+  {
+   "p": "menino",
+   "ini": 27.0,
+   "fim": 27.36,
+   "frase": 8
+  },
+  {
+   "p": "e",
+   "ini": 27.44,
+   "fim": 27.52,
+   "frase": 8
+  },
+  {
+   "p": "me",
+   "ini": 27.56,
+   "fim": 27.6,
+   "frase": 8
+  },
+  {
+   "p": "avisem.",
+   "ini": 27.68,
+   "fim": 28.32,
+   "frase": 8
+  },
+  {
+   "p": "Eu",
+   "ini": 28.48,
+   "fim": 28.56,
+   "frase": 8
+  },
+  {
+   "p": "também",
+   "ini": 28.64,
+   "fim": 28.96,
+   "frase": 8
+  },
+  {
+   "p": "quero",
+   "ini": 29.0,
+   "fim": 29.12,
+   "frase": 8
+  },
+  {
+   "p": "adorar.",
+   "ini": 29.2,
+   "fim": 29.68,
+   "frase": 8
+  },
+  {
+   "p": "Era",
+   "ini": 30.16,
+   "fim": 30.32,
+   "frase": 9
+  },
+  {
+   "p": "mentira.",
+   "ini": 30.4,
+   "fim": 30.96,
+   "frase": 9
+  },
+  {
+   "p": "A",
+   "ini": 31.28,
+   "fim": 31.32,
+   "frase": 10
+  },
+  {
+   "p": "estrela",
+   "ini": 31.36,
+   "fim": 31.84,
+   "frase": 10
+  },
+  {
+   "p": "vai",
+   "ini": 31.893,
+   "fim": 32.0,
+   "frase": 10
+  },
+  {
+   "p": "na",
+   "ini": 32.04,
+   "fim": 32.08,
+   "frase": 10
+  },
+  {
+   "p": "frente,",
+   "ini": 32.24,
+   "fim": 32.76,
+   "frase": 10
+  },
+  {
+   "p": "e",
+   "ini": 32.88,
+   "fim": 32.96,
+   "frase": 10
+  },
+  {
+   "p": "para.",
+   "ini": 33.04,
+   "fim": 33.44,
+   "frase": 10
+  },
+  {
+   "p": "Eles",
+   "ini": 33.84,
+   "fim": 34.16,
+   "frase": 10
+  },
+  {
+   "p": "entram",
+   "ini": 34.24,
+   "fim": 34.48,
+   "frase": 10
+  },
+  {
+   "p": "na",
+   "ini": 34.56,
+   "fim": 34.64,
+   "frase": 10
+  },
+  {
+   "p": "casa.",
+   "ini": 34.68,
+   "fim": 35.24,
+   "frase": 10
+  },
+  {
+   "p": "Casa,",
+   "ini": 35.44,
+   "fim": 35.96,
+   "frase": 10
+  },
+  {
+   "p": "não",
+   "ini": 36.08,
+   "fim": 36.24,
+   "frase": 10
+  },
+  {
+   "p": "estábulo.",
+   "ini": 36.36,
+   "fim": 36.88,
+   "frase": 10
+  },
+  {
+   "p": "Se",
+   "ini": 37.2,
+   "fim": 37.28,
+   "frase": 11
+  },
+  {
+   "p": "ajoelham.",
+   "ini": 37.36,
+   "fim": 38.0,
+   "frase": 11
+  },
+  {
+   "p": "Ouro,",
+   "ini": 38.4,
+   "fim": 38.96,
+   "frase": 11
+  },
+  {
+   "p": "incenso",
+   "ini": 39.12,
+   "fim": 39.68,
+   "frase": 11
+  },
+  {
+   "p": "e",
+   "ini": 39.76,
+   "fim": 39.84,
+   "frase": 11
+  },
+  {
+   "p": "mirra.",
+   "ini": 39.92,
+   "fim": 40.32,
+   "frase": 11
+  },
+  {
+   "p": "Três",
+   "ini": 40.64,
+   "fim": 40.88,
+   "frase": 12
+  },
+  {
+   "p": "presentes.",
+   "ini": 40.96,
+   "fim": 41.6,
+   "frase": 12
+  },
+  {
+   "p": "Mas",
+   "ini": 41.92,
+   "fim": 42.08,
+   "frase": 12
+  },
+  {
+   "p": "Mateus",
+   "ini": 42.24,
+   "fim": 42.56,
+   "frase": 12
+  },
+  {
+   "p": "nunca",
+   "ini": 42.72,
+   "fim": 42.96,
+   "frase": 12
+  },
+  {
+   "p": "disse",
+   "ini": 43.04,
+   "fim": 43.28,
+   "frase": 12
+  },
+  {
+   "p": "que",
+   "ini": 43.36,
+   "fim": 43.4,
+   "frase": 12
+  },
+  {
+   "p": "eram",
+   "ini": 43.44,
+   "fim": 43.6,
+   "frase": 12
+  },
+  {
+   "p": "três",
+   "ini": 43.68,
+   "fim": 43.84,
+   "frase": 12
+  },
+  {
+   "p": "pessoas.",
+   "ini": 43.92,
+   "fim": 44.68,
+   "frase": 12
+  },
+  {
+   "p": "Em",
+   "ini": 44.88,
+   "fim": 45.04,
+   "frase": 13
+  },
+  {
+   "p": "Roma,",
+   "ini": 45.08,
+   "fim": 45.52,
+   "frase": 13
+  },
+  {
+   "p": "uma",
+   "ini": 45.6,
+   "fim": 45.68,
+   "frase": 13
+  },
+  {
+   "p": "catacumba",
+   "ini": 45.72,
+   "fim": 46.24,
+   "frase": 13
+  },
+  {
+   "p": "mostra",
+   "ini": 46.32,
+   "fim": 46.64,
+   "frase": 13
+  },
+  {
+   "p": "dois.",
+   "ini": 46.72,
+   "fim": 47.2,
+   "frase": 13
+  },
+  {
+   "p": "Outra",
+   "ini": 47.52,
+   "fim": 47.84,
+   "frase": 13
+  },
+  {
+   "p": "mostra",
+   "ini": 47.92,
+   "fim": 48.24,
+   "frase": 13
+  },
+  {
+   "p": "quatro.",
+   "ini": 48.32,
+   "fim": 48.92,
+   "frase": 13
+  },
+  {
+   "p": "E",
+   "ini": 49.12,
+   "fim": 49.16,
+   "frase": 14
+  },
+  {
+   "p": "coroa?",
+   "ini": 49.2,
+   "fim": 49.68,
+   "frase": 14
+  },
+  {
+   "p": "Também",
+   "ini": 50.0,
+   "fim": 50.32,
+   "frase": 14
+  },
+  {
+   "p": "não",
+   "ini": 50.4,
+   "fim": 50.48,
+   "frase": 14
+  },
+  {
+   "p": "tem.",
+   "ini": 50.56,
+   "fim": 50.8,
+   "frase": 14
+  },
+  {
+   "p": "Mateus",
+   "ini": 51.2,
+   "fim": 51.68,
+   "frase": 14
+  },
+  {
+   "p": "fala",
+   "ini": 51.76,
+   "fim": 51.92,
+   "frase": 14
+  },
+  {
+   "p": "em",
+   "ini": 52.0,
+   "fim": 52.08,
+   "frase": 14
+  },
+  {
+   "p": "magos,",
+   "ini": 52.16,
+   "fim": 52.88,
+   "frase": 14
+  },
+  {
+   "p": "sábios",
+   "ini": 52.96,
+   "fim": 53.36,
+   "frase": 14
+  },
+  {
+   "p": "do",
+   "ini": 53.44,
+   "fim": 53.48,
+   "frase": 14
+  },
+  {
+   "p": "Oriente.",
+   "ini": 53.52,
+   "fim": 54.08,
+   "frase": 14
+  },
+  {
+   "p": "De",
+   "ini": 54.48,
+   "fim": 54.56,
+   "frase": 15
+  },
+  {
+   "p": "noite,",
+   "ini": 54.64,
+   "fim": 55.12,
+   "frase": 15
+  },
+  {
+   "p": "um",
+   "ini": 55.2,
+   "fim": 55.28,
+   "frase": 15
+  },
+  {
+   "p": "sonho",
+   "ini": 55.36,
+   "fim": 55.6,
+   "frase": 15
+  },
+  {
+   "p": "avisa:",
+   "ini": 55.72,
+   "fim": 56.48,
+   "frase": 15
+  },
+  {
+   "p": "não",
+   "ini": 56.64,
+   "fim": 56.8,
+   "frase": 15
+  },
+  {
+   "p": "voltem",
+   "ini": 56.96,
+   "fim": 57.28,
+   "frase": 15
+  },
+  {
+   "p": "pra",
+   "ini": 57.36,
+   "fim": 57.44,
+   "frase": 15
+  },
+  {
+   "p": "Herodes.",
+   "ini": 57.52,
+   "fim": 58.08,
+   "frase": 15
+  },
+  {
+   "p": "Eles",
+   "ini": 58.4,
+   "fim": 58.56,
+   "frase": 16
+  },
+  {
+   "p": "vão",
+   "ini": 58.64,
+   "fim": 58.72,
+   "frase": 16
+  },
+  {
+   "p": "embora",
+   "ini": 58.8,
+   "fim": 59.12,
+   "frase": 16
+  },
+  {
+   "p": "por",
+   "ini": 59.2,
+   "fim": 59.36,
+   "frase": 16
+  },
+  {
+   "p": "outro",
+   "ini": 59.48,
+   "fim": 59.64,
+   "frase": 16
+  },
+  {
+   "p": "caminho.",
+   "ini": 59.68,
+   "fim": 60.16,
+   "frase": 16
+  },
+  {
+   "p": "E",
+   "ini": 60.48,
+   "fim": 60.56,
+   "frase": 16
+  },
+  {
+   "p": "o",
+   "ini": 60.64,
+   "fim": 60.68,
+   "frase": 16
+  },
+  {
+   "p": "rei",
+   "ini": 60.72,
+   "fim": 60.96,
+   "frase": 16
+  },
+  {
+   "p": "fica",
+   "ini": 61.04,
+   "fim": 61.2,
+   "frase": 16
+  },
+  {
+   "p": "esperando.",
+   "ini": 61.28,
+   "fim": 61.92,
+   "frase": 16
+  },
+  {
+   "p": "A",
+   "ini": 62.24,
+   "fim": 62.32,
+   "frase": 17
+  },
+  {
+   "p": "vingança",
+   "ini": 62.4,
+   "fim": 62.88,
+   "frase": 17
+  },
+  {
+   "p": "dele",
+   "ini": 62.96,
+   "fim": 63.28,
+   "frase": 17
+  },
+  {
+   "p": "foi",
+   "ini": 63.36,
+   "fim": 63.56,
+   "frase": 17
+  },
+  {
+   "p": "terrível.",
+   "ini": 63.68,
+   "fim": 64.52,
+   "frase": 17
+  },
+  {
+   "p": "Mas",
+   "ini": 64.72,
+   "fim": 64.88,
+   "frase": 17
+  },
+  {
+   "p": "o",
+   "ini": 64.92,
+   "fim": 64.96,
+   "frase": 17
+  },
+  {
+   "p": "menino",
+   "ini": 65.04,
+   "fim": 65.36,
+   "frase": 17
+  },
+  {
+   "p": "já",
+   "ini": 65.4,
+   "fim": 65.48,
+   "frase": 17
+  },
+  {
+   "p": "tava",
+   "ini": 65.52,
+   "fim": 65.76,
+   "frase": 17
+  },
+  {
+   "p": "longe.",
+   "ini": 65.84,
+   "fim": 66.24,
+   "frase": 17
+  },
+  {
+   "p": "Pra",
+   "ini": 66.56,
+   "fim": 66.72,
+   "frase": 18
+  },
+  {
+   "p": "mim,",
+   "ini": 66.8,
+   "fim": 67.2,
+   "frase": 18
+  },
+  {
+   "p": "Herodes",
+   "ini": 67.28,
+   "fim": 67.68,
+   "frase": 18
+  },
+  {
+   "p": "não",
+   "ini": 67.76,
+   "fim": 67.84,
+   "frase": 18
+  },
+  {
+   "p": "tinha",
+   "ini": 68.0,
+   "fim": 68.24,
+   "frase": 18
+  },
+  {
+   "p": "medo",
+   "ini": 68.32,
+   "fim": 68.52,
+   "frase": 18
+  },
+  {
+   "p": "de",
+   "ini": 68.56,
+   "fim": 68.6,
+   "frase": 18
+  },
+  {
+   "p": "um",
+   "ini": 68.64,
+   "fim": 68.68,
+   "frase": 18
+  },
+  {
+   "p": "bebê.",
+   "ini": 68.72,
+   "fim": 69.12,
+   "frase": 18
+  },
+  {
+   "p": "Tinha",
+   "ini": 69.52,
+   "fim": 69.76,
+   "frase": 19
+  },
+  {
+   "p": "medo",
+   "ini": 69.84,
+   "fim": 70.08,
+   "frase": 19
+  },
+  {
+   "p": "de",
+   "ini": 70.16,
+   "fim": 70.24,
+   "frase": 19
+  },
+  {
+   "p": "perder",
+   "ini": 70.32,
+   "fim": 70.64,
+   "frase": 19
+  },
+  {
+   "p": "a",
+   "ini": 70.72,
+   "fim": 70.76,
+   "frase": 19
+  },
+  {
+   "p": "cadeira.",
+   "ini": 70.8,
+   "fim": 71.52,
+   "frase": 19
+  }
+ ]
+}

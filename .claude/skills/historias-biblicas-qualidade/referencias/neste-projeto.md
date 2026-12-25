@@ -21,6 +21,7 @@ Capa: `capa.mjs QUADRO "TÍTULO|*CURTO*" capa.jpg --cor '#f2c14e' --fundo '#0f2a
 | Peça | Arquivo |
 |---|---|
 | Personagens chapados: `humano`, `bicho` (burro, boi), `manjedoura`, véu, pano, faixa, cajado | `../shorts-animados-3d/motor/chapado.js` |
+| Realeza e Oriente: `coroa`, `cabeloRei`, `turbante`, `gorro`, `manto`; pose `joelho: 0..1` ajoelha. Objetos: `trono` (o assento esconde as pernas; personagem com `y` .3), `presentes`, `estrela`. Exemplo: `canal/roteiros/magos/historia.js` (usa `sala_antiga.jpg` e `campo.jpg` do presépio) | `../shorts-animados-3d/motor/chapado.js` e `objetos.js` |
 | Imagem projetada em chão e parede, com sombra do personagem no chão | `../shorts-animados-3d/motor/fundo.js` |
 | Legenda em fragmentos e título no topo | `legenda: { modo: 'fragmentos' }` na história; `titulo: [[texto, cor], ...]` no plano |
 | Exemplo completo, 8 cenários | `canal/roteiros/burro-do-presepio/` (`historia.js` e `cenarios/`, copiados para a raiz da pasta do vídeo) |
