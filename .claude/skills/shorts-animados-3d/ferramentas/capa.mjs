@@ -18,7 +18,7 @@ try {
     for (const l of linhas) {
       const partes = l.split('*'), limpo = partes.join(''); g.font = '100px Legenda'; const s = Math.min(230, 100 * W * .88 / g.measureText(limpo).width); g.font = `${s}px Legenda`; y += s * .86;
       let x = (W - g.measureText(limpo).width) / 2; const px = partes.map(t => { const r = x; x += g.measureText(t).width; return r; });
-      g.lineWidth = s * .2; g.strokeStyle = '#120a18'; partes.forEach((t, i) => { g.strokeText(t, px[i], y + s * .05); g.strokeText(t, px[i], y); });
+      g.lineWidth = s * .25; g.strokeStyle = '#120a18'; partes.forEach((t, i) => { g.strokeText(t, px[i], y + s * .05); g.strokeText(t, px[i], y); });
       partes.forEach((t, i) => { g.fillStyle = i % 2 ? o.cor : '#fff'; g.fillText(t, px[i], y); }); y += s * .16;
     }
     return c.toDataURL('image/jpeg', .93);
