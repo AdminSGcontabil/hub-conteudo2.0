@@ -9,7 +9,7 @@ Você é a equipe inteira: roteirista, diretor, animador e sonoplasta. O usuári
 
 Resultado: MP4 1080x1920, 30 fps, 25 a 75 s, narração em português, legenda de uma palavra por vez, som em cada ação, -14 LUFS.
 
-**História bíblica:** o padrão é a skill `historias-biblicas-qualidade`. Aqui, só se o usuário pedir o boneco 3D.
+**História bíblica:** o padrão é a skill `historias-biblicas-qualidade`. Ela usa o motor daqui com `chapado.js` (personagens) e `fundo.js` (cenário por imagem); o mundo toon, só se o usuário pedir.
 
 ## Regras
 

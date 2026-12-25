@@ -8,7 +8,7 @@ const mix = (a, b, u) => a + (b - a) * u, mix3 = (a, b, u) => a.map((v, i) => mi
 const q = new URLSearchParams(location.search), DEITADO = q.get('f') === '16x9', W = +(q.get('w') || 720), H = Math.round(DEITADO ? W * 9 / 16 : W * 16 / 9), BASE = Math.min(W, H), YL = DEITADO ? .88 : .705, FPS = 30;
 const tempos = await (await fetch('/tempos.json')).json();
 const { default: H0 } = await import('/historia.js');
-await document.fonts.load('60px Legenda', 'ÃÇabc');
+await document.fonts.load('60px Legenda', 'ÃÇabc'); if (H0.legenda?.modo === 'fragmentos') { const f = new FontFace('Baloo', 'url(/node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2)', { weight: '800' }); document.fonts.add(await f.load()); }
 
 // ---------- tempo: tudo ancorado na fala ----------
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
@@ -120,9 +120,20 @@ function luz(nome, alvoCam) {
   cena.fog.color.set(l.nevoa); cena.fog.near = l.perto ?? 20; cena.fog.far = l.longe ?? 160; U.a.tinta.value.set(l.tinta || '#1d1420'); U.b.sat.value = l.sat ?? 1.15; U.b.vin.value = l.vinheta ?? .35; return l;
 }
 
-// ---------- legenda: uma palavra por vez ----------
 const fora = document.createElement('canvas'); fora.width = W; fora.height = H; const c2 = fora.getContext('2d');
+// ---------- legenda em fragmentos de 1 a 4 palavras (padrão historias-biblicas-qualidade) ----------
+const grupos = []; for (const w of tempos.palavras) { const g = grupos.at(-1), u = g?.at(-1); if (!g || u.frase !== w.frase || /[.,:;?!]$/.test(u.p) || g.length >= 4 || [...g, w].map(x => x.p).join(' ').length > 17 || w.ini - u.fim > .35) grupos.push([w]); else g.push(w); }
+function escrito(txt, y, s, cor, k = 1) { c2.font = `800 ${s}px Baloo`; const l = c2.measureText(txt).width; if (l > W * .88) s *= W * .88 / l; s *= k; c2.font = `800 ${s}px Baloo`; c2.textAlign = 'center'; c2.textBaseline = 'middle'; c2.lineJoin = 'round'; c2.lineWidth = s * .24; c2.strokeStyle = '#0d0b10'; c2.strokeText(txt, W / 2, y + s * .04); c2.strokeText(txt, W / 2, y); c2.fillStyle = cor; c2.fillText(txt, W / 2, y); }
+function fragmentos(t, o) {
+  if (q.has('limpo')) return; const i = grupos.findLastIndex(g => g[0].ini <= t + .02), g = grupos[i], p = [...planos].reverse().find(p => t >= p.ini - 1e-6);
+  if (p?.titulo) p.titulo.forEach(([txt, cor], n) => escrito(txt, H * (.13 + n * .075), H * .062, cor || '#fff', .8 + .2 * chega((t - p.ini - n * .08) / .15)));
+  if (!g || p?.semLegenda || t > Math.min(g.at(-1).fim + .3, grupos[i + 1]?.[0].ini ?? 1e9)) return;
+  escrito(g.map(w => w.p).join(' ').replace(/[.,:;]+$/, ''), H * (p?.legendaY || o.y || .8), H * .054, '#fff', .9 + .1 * chega((t - g[0].ini) / .08));
+}
+
+// ---------- legenda: uma palavra por vez ----------
 function legenda(t) {
+  if (H0.legenda?.modo === 'fragmentos') return fragmentos(t, H0.legenda);
   const o = H0.legenda || {}; if (o === false || q.has('limpo')) return; const ps = tempos.palavras; let i = -1; for (let k = 0; k < ps.length && ps[k].ini <= t; k++) i = k; if (i < 0) return;
   const w = ps[i], prox = ps[i + 1]; if (t > w.fim + .25 && (!prox || prox.ini - w.fim > .3)) return;
   const txt = w.p.toUpperCase(); let s = DEITADO ? H * .06 : H * .047; c2.font = `${s}px Legenda`; const larg = c2.measureText(txt).width; if (larg > W * .84) s *= W * .84 / larg;

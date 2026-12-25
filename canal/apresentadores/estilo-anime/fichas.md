@@ -1,5 +1,7 @@
 # Fichas literais (estilo anime/comic)
 
+> **Superado em 25/12/2026.** Não use: o padrão agora é personagem chapado sobre cenário realista.
+
 Copie palavra por palavra em todo prompt. Uma ficha só vale depois da aprovação do usuário.
 
 ## Cida (folha `cida-folha.jpg`, aguardando aprovação)
