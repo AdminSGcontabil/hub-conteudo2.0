@@ -18,7 +18,8 @@ O `SKILL.md` é o padrão enviado pelo usuário em 24/12/2026. Ele **vale mais**
 | Personagens chapados: `humano`, `bicho` (burro, boi), `manjedoura`, véu, pano, faixa, cajado | `../shorts-animados-3d/motor/chapado.js` |
 | Imagem projetada em chão e parede, com sombra do personagem no chão | `../shorts-animados-3d/motor/fundo.js` |
 | Legenda em fragmentos e título no topo | `legenda: { modo: 'fragmentos' }` na história; `titulo: [[texto, cor], ...]` no plano |
-| Exemplo completo | `exemplo/presepio-teste/historia.js` |
+| Exemplo completo, 8 cenários | `canal/roteiros/burro-do-presepio/` (`historia.js` e `cenarios/`, copiados para a raiz da pasta do vídeo) |
+| Exemplo curto | `exemplo/presepio-teste/historia.js` |
 
 **Cenário:** pedir em inglês "Empty background plate ... NO people, NO animals", câmera na altura dos olhos, chão livre na metade de baixo. Medir na imagem `horizonte` e `base` (onde o chão encontra a parede), em frações da altura. A câmera pode andar cerca de 1 unidade para a frente e 0,5 para os lados: além disso a borda aparece repetida. Mire em y≈0,95 para os pés ficarem acima da legenda.
 
@@ -33,6 +34,10 @@ O usuário reprovou o primeiro teste, de cor lisa, por parecer colado. Referênc
 - **Objeto que toca o personagem é 3D de verdade**, sem contorno: `motor/objetos.js` (`cocho`, `palha`, `jarro`, `madeira`, `barro`). Um pedaço dele fica na frente do personagem.
 - **Sombra comprida no chão**, no sentido contrário à luz do cenário.
 - **Legenda a 74% da altura**, sem cobrir a boca.
+
+- **Primeiro plano:** alguém de costas (`costas: true` com `nuca()`) cortado pela borda, a z≈-3 e x≈±0,7.
+- **Rostos diferentes:** `curto`, `cacheado`, `tonsura`, `veu`, `pano`; varie pele e barba.
+- **O mesmo personagem só aparece uma vez por plano.** Para repetir (miniatura), crie outra entrada no `elenco`.
 
 Use a técnica, nunca os personagens, o detetive ou o texto deles.
 
