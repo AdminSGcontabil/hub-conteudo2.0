@@ -1,0 +1,1243 @@
+{
+ "duracao": 76.981,
+ "modo": "alinhamento",
+ "frases": [
+  {
+   "texto": "Eu preciso confessar uma coisa: tem um burro no seu presépio que não tá na Bíblia.",
+   "ini": 0,
+   "fim": 5.88
+  },
+  {
+   "texto": "Eu sou a Zefa. E isso dói mais em mim do que em você.",
+   "ini": 6.16,
+   "fim": 10.2
+  },
+  {
+   "texto": "Eu fui conferir. Lucas fala de Maria, de José, do menino.",
+   "ini": 10.4,
+   "fim": 15.04
+  },
+  {
+   "texto": "Fala dos pastores e fala da manjedoura.",
+   "ini": 15.44,
+   "fim": 18
+  },
+  {
+   "texto": "Burro? Nada. Boi? Também não.",
+   "ini": 18.48,
+   "fim": 21.76
+  },
+  {
+   "texto": "Nem na viagem pra Belém. O texto não diz que Maria foi montada.",
+   "ini": 22.24,
+   "fim": 26.68
+  },
+  {
+   "texto": "Então quem botou a gente lá?",
+   "ini": 26.88,
+   "fim": 28.56
+  },
+  {
+   "texto": "A pista tá em Isaías, séculos antes.",
+   "ini": 29.2,
+   "fim": 32.32
+  },
+  {
+   "texto": "O boi conhece o dono. E o jumento conhece a manjedoura dele.",
+   "ini": 32.8,
+   "fim": 37.2
+  },
+  {
+   "texto": "Os cristãos leram isso, olharam pra manjedoura de Belém, e juntaram as duas coisas.",
+   "ini": 37.68,
+   "fim": 43.04
+  },
+  {
+   "texto": "E a ideia pegou.",
+   "ini": 43.36,
+   "fim": 44.4
+  },
+  {
+   "texto": "Tem escultura de uns mil e seiscentos anos com o menino, o boi e o burro.",
+   "ini": 44.88,
+   "fim": 49.92
+  },
+  {
+   "texto": "E em algumas, cadê Maria? Não aparece.",
+   "ini": 50.32,
+   "fim": 53.6
+  },
+  {
+   "texto": "Cortaram a mãe. Deixaram o burro.",
+   "ini": 53.92,
+   "fim": 56.56
+  },
+  {
+   "texto": "Em mil duzentos e vinte e três, São Francisco montou um presépio com boi e burro de verdade.",
+   "ini": 57.12,
+   "fim": 63.2
+  },
+  {
+   "texto": "Aí ninguém tirou mais.",
+   "ini": 63.52,
+   "fim": 65.32
+  },
+  {
+   "texto": "Pra mim, o problema não é o burro.",
+   "ini": 65.6,
+   "fim": 67.68
+  },
+  {
+   "texto": "É a gente montar o presépio todo ano e nunca ler a história.",
+   "ini": 68,
+   "fim": 72.16
+  },
+  {
+   "texto": "E no seu presépio, o burro fica ou sai?",
+   "ini": 72.64,
+   "fim": 75.92
+  }
+ ],
+ "palavras": [
+  {
+   "p": "Eu",
+   "ini": 0,
+   "fim": 0.16,
+   "frase": 1
+  },
+  {
+   "p": "preciso",
+   "ini": 0.28,
+   "fim": 0.56,
+   "frase": 1
+  },
+  {
+   "p": "confessar",
+   "ini": 0.68,
+   "fim": 1.04,
+   "frase": 1
+  },
+  {
+   "p": "uma",
+   "ini": 1.12,
+   "fim": 1.28,
+   "frase": 1
+  },
+  {
+   "p": "coisa:",
+   "ini": 1.36,
+   "fim": 2.32,
+   "frase": 1
+  },
+  {
+   "p": "tem",
+   "ini": 2.44,
+   "fim": 2.56,
+   "frase": 1
+  },
+  {
+   "p": "um",
+   "ini": 2.68,
+   "fim": 2.8,
+   "frase": 1
+  },
+  {
+   "p": "burro",
+   "ini": 2.96,
+   "fim": 3.2,
+   "frase": 1
+  },
+  {
+   "p": "no",
+   "ini": 3.28,
+   "fim": 3.36,
+   "frase": 1
+  },
+  {
+   "p": "seu",
+   "ini": 3.44,
+   "fim": 3.6,
+   "frase": 1
+  },
+  {
+   "p": "presépio",
+   "ini": 3.76,
+   "fim": 4.24,
+   "frase": 1
+  },
+  {
+   "p": "que",
+   "ini": 4.32,
+   "fim": 4.4,
+   "frase": 1
+  },
+  {
+   "p": "não",
+   "ini": 4.56,
+   "fim": 4.8,
+   "frase": 1
+  },
+  {
+   "p": "tá",
+   "ini": 4.88,
+   "fim": 4.96,
+   "frase": 1
+  },
+  {
+   "p": "na",
+   "ini": 5.04,
+   "fim": 5.12,
+   "frase": 1
+  },
+  {
+   "p": "Bíblia.",
+   "ini": 5.2,
+   "fim": 5.88,
+   "frase": 1
+  },
+  {
+   "p": "Eu",
+   "ini": 6.16,
+   "fim": 6.24,
+   "frase": 2
+  },
+  {
+   "p": "sou",
+   "ini": 6.32,
+   "fim": 6.4,
+   "frase": 2
+  },
+  {
+   "p": "a",
+   "ini": 6.44,
+   "fim": 6.48,
+   "frase": 2
+  },
+  {
+   "p": "Zefa.",
+   "ini": 6.56,
+   "fim": 7.12,
+   "frase": 2
+  },
+  {
+   "p": "E",
+   "ini": 7.52,
+   "fim": 7.6,
+   "frase": 2
+  },
+  {
+   "p": "isso",
+   "ini": 7.68,
+   "fim": 7.92,
+   "frase": 2
+  },
+  {
+   "p": "dói",
+   "ini": 8,
+   "fim": 8.24,
+   "frase": 2
+  },
+  {
+   "p": "mais",
+   "ini": 8.32,
+   "fim": 8.56,
+   "frase": 2
+  },
+  {
+   "p": "em",
+   "ini": 8.64,
+   "fim": 8.8,
+   "frase": 2
+  },
+  {
+   "p": "mim",
+   "ini": 8.88,
+   "fim": 9.12,
+   "frase": 2
+  },
+  {
+   "p": "do",
+   "ini": 9.2,
+   "fim": 9.28,
+   "frase": 2
+  },
+  {
+   "p": "que",
+   "ini": 9.32,
+   "fim": 9.36,
+   "frase": 2
+  },
+  {
+   "p": "em",
+   "ini": 9.44,
+   "fim": 9.52,
+   "frase": 2
+  },
+  {
+   "p": "você.",
+   "ini": 9.56,
+   "fim": 10.2,
+   "frase": 2
+  },
+  {
+   "p": "Eu",
+   "ini": 10.4,
+   "fim": 10.48,
+   "frase": 3
+  },
+  {
+   "p": "fui",
+   "ini": 10.56,
+   "fim": 10.64,
+   "frase": 3
+  },
+  {
+   "p": "conferir.",
+   "ini": 10.76,
+   "fim": 11.28,
+   "frase": 3
+  },
+  {
+   "p": "Lucas",
+   "ini": 11.76,
+   "fim": 12.16,
+   "frase": 3
+  },
+  {
+   "p": "fala",
+   "ini": 12.24,
+   "fim": 12.48,
+   "frase": 3
+  },
+  {
+   "p": "de",
+   "ini": 12.52,
+   "fim": 12.56,
+   "frase": 3
+  },
+  {
+   "p": "Maria,",
+   "ini": 12.64,
+   "fim": 13.36,
+   "frase": 3
+  },
+  {
+   "p": "de",
+   "ini": 13.4,
+   "fim": 13.44,
+   "frase": 3
+  },
+  {
+   "p": "José,",
+   "ini": 13.52,
+   "fim": 14.24,
+   "frase": 3
+  },
+  {
+   "p": "do",
+   "ini": 14.32,
+   "fim": 14.4,
+   "frase": 3
+  },
+  {
+   "p": "menino.",
+   "ini": 14.52,
+   "fim": 15.04,
+   "frase": 3
+  },
+  {
+   "p": "Fala",
+   "ini": 15.44,
+   "fim": 15.6,
+   "frase": 4
+  },
+  {
+   "p": "dos",
+   "ini": 15.68,
+   "fim": 15.76,
+   "frase": 4
+  },
+  {
+   "p": "pastores",
+   "ini": 15.84,
+   "fim": 16.64,
+   "frase": 4
+  },
+  {
+   "p": "e",
+   "ini": 16.72,
+   "fim": 16.8,
+   "frase": 4
+  },
+  {
+   "p": "fala",
+   "ini": 16.88,
+   "fim": 17.04,
+   "frase": 4
+  },
+  {
+   "p": "da",
+   "ini": 17.12,
+   "fim": 17.2,
+   "frase": 4
+  },
+  {
+   "p": "manjedoura.",
+   "ini": 17.28,
+   "fim": 18,
+   "frase": 4
+  },
+  {
+   "p": "Burro?",
+   "ini": 18.48,
+   "fim": 18.96,
+   "frase": 5
+  },
+  {
+   "p": "Nada.",
+   "ini": 19.36,
+   "fim": 19.84,
+   "frase": 5
+  },
+  {
+   "p": "Boi?",
+   "ini": 20.32,
+   "fim": 20.8,
+   "frase": 5
+  },
+  {
+   "p": "Também",
+   "ini": 20.96,
+   "fim": 21.44,
+   "frase": 5
+  },
+  {
+   "p": "não.",
+   "ini": 21.48,
+   "fim": 21.76,
+   "frase": 5
+  },
+  {
+   "p": "Nem",
+   "ini": 22.24,
+   "fim": 22.4,
+   "frase": 6
+  },
+  {
+   "p": "na",
+   "ini": 22.48,
+   "fim": 22.56,
+   "frase": 6
+  },
+  {
+   "p": "viagem",
+   "ini": 22.64,
+   "fim": 22.96,
+   "frase": 6
+  },
+  {
+   "p": "pra",
+   "ini": 23.04,
+   "fim": 23.12,
+   "frase": 6
+  },
+  {
+   "p": "Belém.",
+   "ini": 23.24,
+   "fim": 23.84,
+   "frase": 6
+  },
+  {
+   "p": "O",
+   "ini": 24.08,
+   "fim": 24.16,
+   "frase": 6
+  },
+  {
+   "p": "texto",
+   "ini": 24.24,
+   "fim": 24.56,
+   "frase": 6
+  },
+  {
+   "p": "não",
+   "ini": 24.64,
+   "fim": 24.8,
+   "frase": 6
+  },
+  {
+   "p": "diz",
+   "ini": 24.88,
+   "fim": 25.12,
+   "frase": 6
+  },
+  {
+   "p": "que",
+   "ini": 25.2,
+   "fim": 25.28,
+   "frase": 6
+  },
+  {
+   "p": "Maria",
+   "ini": 25.44,
+   "fim": 25.6,
+   "frase": 6
+  },
+  {
+   "p": "foi",
+   "ini": 25.68,
+   "fim": 25.8,
+   "frase": 6
+  },
+  {
+   "p": "montada.",
+   "ini": 25.84,
+   "fim": 26.68,
+   "frase": 6
+  },
+  {
+   "p": "Então",
+   "ini": 26.88,
+   "fim": 27.12,
+   "frase": 7
+  },
+  {
+   "p": "quem",
+   "ini": 27.28,
+   "fim": 27.44,
+   "frase": 7
+  },
+  {
+   "p": "botou",
+   "ini": 27.52,
+   "fim": 27.84,
+   "frase": 7
+  },
+  {
+   "p": "a",
+   "ini": 27.88,
+   "fim": 27.92,
+   "frase": 7
+  },
+  {
+   "p": "gente",
+   "ini": 28,
+   "fim": 28.24,
+   "frase": 7
+  },
+  {
+   "p": "lá?",
+   "ini": 28.32,
+   "fim": 28.56,
+   "frase": 7
+  },
+  {
+   "p": "A",
+   "ini": 29.2,
+   "fim": 29.28,
+   "frase": 8
+  },
+  {
+   "p": "pista",
+   "ini": 29.44,
+   "fim": 29.84,
+   "frase": 8
+  },
+  {
+   "p": "tá",
+   "ini": 29.92,
+   "fim": 30,
+   "frase": 8
+  },
+  {
+   "p": "em",
+   "ini": 30.08,
+   "fim": 30.16,
+   "frase": 8
+  },
+  {
+   "p": "Isaías,",
+   "ini": 30.28,
+   "fim": 31.12,
+   "frase": 8
+  },
+  {
+   "p": "séculos",
+   "ini": 31.2,
+   "fim": 31.76,
+   "frase": 8
+  },
+  {
+   "p": "antes.",
+   "ini": 31.84,
+   "fim": 32.32,
+   "frase": 8
+  },
+  {
+   "p": "O",
+   "ini": 32.8,
+   "fim": 32.88,
+   "frase": 9
+  },
+  {
+   "p": "boi",
+   "ini": 33.04,
+   "fim": 33.28,
+   "frase": 9
+  },
+  {
+   "p": "conhece",
+   "ini": 33.36,
+   "fim": 33.92,
+   "frase": 9
+  },
+  {
+   "p": "o",
+   "ini": 34,
+   "fim": 34.04,
+   "frase": 9
+  },
+  {
+   "p": "dono.",
+   "ini": 34.08,
+   "fim": 34.56,
+   "frase": 9
+  },
+  {
+   "p": "E",
+   "ini": 34.8,
+   "fim": 34.88,
+   "frase": 9
+  },
+  {
+   "p": "o",
+   "ini": 34.92,
+   "fim": 34.96,
+   "frase": 9
+  },
+  {
+   "p": "jumento",
+   "ini": 35,
+   "fim": 35.52,
+   "frase": 9
+  },
+  {
+   "p": "conhece",
+   "ini": 35.6,
+   "fim": 36,
+   "frase": 9
+  },
+  {
+   "p": "a",
+   "ini": 36.04,
+   "fim": 36.08,
+   "frase": 9
+  },
+  {
+   "p": "manjedoura",
+   "ini": 36.16,
+   "fim": 36.72,
+   "frase": 9
+  },
+  {
+   "p": "dele.",
+   "ini": 36.8,
+   "fim": 37.2,
+   "frase": 9
+  },
+  {
+   "p": "Os",
+   "ini": 37.68,
+   "fim": 37.76,
+   "frase": 10
+  },
+  {
+   "p": "cristãos",
+   "ini": 37.84,
+   "fim": 38.32,
+   "frase": 10
+  },
+  {
+   "p": "leram",
+   "ini": 38.4,
+   "fim": 38.8,
+   "frase": 10
+  },
+  {
+   "p": "isso,",
+   "ini": 38.92,
+   "fim": 39.36,
+   "frase": 10
+  },
+  {
+   "p": "olharam",
+   "ini": 39.48,
+   "fim": 39.92,
+   "frase": 10
+  },
+  {
+   "p": "pra",
+   "ini": 39.96,
+   "fim": 40,
+   "frase": 10
+  },
+  {
+   "p": "manjedoura",
+   "ini": 40.08,
+   "fim": 40.64,
+   "frase": 10
+  },
+  {
+   "p": "de",
+   "ini": 40.68,
+   "fim": 40.72,
+   "frase": 10
+  },
+  {
+   "p": "Belém,",
+   "ini": 40.8,
+   "fim": 41.32,
+   "frase": 10
+  },
+  {
+   "p": "e",
+   "ini": 41.44,
+   "fim": 41.52,
+   "frase": 10
+  },
+  {
+   "p": "juntaram",
+   "ini": 41.6,
+   "fim": 42,
+   "frase": 10
+  },
+  {
+   "p": "as",
+   "ini": 42.08,
+   "fim": 42.16,
+   "frase": 10
+  },
+  {
+   "p": "duas",
+   "ini": 42.24,
+   "fim": 42.4,
+   "frase": 10
+  },
+  {
+   "p": "coisas.",
+   "ini": 42.48,
+   "fim": 43.04,
+   "frase": 10
+  },
+  {
+   "p": "E",
+   "ini": 43.36,
+   "fim": 43.4,
+   "frase": 11
+  },
+  {
+   "p": "a",
+   "ini": 43.44,
+   "fim": 43.48,
+   "frase": 11
+  },
+  {
+   "p": "ideia",
+   "ini": 43.52,
+   "fim": 43.84,
+   "frase": 11
+  },
+  {
+   "p": "pegou.",
+   "ini": 43.92,
+   "fim": 44.4,
+   "frase": 11
+  },
+  {
+   "p": "Tem",
+   "ini": 44.88,
+   "fim": 45.04,
+   "frase": 12
+  },
+  {
+   "p": "escultura",
+   "ini": 45.16,
+   "fim": 45.68,
+   "frase": 12
+  },
+  {
+   "p": "de",
+   "ini": 45.76,
+   "fim": 45.84,
+   "frase": 12
+  },
+  {
+   "p": "uns",
+   "ini": 45.92,
+   "fim": 46,
+   "frase": 12
+  },
+  {
+   "p": "mil",
+   "ini": 46.16,
+   "fim": 46.32,
+   "frase": 12
+  },
+  {
+   "p": "e",
+   "ini": 46.4,
+   "fim": 46.48,
+   "frase": 12
+  },
+  {
+   "p": "seiscentos",
+   "ini": 46.52,
+   "fim": 47.2,
+   "frase": 12
+  },
+  {
+   "p": "anos",
+   "ini": 47.36,
+   "fim": 47.6,
+   "frase": 12
+  },
+  {
+   "p": "com",
+   "ini": 47.68,
+   "fim": 47.84,
+   "frase": 12
+  },
+  {
+   "p": "o",
+   "ini": 47.867,
+   "fim": 47.893,
+   "frase": 12
+  },
+  {
+   "p": "menino,",
+   "ini": 47.92,
+   "fim": 48.64,
+   "frase": 12
+  },
+  {
+   "p": "o",
+   "ini": 48.68,
+   "fim": 48.72,
+   "frase": 12
+  },
+  {
+   "p": "boi",
+   "ini": 48.8,
+   "fim": 49.12,
+   "frase": 12
+  },
+  {
+   "p": "e",
+   "ini": 49.28,
+   "fim": 49.32,
+   "frase": 12
+  },
+  {
+   "p": "o",
+   "ini": 49.36,
+   "fim": 49.44,
+   "frase": 12
+  },
+  {
+   "p": "burro.",
+   "ini": 49.52,
+   "fim": 49.92,
+   "frase": 12
+  },
+  {
+   "p": "E",
+   "ini": 50.32,
+   "fim": 50.4,
+   "frase": 13
+  },
+  {
+   "p": "em",
+   "ini": 50.48,
+   "fim": 50.56,
+   "frase": 13
+  },
+  {
+   "p": "algumas,",
+   "ini": 50.68,
+   "fim": 51.28,
+   "frase": 13
+  },
+  {
+   "p": "cadê",
+   "ini": 51.52,
+   "fim": 51.76,
+   "frase": 13
+  },
+  {
+   "p": "Maria?",
+   "ini": 52,
+   "fim": 52.32,
+   "frase": 13
+  },
+  {
+   "p": "Não",
+   "ini": 52.72,
+   "fim": 52.8,
+   "frase": 13
+  },
+  {
+   "p": "aparece.",
+   "ini": 52.88,
+   "fim": 53.6,
+   "frase": 13
+  },
+  {
+   "p": "Cortaram",
+   "ini": 53.92,
+   "fim": 54.56,
+   "frase": 14
+  },
+  {
+   "p": "a",
+   "ini": 54.64,
+   "fim": 54.68,
+   "frase": 14
+  },
+  {
+   "p": "mãe.",
+   "ini": 54.72,
+   "fim": 55.2,
+   "frase": 14
+  },
+  {
+   "p": "Deixaram",
+   "ini": 55.36,
+   "fim": 55.92,
+   "frase": 14
+  },
+  {
+   "p": "o",
+   "ini": 56,
+   "fim": 56.08,
+   "frase": 14
+  },
+  {
+   "p": "burro.",
+   "ini": 56.16,
+   "fim": 56.56,
+   "frase": 14
+  },
+  {
+   "p": "Em",
+   "ini": 57.12,
+   "fim": 57.28,
+   "frase": 15
+  },
+  {
+   "p": "mil",
+   "ini": 57.36,
+   "fim": 57.44,
+   "frase": 15
+  },
+  {
+   "p": "duzentos",
+   "ini": 57.52,
+   "fim": 58,
+   "frase": 15
+  },
+  {
+   "p": "e",
+   "ini": 58.08,
+   "fim": 58.12,
+   "frase": 15
+  },
+  {
+   "p": "vinte",
+   "ini": 58.16,
+   "fim": 58.32,
+   "frase": 15
+  },
+  {
+   "p": "e",
+   "ini": 58.4,
+   "fim": 58.48,
+   "frase": 15
+  },
+  {
+   "p": "três,",
+   "ini": 58.56,
+   "fim": 59.12,
+   "frase": 15
+  },
+  {
+   "p": "São",
+   "ini": 59.2,
+   "fim": 59.36,
+   "frase": 15
+  },
+  {
+   "p": "Francisco",
+   "ini": 59.44,
+   "fim": 60,
+   "frase": 15
+  },
+  {
+   "p": "montou",
+   "ini": 60.12,
+   "fim": 60.32,
+   "frase": 15
+  },
+  {
+   "p": "um",
+   "ini": 60.36,
+   "fim": 60.4,
+   "frase": 15
+  },
+  {
+   "p": "presépio",
+   "ini": 60.48,
+   "fim": 61.12,
+   "frase": 15
+  },
+  {
+   "p": "com",
+   "ini": 61.2,
+   "fim": 61.28,
+   "frase": 15
+  },
+  {
+   "p": "boi",
+   "ini": 61.44,
+   "fim": 61.68,
+   "frase": 15
+  },
+  {
+   "p": "e",
+   "ini": 61.76,
+   "fim": 61.84,
+   "frase": 15
+  },
+  {
+   "p": "burro",
+   "ini": 62,
+   "fim": 62.24,
+   "frase": 15
+  },
+  {
+   "p": "de",
+   "ini": 62.32,
+   "fim": 62.4,
+   "frase": 15
+  },
+  {
+   "p": "verdade.",
+   "ini": 62.48,
+   "fim": 63.2,
+   "frase": 15
+  },
+  {
+   "p": "Aí",
+   "ini": 63.52,
+   "fim": 63.76,
+   "frase": 16
+  },
+  {
+   "p": "ninguém",
+   "ini": 63.84,
+   "fim": 64.24,
+   "frase": 16
+  },
+  {
+   "p": "tirou",
+   "ini": 64.32,
+   "fim": 64.56,
+   "frase": 16
+  },
+  {
+   "p": "mais.",
+   "ini": 64.64,
+   "fim": 65.32,
+   "frase": 16
+  },
+  {
+   "p": "Pra",
+   "ini": 65.6,
+   "fim": 65.76,
+   "frase": 17
+  },
+  {
+   "p": "mim,",
+   "ini": 65.84,
+   "fim": 66.24,
+   "frase": 17
+  },
+  {
+   "p": "o",
+   "ini": 66.32,
+   "fim": 66.36,
+   "frase": 17
+  },
+  {
+   "p": "problema",
+   "ini": 66.4,
+   "fim": 66.8,
+   "frase": 17
+  },
+  {
+   "p": "não",
+   "ini": 66.84,
+   "fim": 66.96,
+   "frase": 17
+  },
+  {
+   "p": "é",
+   "ini": 67.04,
+   "fim": 67.12,
+   "frase": 17
+  },
+  {
+   "p": "o",
+   "ini": 67.16,
+   "fim": 67.2,
+   "frase": 17
+  },
+  {
+   "p": "burro.",
+   "ini": 67.28,
+   "fim": 67.68,
+   "frase": 17
+  },
+  {
+   "p": "É",
+   "ini": 68,
+   "fim": 68.08,
+   "frase": 18
+  },
+  {
+   "p": "a",
+   "ini": 68.12,
+   "fim": 68.16,
+   "frase": 18
+  },
+  {
+   "p": "gente",
+   "ini": 68.24,
+   "fim": 68.48,
+   "frase": 18
+  },
+  {
+   "p": "montar",
+   "ini": 68.64,
+   "fim": 68.88,
+   "frase": 18
+  },
+  {
+   "p": "o",
+   "ini": 68.92,
+   "fim": 68.96,
+   "frase": 18
+  },
+  {
+   "p": "presépio",
+   "ini": 69.04,
+   "fim": 69.6,
+   "frase": 18
+  },
+  {
+   "p": "todo",
+   "ini": 69.76,
+   "fim": 70.08,
+   "frase": 18
+  },
+  {
+   "p": "ano",
+   "ini": 70.16,
+   "fim": 70.48,
+   "frase": 18
+  },
+  {
+   "p": "e",
+   "ini": 70.56,
+   "fim": 70.64,
+   "frase": 18
+  },
+  {
+   "p": "nunca",
+   "ini": 70.8,
+   "fim": 71.2,
+   "frase": 18
+  },
+  {
+   "p": "ler",
+   "ini": 71.28,
+   "fim": 71.44,
+   "frase": 18
+  },
+  {
+   "p": "a",
+   "ini": 71.467,
+   "fim": 71.493,
+   "frase": 18
+  },
+  {
+   "p": "história.",
+   "ini": 71.52,
+   "fim": 72.16,
+   "frase": 18
+  },
+  {
+   "p": "E",
+   "ini": 72.64,
+   "fim": 72.72,
+   "frase": 19
+  },
+  {
+   "p": "no",
+   "ini": 72.76,
+   "fim": 72.8,
+   "frase": 19
+  },
+  {
+   "p": "seu",
+   "ini": 72.88,
+   "fim": 73.04,
+   "frase": 19
+  },
+  {
+   "p": "presépio,",
+   "ini": 73.2,
+   "fim": 73.92,
+   "frase": 19
+  },
+  {
+   "p": "o",
+   "ini": 74,
+   "fim": 74.04,
+   "frase": 19
+  },
+  {
+   "p": "burro",
+   "ini": 74.08,
+   "fim": 74.4,
+   "frase": 19
+  },
+  {
+   "p": "fica",
+   "ini": 74.48,
+   "fim": 74.88,
+   "frase": 19
+  },
+  {
+   "p": "ou",
+   "ini": 75.12,
+   "fim": 75.28,
+   "frase": 19
+  },
+  {
+   "p": "sai?",
+   "ini": 75.36,
+   "fim": 75.92,
+   "frase": 19
+  }
+ ]
+}

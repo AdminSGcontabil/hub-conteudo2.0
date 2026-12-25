@@ -2,7 +2,7 @@
 """info.json (sons da historia) + voz.wav -> mix.wav   Tudo sintetizado aqui: sem amostra de terceiros.
   som.py [--musica trilha.mp3] [--sem-musica]"""
 import argparse, json, os, subprocess, wave, numpy as np
-a = argparse.ArgumentParser(); a.add_argument('--musica'); a.add_argument('--sem-musica', action='store_true'); a.add_argument('--clima', default='misterio', choices=['misterio', 'alegre', 'tenso']); a = a.parse_args()
+a = argparse.ArgumentParser(); a.add_argument('--musica'); a.add_argument('--sem-musica', action='store_true'); a.add_argument('--clima', default='misterio', choices=['misterio', 'alegre', 'tenso']); a.add_argument('--semente'); a = a.parse_args()
 R = 48000; D = json.load(open('tempos.json'))['duracao']; N = int(D * R); info = json.load(open('info.json')); rng = np.random.default_rng(4)
 db = lambda x: 10 ** (x / 20); tt = lambda d: np.arange(int(d * R)) / R
 def le(f):
@@ -31,8 +31,10 @@ def grilos(d=4): t = tt(d); return norm(np.sin(2 * np.pi * 4300 * t) * (np.sin(2
 def metralha(d=.6): x = np.zeros(int((d + .3) * R)); k = filtro(ru(.2), 60, 3200) * np.exp(-34 * tt(.2)); [x.__setitem__(slice(i, i + len(k)), x[i:i + len(k)] + k * (.7 + .3 * rng.random())) for i in range(0, int(d * R), int(R / 9))]; return norm(x)
 def motor(d=2): t = tt(d); return norm(filtro(sum(np.sin(2 * np.pi * 31 * k * t + .6 * np.sin(2 * np.pi * 5 * t)) / k for k in range(1, 9)) * (.7 + .3 * np.sign(np.sin(2 * np.pi * 15.5 * t))), 40, 900) * np.minimum(1, np.minimum(t, d - t) / .15))
 def correria(d=1): x = np.zeros(int((d + .2) * R)); [x.__setitem__(slice(i, i + int(.16 * R)), x[i:i + int(.16 * R)] + passo() * (.5 + .5 * rng.random())) for i in rng.integers(0, int(d * R), int(d * 22))]; return norm(x)
+def mugido(d=.9): t = tt(d); f = 128 + 34 * np.sin(np.pi * np.minimum(1, t / d * 1.25)); x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / R)) + .5 * np.sin(4 * np.pi * np.cumsum(f) / R); return norm(filtro(x, 90, 750) * np.sin(np.pi * t / d) ** .6)
+def zurro(d=.8): t = tt(d); f = np.where(t % .4 < .22, 520, 270) * (1 + .06 * np.sin(2 * np.pi * 9 * t)); x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / R)) + .4 * ru(d); return norm(filtro(x, 250, 2100) * np.sin(np.pi * t / d) ** .5 * (.6 + .4 * np.sin(2 * np.pi * 33 * t)))
 def emu(d=.5): t = tt(d); return norm(np.sin(2 * np.pi * (95 * t + 6 * np.sin(2 * np.pi * 4 * t))) * np.sin(np.pi * t / d) ** .5 * (1 + .5 * np.sin(2 * np.pi * 190 * t)))
-SONS = {k: v for k, v in list(globals().items()) if k in 'whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos metralha motor correria emu'.split()}
+SONS = {k: v for k, v in list(globals().items()) if k in 'whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos metralha motor correria emu mugido zurro'.split()}
 voz = le('voz.wav') if os.path.exists('voz.wav') else None
 quadro = int(.05 * R)
 def rms_fala(x): r = np.sqrt((x[:len(x) // quadro * quadro].reshape(-1, quadro) ** 2).mean(1)); return np.sqrt((r[r > r.max() * .1] ** 2).mean()) + 1e-9
@@ -49,12 +51,19 @@ if a.sem_musica: mus = np.zeros(N)
 elif a.musica: mus = le(a.musica)
 else:
     bpm, notas = {'misterio': (92, [57, 60, 64, 60, 56, 60, 64, 60]), 'alegre': (116, [60, 64, 67, 64, 65, 69, 72, 69]), 'tenso': (104, [50, 50, 53, 50, 56, 50, 53, 49])}[a.clima]
+    # cada vídeo tem a sua trilha: tom, andamento, desenho da melodia, timbre e batida saem da semente
+    import hashlib, random
+    base = a.semente or (open('roteiro.txt', encoding='utf8').read() if os.path.exists('roteiro.txt') else 'x'); sorte = random.Random(hashlib.sha256(base.encode()).hexdigest())
+    bpm = round(bpm * sorte.uniform(.86, 1.14)); tr = sorte.randint(-5, 5); alt = notas[:]; sorte.shuffle(alt); notas = [n + tr for n in notas[:1] + sorte.sample(notas[1:], 7)]; alt = [n + tr for n in alt]
+    harm = sorte.choice([(1, .35, .12), (1, .08, .3), (1, .6, .3), (1, .15, .02)]); cai = sorte.choice([6, 9, 13]); passo = sorte.choice([(4, 2), (4, 0), (8, 4), (3, 1)]); pausa = sorte.randint(0, 7)
+    print(f'trilha: {bpm} bpm, tom {tr:+d}, batida {passo}')
     mus = np.zeros(N); b = 60 / bpm / 2; hz = lambda m: 440 * 2 ** ((m - 69) / 12)
     def soma(x, t): i = int(t * R); mus[i:i + len(x)] += x[:max(0, N - i)]
     for k in range(int(D / b)):
-        soma(tom(hz(notas[k % 8]), .5, 9, (1, 2, 3), (1, .35, .12)) * .5, k * b)
+        mel = alt if k // 32 % 2 else notas
+        if k % 8 != pausa: soma(tom(hz(mel[k % 8]), .5, cai, (1, 2, 3), harm) * .5, k * b)
         if k % 4 == 0: soma(tom(hz(notas[(k // 8 * 4) % 8] - 24), .9, 3.5, (1, 2), (1, .4)), k * b)
-        if k % 4 == 2: soma(filtro(ru(.08), 3000, 9000) * np.exp(-60 * tt(.08)) * .25, k * b)
+        if k % passo[0] == passo[1]: soma(filtro(ru(.08), 3000, 9000) * np.exp(-60 * tt(.08)) * .25, k * b)
 if np.abs(mus).max() > 0: mus *= ref * db(-13) / rms_fala(mus)
 env = np.ones(N)
 for t, d in corta: env[int(t * R):int((t + d) * R)] = 0

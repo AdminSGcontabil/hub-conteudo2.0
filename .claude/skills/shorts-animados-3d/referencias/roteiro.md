@@ -7,6 +7,8 @@
 - Poucos cenários: 2 a 4.
 
 ## Estrutura (60 s)
+Este é o molde "escalada". Não use em dois vídeos seguidos: há outros sete em `monetizacao.md`.
+
 | Tempo | Parte | Função |
 |---|---|---|
 | 0-2 s | Gancho | O fato estranho, já em ação. Sem "você sabia", sem apresentação |
@@ -38,3 +40,5 @@ Escreva uma de cada tipo:
 - [ ] Tirando uma frase qualquer, a história quebra? Se não quebra, corte a frase.
 - [ ] A virada foi plantada antes, sem ser entregue?
 - [ ] Todo fato apresentado como real tem fonte?
+- [ ] O que é encenação minha está marcado como encenação ao mostrar o roteiro?
+- [ ] Contei as palavras com o ritmo da voz escolhida? (Joana: 2,3 por segundo; Duarte: cerca de 2,6)
