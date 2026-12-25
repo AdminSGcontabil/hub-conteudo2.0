@@ -1,4 +1,4 @@
-// node ferramentas/capa.mjs QUADRO "TÍTULO|CURTO" [saida.jpg] [--cor '#ffd23f'] [--fundo '#1b1036'] [--zoom 1.15] [--x 0.5] [--y 1] [--topo 0.14]
+// node ferramentas/capa.mjs QUADRO "TÍTULO|CURTO" [saida.jpg] [--cor '#ffd23f'] [--fundo '#1b1036'] [--zoom 1.15] [--x 0.5] [--y 1] [--topo 0.14] [--faixa 0.52]
 // Capa 1080x1920 a partir de um quadro sem legenda. "|" quebra a linha; *palavra* ganha a cor. --x/--y: ponto fixo do zoom.
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import { execSync } from 'node:child_process';
 const req = createRequire(path.resolve('x.js')); let pw; try { pw = req('playwright'); } catch { pw = createRequire(execSync('npm root -g').toString().trim() + '/x.js')('playwright'); }
@@ -13,7 +13,7 @@ try {
   const d = await p.evaluate(({ f, titulo, o }) => {
     const img = window.quadro(f), W = 1080, H = 1920, c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d');
     const z = o.zoom; g.drawImage(img, -(z - 1) * W * o.x, -(z - 1) * H * o.y, W * z, H * z);
-    const gr = g.createLinearGradient(0, 0, 0, H * .52); gr.addColorStop(0, o.fundo + 'f2'); gr.addColorStop(.55, o.fundo + 'b0'); gr.addColorStop(1, o.fundo + '00'); g.fillStyle = gr; g.fillRect(0, 0, W, H * .52);
+    const gr = g.createLinearGradient(0, 0, 0, H * o.faixa); gr.addColorStop(0, o.fundo + 'f2'); gr.addColorStop(.55, o.fundo + 'b0'); gr.addColorStop(1, o.fundo + '00'); g.fillStyle = gr; g.fillRect(0, 0, W, H * o.faixa);
     const linhas = titulo.toUpperCase().split('|'); let y = H * o.topo; g.textBaseline = 'alphabetic'; g.lineJoin = 'round';
     for (const l of linhas) {
       const partes = l.split('*'), limpo = partes.join(''); g.font = '100px Legenda'; const s = Math.min(230, 100 * W * .88 / g.measureText(limpo).width); g.font = `${s}px Legenda`; y += s * .86;
@@ -22,6 +22,6 @@ try {
       partes.forEach((t, i) => { g.fillStyle = i % 2 ? o.cor : '#fff'; g.fillText(t, px[i], y); }); y += s * .16;
     }
     return c.toDataURL('image/jpeg', .93);
-  }, { f: +quadro, titulo, o: { cor: op.cor || '#ffd23f', fundo: op.fundo || '#1b1036', zoom: +(op.zoom || 1), x: +(op.x ?? .5), y: +(op.y ?? 1), topo: +(op.topo ?? .14) } });
+  }, { f: +quadro, titulo, o: { cor: op.cor || '#ffd23f', fundo: op.fundo || '#1b1036', zoom: +(op.zoom || 1), x: +(op.x ?? .5), y: +(op.y ?? 1), topo: +(op.topo ?? .14), faixa: +(op.faixa ?? .52) } });
   fs.writeFileSync(saida, Buffer.from(d.split(',')[1], 'base64')); console.log(saida);
 } finally { await nav.close(); srv.close(); }
