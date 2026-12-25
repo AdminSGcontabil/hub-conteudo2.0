@@ -24,6 +24,18 @@ O `SKILL.md` é o padrão enviado pelo usuário em 24/12/2026. Ele **vale mais**
 
 Gerar a cena inteira por IA (com `referencia-estilo.jpg` como referência) só quando o código não der conta.
 
+## Volume: o que faz o boneco parecer real (pedido do usuário em 25/12/2026)
+O usuário reprovou o primeiro teste, de cor lisa, por parecer colado. Referência: quadros do canal Pior que é Verdade. Isto **vale mais** que o "um tom de sombra, sem gradiente" do `SKILL.md`:
+
+- **Rosto como bola:** escurece aos poucos do lado oposto à luz, aquece do lado da luz e recebe um reflexo frio na borda. `LUZ` em `chapado.js` define direção e cores; ajuste em cada cenário para bater com a imagem.
+- **Sombra de contato:** queixo sobre o corpo, chapéu sobre a testa, corpo sobre as pernas.
+- **Brilho e fio:** risco claro em cabelo, véu e tecido; bochecha corada; dobras na roupa.
+- **Objeto que toca o personagem é 3D de verdade**, sem contorno: `motor/objetos.js` (`cocho`, `palha`, `jarro`, `madeira`, `barro`). Um pedaço dele fica na frente do personagem.
+- **Sombra comprida no chão**, no sentido contrário à luz do cenário.
+- **Legenda a 74% da altura**, sem cobrir a boca.
+
+Use a técnica, nunca os personagens, o detetive ou o texto deles.
+
 ## Paradas para aprovação
 1. **Roteiro**, com a tabela de planos e o custo estimado.
 2. **Quadro-teste** do estilo, antes do lote. Personagem novo também passa por aqui.
