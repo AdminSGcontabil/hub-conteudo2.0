@@ -65,3 +65,21 @@ export function planta() {
 }
 // monte de cinza
 export function monteCinza(w = 1.6) { const g = new T.Group(), m = new T.Mesh(new T.SphereGeometry(w / 2, 40, 20, 0, 7, 0, Math.PI / 2), new T.MeshStandardMaterial({ color: '#6e6e76', roughness: 1 })), p = m.geometry.attributes.position; for (let i = 0; i < p.count; i++) p.setY(i, p.getY(i) * (1 + (acaso() - .5) * .12)); m.geometry.computeVertexNormals(); m.scale.set(1, .26, .62); g.add(m); return real(g); }
+// arca da aliança (Êxodo 25:10-22): caixa de ouro, varas nas argolas e dois querubins de asas voltadas para o centro. Base em y=0, varas em y≈.1
+export function arca({ vara = 2.4 } = {}) {
+  const g = new T.Group(), o = metal('#e0a42c', .28), o2 = metal('#f6cc58', .22), m = madeira('#8a5a30', '#3a200e'), a = (geo, mt, x, y, z) => { const k = new T.Mesh(geo, mt); k.position.set(x, y, z); g.add(k); return k; }, b = (w, h, d, mt, x, y, z) => a(new T.BoxGeometry(w, h, d), mt, x, y, z);
+  b(1.05, .5, .6, o, 0, .33, 0); b(1.14, .07, .69, o2, 0, .09, 0); b(1.17, .06, .72, o2, 0, .6, 0); b(1.09, .05, .64, o, 0, .65, 0);
+  for (const z of [-1, 1]) { for (const x of [-.34, 0, .34]) { b(.27, .03, .02, o2, x, .5, z * .305); b(.27, .03, .02, o2, x, .18, z * .305); for (const k of [-1, 1]) b(.03, .33, .02, o2, x + k * .12, .34, z * .305); a(new T.SphereGeometry(.05, 14, 10), o2, x, .34, z * .3); }
+    const v = a(new T.CylinderGeometry(.033, .033, vara, 12), m, 0, .11, z * .4); v.rotation.z = Math.PI / 2; for (const k of [-1, 1]) { const r = a(new T.TorusGeometry(.055, .018, 8, 18), o2, k * .46, .11, z * .4); r.rotation.y = Math.PI / 2; a(new T.SphereGeometry(.05, 12, 8), o2, k * vara / 2, .11, z * .4); } }
+  o.emissiveIntensity = .3; o2.emissiveIntensity = .26;
+  const asa = k => { const s = new T.Shape(), q = (cx, cy, x, y) => s.quadraticCurveTo(k * cx, cy, k * x, y); s.moveTo(k * .5, .84); s.bezierCurveTo(k * .56, 1.12, k * .38, 1.32, k * .03, 1.3); q(.1, 1.2, .19, 1.2); q(.2, 1.13, .3, 1.12); q(.31, 1.04, .39, 1.02); q(.4, .92, .5, .84); return new T.ExtrudeGeometry(s, { depth: .022, bevelEnabled: true, bevelSize: .007, bevelThickness: .007, bevelSegments: 2 }); };
+  for (const k of [-1, 1]) { const c = a(new T.LatheGeometry([[0, 0], [.13, 0], [.12, .08], [.07, .2], [.05, .26], [0, .27]].map(p => new T.Vector2(...p)), 22), o2, k * .36, .67, 0); c.rotation.z = k * .12; a(new T.SphereGeometry(.062, 18, 14), o2, k * .31, .96, 0); for (const z of [-.15, .12]) a(asa(k), o, 0, 0, z); }
+  return real(g);
+}
+// carroça de bois vista de lado, frente em +x. `userData.rodas` giram em z; a carga assenta em y≈.76
+export function carroca() {
+  const g = new T.Group(), m = madeira('#a8763e', '#4a2a12'), n = madeira('#7a4e28', '#2c160a'), fe = new T.MeshStandardMaterial({ color: '#4a4440', roughness: .5, metalness: .4 }), b = (w, h, d, mt, x, y, z, p = g) => { const k = new T.Mesh(new T.BoxGeometry(w, h, d), mt); k.position.set(x, y, z); p.add(k); return k; };
+  for (let i = 0; i < 5; i++) b(1.7, .07, .19, i % 2 ? m : n, 0, .72, -.4 + i * .2); for (const z of [-.5, .5]) { b(1.74, .1, .06, n, 0, .66, z); b(1.74, .06, .05, m, 0, .9, z); for (const x of [-.8, -.27, .27, .8]) b(.05, .26, .05, n, x, .8, z); } b(1.5, .08, .08, n, 1.5, .64, 0); b(.09, .09, .9, n, 2.1, .78, 0);
+  g.userData.rodas = [-.6, .6].map(z => { const r = new T.Group(); r.position.set(-.05, .44, z); const p = new T.Mesh(new T.TorusGeometry(.38, .055, 12, 40), n); r.add(p); const f = new T.Mesh(new T.TorusGeometry(.43, .02, 8, 40), fe); r.add(f); for (let i = 0; i < 4; i++) b(.055, .76, .05, m, 0, 0, 0, r).rotation.z = i * Math.PI / 4; const e = new T.Mesh(new T.CylinderGeometry(.09, .09, .14, 18), n); e.rotation.x = Math.PI / 2; r.add(e); g.add(r); return r; });
+  return real(g);
+}

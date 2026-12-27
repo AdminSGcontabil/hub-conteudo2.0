@@ -23,6 +23,7 @@ Capa: `capa.mjs QUADRO "TÍTULO|*CURTO*" capa.jpg --cor '#f2c14e' --fundo '#0f2a
 | Personagens chapados: `humano`, `bicho` (burro, boi), `manjedoura`, véu, pano, faixa, cajado | `../shorts-animados-3d/motor/chapado.js` |
 | Realeza e Oriente: `coroa`, `cabeloRei`, `turbante`, `gorro`, `manto`; pose `joelho: 0..1` ajoelha. Objetos: `trono` (o assento esconde as pernas; personagem com `y` .3), `presentes`, `estrela`. Exemplo: `canal/roteiros/magos/historia.js` (usa `sala_antiga.jpg` e `campo.jpg` do presépio) | `../shorts-animados-3d/motor/chapado.js` e `objetos.js` |
 | Jonas: `alga`, `mitra` (assíria), `saco`, `lanca`, `lagarta`, `peixao`, `bicho({ manta })`. Objetos: `abrigo`, `planta` (`userData.estado(cresce, murcha)`), `monteCinza`. Exemplo com chuva e facho de luz: `canal/roteiros/jonas/historia.js`. Cabelo volumoso precisa subir para não esconder a sobrancelha de raiva | `../shorts-animados-3d/motor/chapado.js` e `objetos.js` |
+| Arca e festa: objetos `arca({ vara })` e `carroca()` (`userData.rodas`); itens `lira`, `pandeiro`, `trombeta`; `mao` (braço de quem assiste, perto da câmera) e `xis`. Exemplo com arca no ombro, na carroça e tombando: `canal/roteiros/uza/historia.js` | `../shorts-animados-3d/motor/chapado.js` e `objetos.js` |
 | Imagem projetada em chão e parede, com sombra do personagem no chão | `../shorts-animados-3d/motor/fundo.js` |
 | Legenda em fragmentos e título no topo | `legenda: { modo: 'fragmentos' }` na história; `titulo: [[texto, cor], ...]` no plano |
 | Exemplo completo, 8 cenários | `canal/roteiros/burro-do-presepio/` (`historia.js` e `cenarios/`, copiados para a raiz da pasta do vídeo) |
@@ -47,6 +48,9 @@ O usuário reprovou o primeiro teste, de cor lisa, por parecer colado. Referênc
 - **O mesmo personagem só aparece uma vez por plano.** Para repetir (miniatura), crie outra entrada no `elenco`.
 
 Use a técnica, nunca os personagens, o detetive ou o texto deles.
+
+## Duração e abertura (métricas do canal, 27/12/2026)
+A média assistida ficou quase igual em vídeos de 61 a 80 s. Por isso: **35 a 45 segundos** (cerca de 100 palavras), a primeira frase já é o conflito, sem apresentação, e o último plano volta ao primeiro. Cite histórias anteriores do canal quando houver continuação. Números do canal não entram aqui: o repositório é público.
 
 ## Paradas para aprovação
 1. **Roteiro**, com a tabela de planos e o custo estimado.
