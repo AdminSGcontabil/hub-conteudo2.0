@@ -2,7 +2,7 @@
 """info.json (sons da historia) + voz.wav -> mix.wav   Tudo sintetizado aqui: sem amostra de terceiros.
   som.py [--musica trilha.mp3] [--sem-musica]"""
 import argparse, json, os, subprocess, wave, numpy as np
-a = argparse.ArgumentParser(); a.add_argument('--musica'); a.add_argument('--sem-musica', action='store_true'); a.add_argument('--clima', default='misterio', choices=['misterio', 'alegre', 'tenso']); a.add_argument('--semente'); a = a.parse_args()
+a = argparse.ArgumentParser(); a.add_argument('--musica'); a.add_argument('--sem-musica', action='store_true'); a.add_argument('--clima', default='misterio', choices=['misterio', 'alegre', 'tenso']); a.add_argument('--semente'); a.add_argument('--musica-db', type=float, default=-13); a = a.parse_args()
 R = 48000; D = json.load(open('tempos.json'))['duracao']; N = int(D * R); info = json.load(open('info.json')); rng = np.random.default_rng(4)
 db = lambda x: 10 ** (x / 20); tt = lambda d: np.arange(int(d * R)) / R
 def le(f):
@@ -35,7 +35,13 @@ def mugido(d=.9): t = tt(d); f = 128 + 34 * np.sin(np.pi * np.minimum(1, t / d *
 def zurro(d=.8): t = tt(d); f = np.where(t % .4 < .22, 520, 270) * (1 + .06 * np.sin(2 * np.pi * 9 * t)); x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / R)) + .4 * ru(d); return norm(filtro(x, 250, 2100) * np.sin(np.pi * t / d) ** .5 * (.6 + .4 * np.sin(2 * np.pi * 33 * t)))
 def chifre(d=.8, tom=1): t = tt(d); f = 196 * tom * (1 - .22 * np.exp(-t * 14)) * (1 + .006 * np.sin(2 * np.pi * 6 * t)); fa = 2 * np.pi * np.cumsum(f) / R; x = sum(np.sin(k * fa) / k ** .8 for k in range(1, 9)) + .1 * ru(d); return norm(filtro(x, 120, 2400) * np.minimum(1, t / .05) * np.minimum(1, (d - t) / .12))
 def emu(d=.5): t = tt(d); return norm(np.sin(2 * np.pi * (95 * t + 6 * np.sin(2 * np.pi * 4 * t))) * np.sin(np.pi * t / d) ** .5 * (1 + .5 * np.sin(2 * np.pi * 190 * t)))
-SONS = {k: v for k, v in list(globals().items()) if k in 'whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos metralha motor correria emu mugido zurro chifre'.split()}
+def tambor(d=1.1): t = tt(d); return norm(np.sin(2 * np.pi * (52 * t + 7 * (1 - np.exp(-30 * t)))) * np.exp(-4.5 * t) + .5 * filtro(ru(d), 60, 1400) * np.exp(-18 * t) + .25 * np.sin(2 * np.pi * 104 * t) * np.exp(-8 * t))
+def subida(d=1.5): t = tt(d); u = t / d; f = 90 * 2 ** (2.6 * u ** 1.6); fa = 2 * np.pi * np.cumsum(f) / R; return norm((sum(np.sin(fa * k) / k for k in (1, 1.5, 2.01)) + filtro(ru(d), 500, 6000) * 1.2 * u) * u ** 2.2)
+def coracao(d=.7): x = np.zeros(int(d * R)); k = np.sin(2 * np.pi * 46 * tt(.3)) * np.exp(-14 * tt(.3)); [x.__setitem__(slice(i, i + len(k)), x[i:i + len(k)] + k * g) for i, g in ((0, 1), (int(.22 * R), .7))]; return norm(x)
+def susto(d=1.): t = tt(d); return norm(sum(np.sign(np.sin(2 * np.pi * f * t * (1 + .004 * np.sin(2 * np.pi * 7 * t)))) for f in (311, 330, 466, 494)) * np.exp(-4.2 * t) * np.minimum(1, t / .008) + impacto(d) * 2.5)
+def rugido(d=1.2): t = tt(d); f = 62 + 26 * np.sin(np.pi * t / d); x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / R)) * (.6 + .4 * np.sin(2 * np.pi * 29 * t)) + .8 * ru(d); return norm(filtro(x, 40, 900) * np.sin(np.pi * t / d) ** .7)
+def notas(d=.5): return norm(sum(np.pad(tom(f, d - i * .09, 9, (1, 2), (1, .3)), (int(i * .09 * R), 9))[:int(d * R)] for i, f in enumerate((392, 494, 587))))
+SONS = {k: v for k, v in list(globals().items()) if k in 'whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos metralha motor correria emu mugido zurro chifre tambor subida coracao susto rugido notas'.split()}
 voz = le('voz.wav') if os.path.exists('voz.wav') else None
 quadro = int(.05 * R)
 def rms_fala(x): r = np.sqrt((x[:len(x) // quadro * quadro].reshape(-1, quadro) ** 2).mean(1)); return np.sqrt((r[r > r.max() * .1] ** 2).mean()) + 1e-9
@@ -65,7 +71,7 @@ else:
         if k % 8 != pausa: soma(tom(hz(mel[k % 8]), .5, cai, (1, 2, 3), harm) * .5, k * b)
         if k % 4 == 0: soma(tom(hz(notas[(k // 8 * 4) % 8] - 24), .9, 3.5, (1, 2), (1, .4)), k * b)
         if k % passo[0] == passo[1]: soma(filtro(ru(.08), 3000, 9000) * np.exp(-60 * tt(.08)) * .25, k * b)
-if np.abs(mus).max() > 0: mus *= ref * db(-13) / rms_fala(mus)
+if np.abs(mus).max() > 0: mus *= ref * db(a.musica_db) / rms_fala(mus)
 env = np.ones(N)
 for t, d in corta: env[int(t * R):int((t + d) * R)] = 0
 k = int(.06 * R); env = np.convolve(env, np.ones(k) / k, 'same'); fim = int(.4 * R); env[-fim:] *= np.linspace(1, 0, fim); sfx[-fim:] *= np.linspace(1, 0, fim) ** .5

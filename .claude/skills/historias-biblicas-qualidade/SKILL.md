@@ -5,7 +5,7 @@ description: Produzir vídeos verticais animados de histórias bíblicas no padr
 
 # Histórias Bíblicas — Padrão de Qualidade
 
-**Neste repositório:** leia antes `referencias/neste-projeto.md` (ferramentas, custos, paradas para aprovação e o que já foi decidido com o usuário). O padrão mais novo de câmera, ritmo e gancho está em `referencias/nivel-2.md`.
+**Neste repositório:** leia antes `referencias/neste-projeto.md` (ferramentas, custos, paradas para aprovação e o que já foi decidido com o usuário). O padrão mais novo de câmera, ritmo e gancho está em `referencias/nivel-2.md`; para trailer e abertura de suspense, em teste, `referencias/nivel-3.md`.
 
 Referência de nível: vídeo de história animada analisado quadro a quadro
 e por prints do usuário em 24/12/2026. O estilo é **mídia mista**:

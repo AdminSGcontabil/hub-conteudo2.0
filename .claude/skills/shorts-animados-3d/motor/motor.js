@@ -1,6 +1,7 @@
 import * as T from 'three';
 import { desenhar, L, A, SOLA } from './personagens.js';
 import * as C from './cenario.js';
+import { contraluz } from './trailer.js';
 
 import { lim, suave, chega, mola, entre, chegada } from './curvas.js';
 const mix = (a, b, u) => a + (b - a) * u, mix3 = (a, b, u) => a.map((v, i) => mix(v, b[i], u));
@@ -53,8 +54,8 @@ function atores(lista, t, tom) {
     const p = { piscar: ((t + fase) % 3.1) < .12, ...a.pose };
     // vida: respiração e balanço em todo quadro
     p.cabeca = (p.cabeca || 0) + Math.sin(t * 1.9 + fase) * .022; p.inclina = (p.inclina || 0) + Math.sin(t * 1.3 + fase) * .008;
-    const id = JSON.stringify(p, (_, v) => typeof v === 'function' ? v.toString() : arred(v));
-    if (id !== k.chave) { desenhar(k.c, ficha, p); k.t.needsUpdate = true; k.chave = id; }
+    const id = JSON.stringify([p, a.contra], (_, v) => typeof v === 'function' ? v.toString() : arred(v));
+    if (id !== k.chave) { desenhar(k.c, ficha, p); if (a.contra) contraluz(k.c, a.contra); k.t.needsUpdate = true; k.chave = id; }
     k.m.visible = true; k.m.position.set(...a.pos); const e = a.escala || 1; k.m.scale.set(e, e * (1 + Math.sin(t * 2.4 + fase) * .006), e);
     k.m.rotation.y = Math.atan2(cam.position.x - a.pos[0], cam.position.z - a.pos[2]);
     k.m.rotation.order = 'YXZ'; k.m.rotation.z = a.tomba || 0; // tomba: deitar ou cair (radianos), girando na sola
@@ -148,9 +149,9 @@ function salta(p, t) {
   for (let e of [...(p.salta || []), ...(p.sinais || []).map(e => ({ ...e, sinal: true }))]) {
     const t0 = e.em == null ? p.ini : quando(e.em), d = t - t0, dura = e.dura || Math.max(.5, p.fim - t0); if (d < 0 || d > dura) continue;
     if (typeof e.txt === 'function') e = { ...e, txt: e.txt(d) }; // contador
-    let x = (e.x ?? .5) * W, y = (e.y ?? .18) * H, s = (e.tam || .058) * H; const k = mola(d / .42), some = lim((dura - d) / .18);
+    let x = (e.x ?? .5) * W, y = (e.y ?? .18) * H, s = (e.tam || .058) * H; const k = e.fixo ? 1 : mola(d / .42), some = lim((dura - d) / .18);
     if (e.sinal) { const v = new T.Vector3(...(typeof e.pos === 'function' ? e.pos(t) : e.pos)).project(cam); if (v.z > 1) continue; x = (v.x + 1) / 2 * W; y = (1 - v.y) / 2 * H; s = (e.tam || .075) * H; }
-    c2.save(); c2.globalAlpha = some; c2.translate(x, y); c2.rotate((e.giro || 0) + (e.sinal ? Math.sin(d * 14) * .09 : Math.sin(d * 9) * .018)); 
+    c2.save(); c2.globalAlpha = some; c2.translate(x, y); c2.rotate((e.giro || 0) + (e.sinal ? Math.sin(d * 14) * .09 : e.fixo ? 0 : Math.sin(d * 9) * .018)); 
     if (e.bola) { c2.scale(Math.max(.01, k), Math.max(.01, k)); c2.beginPath(); c2.arc(0, 0, s, 0, 7); c2.lineWidth = s * .24; c2.strokeStyle = '#141018'; c2.stroke(); c2.fillStyle = e.cor || '#ffd23f'; c2.fill(); c2.font = `${s * 1.35}px Legenda`; c2.textAlign = 'center'; c2.textBaseline = 'middle'; c2.fillStyle = '#141018'; c2.fillText(e.txt, 0, s * .08); }
     else if (e.carimbo) { const z = 1 + 1.4 * (1 - chega(d / .16)); c2.scale(z, z); c2.font = `${s}px Legenda`; const l = c2.measureText(e.txt).width / 2 + s * .4; c2.lineJoin = 'round'; c2.fillStyle = '#fbf3e4'; c2.beginPath(); c2.roundRect(-l, -s * .78, 2 * l, s * 1.56, s * .16); c2.fill(); for (const [m, w] of [[0, .11], [s * .15, .045]]) { c2.strokeStyle = e.cor || '#c2202c'; c2.lineWidth = s * w; c2.beginPath(); c2.roundRect(-l + m, -s * .78 + m, 2 * (l - m), s * 1.56 - 2 * m, s * .1); c2.stroke(); } c2.fillStyle = e.cor || '#c2202c'; c2.textAlign = 'center'; c2.textBaseline = 'middle'; c2.fillText(e.txt, 0, s * .06); }
     else { c2.scale(Math.max(.01, k), Math.max(.01, k)); if (e.balao) { const r = s; c2.lineWidth = r * .11; c2.strokeStyle = '#141018'; c2.fillStyle = '#fff'; c2.lineJoin = 'round'; if (e.pensa) for (const [bx, by, br] of [[-r * .5, r * 1.12, r * .15], [-r * .72, r * 1.45, r * .09]]) { c2.beginPath(); c2.arc(bx, by, br, 0, 7); c2.stroke(); c2.fill(); } c2.beginPath(); c2.roundRect(-r * 1.1, -r * .9, r * 2.2, r * 1.8, r * .5); if (!e.pensa) { c2.moveTo(-r * .4, r * .85); c2.lineTo(-r * .55, r * 1.35); c2.lineTo(r * .05, r * .85); } c2.stroke(); c2.fill(); e.balao(c2, r); }
@@ -183,7 +184,7 @@ window.quadro = f => {
   camera(p, t); const l = luz(typeof p.luz === 'function' ? p.luz(ctx) : p.luz, (typeof p.camera === 'function' ? p.camera(u, t, tempo) : p.camera[0]).alvo);
   H0.animar?.(ctx); p.animar?.(ctx); atores(p.atores?.(ctx) || [], t, l.cartao || '#ffffff');
   U.b.clarao.value = p.clarao ? .85 * (1 - chega((t - p.ini) / .2)) : 0; U.b.t.value = f % 97;
-  pintar(); c2.drawImage(gl.domElement, 0, 0); salta(p, t); legenda(t); return fora;
+  if (!p.so2d) { pintar(); c2.drawImage(gl.domElement, 0, 0); } if (p.tela2d) { c2.save(); p.tela2d(c2, W, H, ctx); c2.restore(); } salta(p, t); /* tela2d: camada desenhada por cima; so2d: sem cena 3D */ legenda(t); return fora;
 };
 window.jpg = f => window.quadro(f).toDataURL('image/jpeg', .94);
 window.info = { quadros: Math.round(tempo.duracao * FPS), planos: planos.map(p => ({ nome: p.nome, ini: p.ini, fim: p.fim })), sons: (H0.sons?.({ tempo }) || []) };
