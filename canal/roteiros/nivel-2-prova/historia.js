@@ -32,7 +32,8 @@ export default {
     const tri = new T.Shape(); tri.moveTo(-.15, 0); tri.lineTo(.15, 0); tri.lineTo(0, -.34); const bandeiras = [...Array(19)].map((_, i) => { const p = fio.getPointAt((i + .5) / 19), b = new T.Mesh(new T.ShapeGeometry(tri), new T.MeshStandardMaterial({ color: cores[i % 5], side: T.DoubleSide })); b.position.copy(p); b.castShadow = true; c.add(b); return b; });
     c = g.volta; chao(c, CHAO.terra('#c67a4c')); gramado(c, { z0: -4.6, z1: 3.4, cor: '#9a9440' }); pedrinhas(c); colinas(c, { cor: '#b08a50', longe: '#c08a90' }); c.userData.ceu = ceu3d(c, { alto: '#5a4aa0', baixo: '#ffb27a', luz: '#ffe6c8', sombra: '#c8728a', semente: .1 }); cidadeNoMorro(c, -22, -60, { r: 14, h: 9, n: 70, cor: '#e8b888' });
     for (const [x, z] of [[-5.4, -7.4], [3.4, -8.8], [8.8, -7.6], [-11, -10], [0, -16]]) oliveira(c, x, z, { copa: 200, alt: 5, cor: '#8c8c3c' }); muroPedra(c, -12, 12, -5.4, { h: .5 });
-    const ar = arca(), ca = carroca(), carga = arca({ vara: 1.7 }); carga.position.y = .76; ca.add(carga); ca.rotation.order = 'YXZ'; cena.add(ar, ca); return { g, ar, ca, carga, bandeiras, po: poeira(cena), po2: poeira(cena, 16), pet: petalas(cena) };
+    const ar = arca(), ca = carroca(), carga = arca({ vara: 1.7 }); carga.position.y = .76; ca.add(carga); ca.rotation.order = 'YXZ'; ca.traverse(o => { if (o.geometry?.parameters?.depth === .9 && o.position.x > 2) o.visible = false; }); // a canga cobriria a boca dos bois
+    cena.add(ar, ca); return { g, ar, ca, carga, bandeiras, po: poeira(cena), po2: poeira(cena, 16), pet: petalas(cena) };
   },
   animar({ mundo: m, plano: p, t, dt }) {
     const x = X[p.cena]; for (const k in m.g) m.g[k].visible = k === p.cena; m.g[p.cena].userData.ceu.userData.anda(t); m.bandeiras.forEach((b, i) => { b.rotation.x = Math.sin(t * 3.4 + i * .8) * .4; });

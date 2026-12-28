@@ -51,7 +51,7 @@ const mis = (a, b, u) => typeof b === 'number' ? (typeof a === 'number' ? a : 0)
 export function atuar(t, marcas, dura = .26) {
   let i = marcas.findLastIndex(m => m[0] <= t); if (i < 0) i = 0; const [t0, b] = marcas[i], a = marcas[i - 1]?.[1] || b, u = i ? mola(lim((t - t0) / dura) * 1.1) : 1, r = { ...b };
   for (const k in b) if (typeof b[k] !== 'string' && typeof b[k] !== 'function' && typeof b[k] !== 'boolean') r[k] = i && a[k] !== undefined ? mis(a[k], b[k], u) : b[k];
-  if (i && a.rosto !== b.rosto && t - t0 < .07) r.piscar = true; return r;
+  if (i && a.rosto !== b.rosto && t - t0 < .07) r.piscar = true; else if (t < .4 || ['susto', 'grito', 'medo', 'raiva'].includes(b.rosto)) r.piscar = false; return r;
 }
 
 // braço de quem assiste entrando por baixo do quadro, com a mão aberta (pose.abre 0..1 estica os dedos)
