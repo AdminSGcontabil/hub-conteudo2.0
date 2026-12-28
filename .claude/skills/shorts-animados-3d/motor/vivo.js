@@ -26,7 +26,7 @@ function extra(c, p, fx, y, by) {
 }
 const TINTAS = { azul: ['#5b62c8', -.55], verde: ['#74b83c', .35], vermelho: ['#e0402c', 0] };
 export const BARBA = { curta: 150, media: 196, longa: 262 };
-/* ficha: pele, corpo, manga, barra (y do fim da roupa: 700 curta, 790 média, 900 longa), perna, extra(c,h), chapeu, atras, barba:[cor], barbaTam, costas
+/* ficha: pele, corpo, manga, barra (y do fim da roupa: 700 curta, 790 média, 900 longa), perna, extra(c,h), chapeu, atras, barba:[cor], barbaTam, costas, gordo (0..90 px a mais de barriga)
    pose: rosto (+ tonto choro grito), tinta azul|verde|vermelho, suor, giro, olhar, fala, maoE/maoD [x,y] do ombro (alcance 200), fechaE/fechaD, itemE/itemD, anda, passo, cabeca, joelho, pes:[dx,dy] no ar, agacha 0..1 */
 export const pessoa = f => ({ desenho(c, p) {
   const pele = f.pele || '#d99a5f', an = p.anda || 0, s = p.passo || 0, ag = (p.agacha || 0) * 90, bob = -Math.abs(Math.sin(s)) * 18 * an + ag, base = (f.barra || 790) + bob, quad = 660 + bob;
@@ -36,8 +36,8 @@ export const pessoa = f => ({ desenho(c, p) {
   c.save(); c.translate(0, bob); const b0 = base - bob;
   const braco = (k, m, it, fecha) => { const o = [300 + k * 50, 424], h = preso(o, m, 196), j = junta(o, h, Math.max(102, Math.hypot(h[0] - o[0], h[1] - o[1]) / 2 + 2), m[1] < 20 ? k : -k), jj = [2 * j[0] - (o[0] + h[0]) / 2, 2 * j[1] - (o[1] + h[1]) / 2]; membro(c, o, jj, h, 21, f.manga || f.corpo); it?.(c, ...h); maoDedos(c, j, h, pele, fecha || !!it); };
   if (!p.frenteD) braco(1, p.maoD || [52, 150], p.itemD, p.fechaD);
-  const ba = Math.sin(s) * 14 * an, corpo = () => { c.moveTo(248, 372); c.bezierCurveTo(216, 470, 206, 600, 196 + ba, b0 - 14); c.quadraticCurveTo(300 + ba, b0 + 16, 404 + ba, b0 - 14); c.bezierCurveTo(394, 600, 384, 470, 352, 372); c.closePath(); };
-  chapa(c, f.corpo, null, corpo, { larg: 13, raio: 74, dentro: () => { c.save(); c.translate(300 + ba * .5, 372); c.scale(.7, .92); f.extra?.(c, (b0 - 372) / .92); c.restore(); nuvem(c, 304, 384, 110, 52, '#1c0f22', .6); c.save(); c.globalAlpha = .17; for (const x of [238, 284, 332, 370]) linha(c, 7, () => { c.moveTo(x + ba, b0); c.quadraticCurveTo(x, b0 - 110, 300 + (x - 300) * .7, b0 - 190); }, LUZ.sombra); c.restore(); } });
+  const go = f.gordo || 0, ba = Math.sin(s) * 14 * an, corpo = () => { c.moveTo(248, 372); c.bezierCurveTo(216 - go, 470, 206 - go * 1.3, 600, 196 - go * .7 + ba, b0 - 14); c.quadraticCurveTo(300 + ba, b0 + 16, 404 + go * .7 + ba, b0 - 14); c.bezierCurveTo(394 + go * 1.3, 600, 384 + go, 470, 352, 372); c.closePath(); };
+  chapa(c, f.corpo, null, corpo, { larg: 13, raio: 74, dentro: () => { c.save(); c.translate(300 + ba * .5, 372); c.scale(.7 * (1 + go / 90), .92); f.extra?.(c, (b0 - 372) / .92); c.restore(); nuvem(c, 304, 384, 110, 52, '#1c0f22', .6); c.save(); c.globalAlpha = .17; for (const x of [238, 284, 332, 370]) linha(c, 7, () => { c.moveTo(x + ba, b0); c.quadraticCurveTo(x, b0 - 110, 300 + (x - 300) * .7, b0 - 190); }, LUZ.sombra); c.restore(); } });
   braco(-1, p.maoE || [-52, 150], p.itemE, p.fechaE); if (p.frenteD) braco(1, p.maoD || [52, 150], p.itemD, p.fechaD);
   c.translate(302, 262); c.rotate(p.cabeca || 0); c.scale(.8, .8); f.atras?.(c, p);
   const T = TINTAS[p.tinta]; chapa(c, pele, null, () => c.ellipse(0, 0, 156, 160, 0, 0, 7), { raio: 112, dentro: () => { if (!f.barba && !f.costas) for (const k of [-1, 1]) nuvem(c, 44 + k * 78, 44, 38, 22, '#f0603c', .4); if (T) nuvem(c, 10, T[1] * 150, 210, T[1] ? 110 : 210, T[0], .62); if (f.chapeu) nuvem(c, 20, -112, 190, 70, '#2a1420', .3); } });

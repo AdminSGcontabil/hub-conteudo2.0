@@ -46,9 +46,10 @@ function cartao(chave) {
 const arred = v => typeof v === 'number' ? Math.round(v * 60) / 60 : Array.isArray(v) ? v.map(arred) : v;
 function atores(lista, t, tom) {
   for (const k in cartoes) cartoes[k].m.visible = cartoes[k].s.visible = false;
+  const vezes = {}; // o mesmo personagem repetido na cena ganha cópia sozinho
   lista.forEach((a, i) => {
     const ficha = H0.elenco[a.quem]; if (!ficha) throw Error(`"${a.quem}" não está no elenco`);
-    const k = cartao(a.quem + '#' + (a.copia || 0)), fase = i * 1.7 + a.quem.length;
+    const k = cartao(a.quem + '#' + (a.copia ?? (vezes[a.quem] = (vezes[a.quem] ?? -1) + 1))), fase = i * 1.7 + a.quem.length;
     const p = { piscar: ((t + fase) % 3.1) < .12, ...a.pose };
     // vida: respiração e balanço em todo quadro
     p.cabeca = (p.cabeca || 0) + Math.sin(t * 1.9 + fase) * .022; p.inclina = (p.inclina || 0) + Math.sin(t * 1.3 + fase) * .008;
@@ -140,16 +141,18 @@ function fragmentos(t, o) {
 
 // ---------- palavras que saltam, carimbos, sinais e balões ----------
 /* no plano: salta: [{ em, txt, cor, x, y, tam, giro, dura, carimbo }]  x,y em fração da tela (padrão .5,.18); dura em segundos (some nos últimos .2)
-             sinais: [{ em, dura, pos:[x,y,z] do mundo, txt:'!' | balao:(c,s)=>{}, pensa, cor, tam }]  ficam presos ao ponto do mundo */
+             sinais: [{ em, dura, pos:[x,y,z] do mundo, txt:'!' | balao:(c,s)=>{}, bola:true (número em círculo), pensa, cor, tam }]  txt pode ser função(d) para contador; ficam presos ao ponto do mundo */
 function letra(txt, x, y, s, cor, borda = .26) { c2.font = `${s}px Legenda`; c2.textAlign = 'center'; c2.textBaseline = 'middle'; c2.lineJoin = 'round'; c2.lineWidth = s * borda; c2.strokeStyle = '#141018'; c2.strokeText(txt, x, y + s * .05); c2.strokeText(txt, x, y); c2.fillStyle = cor; c2.fillText(txt, x, y); }
 function salta(p, t) {
   if (q.has('limpo')) return;
-  for (const e of [...(p.salta || []), ...(p.sinais || []).map(e => ({ ...e, sinal: true }))]) {
+  for (let e of [...(p.salta || []), ...(p.sinais || []).map(e => ({ ...e, sinal: true }))]) {
     const t0 = e.em == null ? p.ini : quando(e.em), d = t - t0, dura = e.dura || Math.max(.5, p.fim - t0); if (d < 0 || d > dura) continue;
+    if (typeof e.txt === 'function') e = { ...e, txt: e.txt(d) }; // contador
     let x = (e.x ?? .5) * W, y = (e.y ?? .18) * H, s = (e.tam || .058) * H; const k = mola(d / .42), some = lim((dura - d) / .18);
     if (e.sinal) { const v = new T.Vector3(...(typeof e.pos === 'function' ? e.pos(t) : e.pos)).project(cam); if (v.z > 1) continue; x = (v.x + 1) / 2 * W; y = (1 - v.y) / 2 * H; s = (e.tam || .075) * H; }
     c2.save(); c2.globalAlpha = some; c2.translate(x, y); c2.rotate((e.giro || 0) + (e.sinal ? Math.sin(d * 14) * .09 : Math.sin(d * 9) * .018)); 
-    if (e.carimbo) { const z = 1 + 1.4 * (1 - chega(d / .16)); c2.scale(z, z); c2.font = `${s}px Legenda`; const l = c2.measureText(e.txt).width / 2 + s * .4; c2.lineJoin = 'round'; c2.fillStyle = '#fbf3e4'; c2.beginPath(); c2.roundRect(-l, -s * .78, 2 * l, s * 1.56, s * .16); c2.fill(); for (const [m, w] of [[0, .11], [s * .15, .045]]) { c2.strokeStyle = e.cor || '#c2202c'; c2.lineWidth = s * w; c2.beginPath(); c2.roundRect(-l + m, -s * .78 + m, 2 * (l - m), s * 1.56 - 2 * m, s * .1); c2.stroke(); } c2.fillStyle = e.cor || '#c2202c'; c2.textAlign = 'center'; c2.textBaseline = 'middle'; c2.fillText(e.txt, 0, s * .06); }
+    if (e.bola) { c2.scale(Math.max(.01, k), Math.max(.01, k)); c2.beginPath(); c2.arc(0, 0, s, 0, 7); c2.lineWidth = s * .24; c2.strokeStyle = '#141018'; c2.stroke(); c2.fillStyle = e.cor || '#ffd23f'; c2.fill(); c2.font = `${s * 1.35}px Legenda`; c2.textAlign = 'center'; c2.textBaseline = 'middle'; c2.fillStyle = '#141018'; c2.fillText(e.txt, 0, s * .08); }
+    else if (e.carimbo) { const z = 1 + 1.4 * (1 - chega(d / .16)); c2.scale(z, z); c2.font = `${s}px Legenda`; const l = c2.measureText(e.txt).width / 2 + s * .4; c2.lineJoin = 'round'; c2.fillStyle = '#fbf3e4'; c2.beginPath(); c2.roundRect(-l, -s * .78, 2 * l, s * 1.56, s * .16); c2.fill(); for (const [m, w] of [[0, .11], [s * .15, .045]]) { c2.strokeStyle = e.cor || '#c2202c'; c2.lineWidth = s * w; c2.beginPath(); c2.roundRect(-l + m, -s * .78 + m, 2 * (l - m), s * 1.56 - 2 * m, s * .1); c2.stroke(); } c2.fillStyle = e.cor || '#c2202c'; c2.textAlign = 'center'; c2.textBaseline = 'middle'; c2.fillText(e.txt, 0, s * .06); }
     else { c2.scale(Math.max(.01, k), Math.max(.01, k)); if (e.balao) { const r = s; c2.lineWidth = r * .11; c2.strokeStyle = '#141018'; c2.fillStyle = '#fff'; c2.lineJoin = 'round'; if (e.pensa) for (const [bx, by, br] of [[-r * .5, r * 1.12, r * .15], [-r * .72, r * 1.45, r * .09]]) { c2.beginPath(); c2.arc(bx, by, br, 0, 7); c2.stroke(); c2.fill(); } c2.beginPath(); c2.roundRect(-r * 1.1, -r * .9, r * 2.2, r * 1.8, r * .5); if (!e.pensa) { c2.moveTo(-r * .4, r * .85); c2.lineTo(-r * .55, r * 1.35); c2.lineTo(r * .05, r * .85); } c2.stroke(); c2.fill(); e.balao(c2, r); }
       else { c2.font = `${s}px Legenda`; const l = c2.measureText(e.txt).width; if (!e.sinal && l > W * .86) s *= W * .86 / l; letra(e.txt, 0, 0, s, e.cor || (e.sinal ? '#ff3b30' : '#ffd23f')); } }
     c2.restore();

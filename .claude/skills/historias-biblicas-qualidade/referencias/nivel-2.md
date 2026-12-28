@@ -19,7 +19,11 @@ Medido quadro a quadro em dois shorts enviados pelo usuário (49,7 s e 63,3 s, 3
 - **`mundo3d.js`**: `chao`, `gramado`, `ceu3d`, `colinas`, `oliveira`, `casaJudeia`, `cidadeNoMorro`, `muroPedra`, `feixe3d`, `pedrinhas`, `poeira`, `petalas`; texturas em `CHAO`. Sem crédito.
 - **`vivo.js`**: `pessoa` (perna com joelho, mão com dedos, túnica curta), rostos novos `grito`, `choro`, `tonto`, `tinta: azul|verde|vermelho`, `suor`; `atuar`; `bracoPov` (mão de quem assiste). Ator aceita `tomba` (deitar ou cair).
 - **`motor.js`**: `salta` (com `carimbo: true` vira selo), `sinais` presos ao mundo (`!`, `♪`, `balao`, `pensa`), `entra`, `curva`.
-- Exemplo que funciona: `canal/roteiros/nivel-2-prova/historia.js`.
+- **Novos em `mundo3d.js`**: `rocha`, `tenda`, `fogos` (`.treme(t)`), `estrelas`, `facho` (`.liga(x, z, força)`: presença de Deus, sem figura). **Em `chapado.js`**: `espada`, `ferrao(ang)`, `queixada(ang)`, `chifre` (soprado, dentro de `chapeu`), `sacola`. **Em `vivo.js`**: `gordo`.
+- `sinais` aceita `bola: true` (número em círculo) e `txt` pode ser função do tempo (contador: 0 a 600, 32.000 a 300). Som novo: `chifre` (`tom`).
+- Multidão barata: `cartaz(ficha, pose)` repetido em fileiras. O mesmo ator repetido num plano ganha cópia sozinho.
+- **Limite do desenho**: a prancheta tem 600 de largura; objeto comprido na horizontal é cortado na borda. Incline menos ou use um ator só para o objeto (`haste` em quatro-herois).
+- Exemplos que funcionam: `canal/roteiros/nivel-2-prova/historia.js` e, completo, `canal/roteiros/quatro-herois/historia.js`.
 
 ## Enquadramento
 Personagem de 30% a 45% da altura, pés perto da legenda, muito céu em cima para a palavra que salta. Câmera a 4-5 m, fov 52-56; close a 2-3 m, fov 43-47. Um objeto desfocado perto da lente e profundidade atrás (`desfoque` .35 a .75). Cenário com 3 camadas: objeto, casas e árvores a 6-15 m, morro. Tela vertical é estreita: o que importa fica entre x -1,3 e +1,3.
