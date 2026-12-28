@@ -2,6 +2,9 @@
 
 O `SKILL.md` é o padrão enviado pelo usuário em 24/12/2026. Ele **vale mais** que `shorts-animados-3d` em todo vídeo bíblico. Substituiu a versão anime/comic do mesmo dia. O mundo 3D toon antigo só volta em vídeo bíblico se o usuário pedir.
 
+## Nível 2 (pedido em 28/12/2026): leia `nivel-2.md`
+O usuário enviou dois vídeos de referência e pediu que os próximos fiquem nesse nível de câmera, personagem, fundo, gráfico e gancho. A prova foi enviada; **até o usuário aprovar, confirme com ele qual estilo usar**. Aprovado, o nível 2 substitui o estilo de 25/12 abaixo.
+
 ## Estilo fixo, aprovado pelo usuário em 25/12/2026
 "Perfeito. Mantenha sempre esse estilo", sobre o short do presépio refeito. **Todo vídeo novo sai assim, sem propor outro visual:** personagem chapado com volume, cenário realista por imagem e objetos em 3D. Padrão a igualar: `estilo-aprovado.jpg` e o código em `canal/roteiros/burro-do-presepio/`. O que muda de um vídeo para o outro é história, cenários, personagens, luz e estrutura, para não virar molde. O gasto de créditos continua pedindo ok a cada vídeo.
 
