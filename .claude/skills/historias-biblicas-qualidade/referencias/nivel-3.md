@@ -1,6 +1,6 @@
 # Nível 3: trailer de suspense (referência enviada em 28/12/2026)
 
-**Situação: em teste, aguardando aprovação do usuário.** Não substitui o nível 2: serve para trailer, abertura forte e histórias escuras. Medido quadro a quadro num trailer de desenho animado de 20,2 s (24 q/s). Copie a técnica; nunca os personagens, o vilão, a marca ou as frases daquela série. O vídeo não fica no repositório.
+**Situação: RECUSADO pelo usuário em 28/12/2026 ("Volte para o modelo anterior").** O padrão é o nível 2, inclusive na abertura. Só use isto se ele pedir. Medido quadro a quadro num trailer de desenho animado de 20,2 s (24 q/s). Copie a técnica; nunca os personagens, o vilão, a marca ou as frases daquela série. O vídeo não fica no repositório.
 
 ## O que foi medido
 | Item | Referência | Usar |
