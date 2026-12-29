@@ -23,7 +23,7 @@ sh historia.sh medir PASTA                 # a câmera nunca para?
 sh historia.sh rascunho PASTA              # 540 x 960
 sh historia.sh final PASTA [--so A]        # 1080 x 1920; retoma de onde parou
 ```
-- **Tempo em 4 núcleos:** rascunho cerca de 1 s por quadro; final cerca de 9 s por quadro (50 s de vídeo: perto de 4 h). Rode em segundo plano e aprove o rascunho antes.
+- **Tempo em 4 núcleos:** rascunho cerca de 1 s por quadro; final cerca de 5 s por quadro (medido: 8,3 s de vídeo em 21 min; 50 s: perto de 2 h 10). Rode em segundo plano e aprove o rascunho antes.
 - **Voz:** a da Magnific. Preencha `som/legendas.tsv` (início, fim, texto), `som/tempo.json` (`boca`: 0 a 1 por quadro) e `som/mix.wav`. O mix pode sair do nosso `som.py`.
 - Um render por vez. Mudou um `.hpp`, o render refaz tudo.
 
