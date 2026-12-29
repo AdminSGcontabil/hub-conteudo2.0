@@ -3,7 +3,7 @@ Estilo: motor C++ com o ritmo do nível 2. Ritmo proposto: 1 por dia. Nunca duas
 
 | Dia | Tema | Base | Estrutura |
 |---|---|---|---|
-| 30/12 | O rei que passou a noite pior que Daniel | Daniel 6:10-24 | contradição |
+| 30/12 | O rei que passou a noite pior que Daniel (pronto em 29/12) | Daniel 6:10-24 | contradição |
 | 31/12 | O sermão que passou da meia-noite (Êutico) | Atos 20:7-12 | escalada |
 | 01/01 | O primeiro dia do ano na arca | Gênesis 8:13-16 | contagem |
 | 02/01 | Quatro fugas, e um deles dormia | Atos 9:24-25; 1Sm 19:11-16; Josué 2:6,15; Atos 12:6-9 | placar |
