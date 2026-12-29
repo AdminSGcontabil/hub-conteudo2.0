@@ -1,13 +1,13 @@
 ---
 name: shorts-animados-cpp
-description: Motor em C++ para shorts verticais com bonecos 2D em cenário 3D com luz, sombra e textura reais, adaptado a histórias bíblicas. EM TESTE. Use somente quando o usuário pedir o motor C++, o "estilo novo" ou aprovar este motor; o padrão continua sendo historias-biblicas-qualidade (nível 2, quatro heróis).
+description: Motor em C++ para shorts verticais com bonecos 2D em cenário 3D com luz, sombra e textura reais, adaptado a histórias bíblicas. Motor padrão dos vídeos do canal desde 29/12/2026. Use para desenhar, animar e renderizar qualquer vídeo bíblico novo, junto com historias-biblicas-qualidade (roteiro, ritmo e publicação).
 ---
 
 # Shorts animados em C++ (adaptado ao Bíblia em Cena)
 
 Motor: RickClips Style C++, (c) 2026 LABS, github.com/paullabs. Uso livre, inclusive monetizado, e repasse gratuito com crédito. **Proibido vender**, inteiro ou em parte. Mantenha `LICENSE`.
 
-**Situação (29/12/2026):** em teste. Não troque o padrão do canal sem o usuário aprovar.
+**Situação:** aprovado como padrão pelo usuário em 29/12/2026 ("Eu quero o novo modelo"). Mantém o ritmo do nível 2: um corte a cada 1,5 s, palavras que saltam, cenários e cores diferentes entre as cenas, multidão cheia.
 
 ## O que manda
 1. Texto bíblico, tom, publicação e variedade: `../historias-biblicas-qualidade/` e `../shorts-animados-3d/referencias/`. Valem sobre tudo aqui.

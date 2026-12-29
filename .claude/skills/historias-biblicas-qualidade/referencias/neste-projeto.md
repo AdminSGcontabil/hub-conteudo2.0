@@ -2,6 +2,9 @@
 
 O `SKILL.md` é o padrão enviado pelo usuário em 24/12/2026. Ele **vale mais** que `shorts-animados-3d` em todo vídeo bíblico. Substituiu a versão anime/comic do mesmo dia. O mundo 3D toon antigo só volta em vídeo bíblico se o usuário pedir.
 
+## Motor C++ (padrão desde 29/12/2026)
+Depois de ver a cena de Gideão lado a lado com os quatro heróis, o usuário escolheu: **"Eu quero o novo modelo."** Todo vídeo novo usa `../../shorts-animados-cpp/`. Corrigir o que o teste tinha de fraco: variar cor e cenário entre as cenas, multidão mais cheia, um corte a cada 1,5 s, palavras que saltam. Rascunho aprovado antes do final (50 s: perto de 2 h 10 de render). O nível 2 abaixo segue valendo para ritmo, gancho e estrutura; o motor antigo fica só como reserva.
+
 ## Nível 2 (pedido em 28/12/2026): leia `nivel-2.md`
 O usuário enviou dois vídeos de referência e pediu que os próximos fiquem nesse nível de câmera, personagem, fundo, gráfico e gancho. **Aprovado pelo usuário em 28/12/2026 ("Perfeito!")**: o nível 2 é o padrão de todo vídeo novo e substitui o estilo de 25/12 abaixo.
 

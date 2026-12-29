@@ -5,7 +5,7 @@ description: Produzir vídeos verticais animados de histórias bíblicas no padr
 
 # Histórias Bíblicas — Padrão de Qualidade
 
-**Neste repositório:** leia antes `referencias/neste-projeto.md` (ferramentas, custos, paradas para aprovação e o que já foi decidido com o usuário). O padrão mais novo de câmera, ritmo e gancho está em `referencias/nivel-2.md` e é o que vale. O `referencias/nivel-3.md` (trailer de suspense) foi testado e recusado: não usar, salvo pedido do usuário.
+**Neste repositório:** leia antes `referencias/neste-projeto.md` (ferramentas, custos, paradas para aprovação e o que já foi decidido com o usuário). **Padrão desde 29/12/2026 ("Eu quero o novo modelo"):** a imagem sai do motor `../shorts-animados-cpp/` (luz, sombra, rosto, câmera). O ritmo, os cortes, as palavras que saltam, os ganchos e as estruturas continuam os de `referencias/nivel-2.md`. O `referencias/nivel-3.md` (trailer de suspense) foi testado e recusado: não usar, salvo pedido do usuário.
 
 Referência de nível: vídeo de história animada analisado quadro a quadro
 e por prints do usuário em 24/12/2026. O estilo é **mídia mista**:

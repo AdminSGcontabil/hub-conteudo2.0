@@ -1,5 +1,5 @@
 # Próximos 7 temas (proposta de 29/12/2026, ainda sem aprovação)
-Estilo: nível 2. Ritmo proposto: 1 por dia. Nunca duas estruturas iguais seguidas.
+Estilo: motor C++ com o ritmo do nível 2. Ritmo proposto: 1 por dia. Nunca duas estruturas iguais seguidas.
 
 | Dia | Tema | Base | Estrutura |
 |---|---|---|---|
