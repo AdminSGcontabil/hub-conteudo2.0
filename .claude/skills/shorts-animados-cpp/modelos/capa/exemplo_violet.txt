@@ -1,0 +1,14 @@
+// capa do ep. 4: Violet no alto das malas com a escova, navio afundando atras, trio de marinheiros
+#pragma once
+#include "novas.hpp"
+const int NQ = 6;
+#include "capa.hpp"
+inline Lugar afunda_() { return lugar({2, 40, 2.5}, {0, 0, PI / 2}) * lugar({0, 0, 0}, {-.40, .05, 0}); }
+inline vector<Clipe> cenas() { Clipe k = capa_([](Mundo& m) { ceu_dia4(m, V3(-.55, -.55, .62), 90); m.chapa(-30, -12, 30, 5.2, 0, TB("#D8A46A", 1.6)); m.caixa({60, .4, .5}, {0, 5.3, -.1}, tinta3("#8A5A3A", .6), {.bis = .03}); mar4(m, {0, 32}, 0, 70, 1, -1.0); navio(m, [](double) { return afunda_(); }, 1e9, true, 4.2, 1);
+  const char* K[5] = {"#C8743A", "#8A4A6A", "#3E7A8A", "#D8A040", "#A84A3A"}; auto mala = [&](double x, double y, double z, double w, double h, double g, int c) { No* v = m.vazio({x, y, z}); v->l = lugar({x, y, z}, {0, 0, g}); m.contorna(m.caixa({w, .9, h - .02}, {0, 0, h / 2}, tinta3(K[c % 5], .55), {.bis = .07, .pai = v}), 3.4); for (int s : {-1, 1}) { m.caixa({.13, .93, h + .01}, {s * w * .30, 0, h / 2}, tinta3("#5A3420", .6), {.bis = .02, .pai = v}); m.contorna(m.caixa({.17, .06, .15}, {s * w * .30, -.47, h * .62}, tinta3("#FFC83E", .3, .5), {.bis = .02, .pai = v}), 2.2); } m.contorna(m.caixa({w + .02, .92, .05}, {0, 0, h * .60}, tinta3("#3A2418", .6), {.bis = .01, .pai = v}), 1.6); };
+  int c = 0; for (int l = 0; l < 3; l++) { int n = 5 - l * 2 + (l == 2 ? 1 : 0); for (int i = 0; i < n; i++) mala((i - (n - 1) / 2.) * 1.42 + .06 * ((i + l) % 2), 1.5 + l * .32 + .05 * (i % 2), l * .905, 1.38, .895, .05 * ((i * 2 + l) % 3 - 1), c++ * 2 + l); } }, [](Quadro& Q, int q) {
+  static const Ator j = atua("violet", V3(-.08, 1.95, CAPA_TOPO + .12), {{-40, "empolgado"}}, -40, 70, Op().sem(3).pisca(false).chao(CAPA_TOPO + .12).U(1.0).frente([](Canvas& c, const EmCena& s) { c.save(); c.translate(s.D.x, s.D.y); c.rotate(24); c.scale(1.25); cheio(c, ret(-.055, -.98, .055, .20, .05), F("#F4DDB0"), .036); cheio(c, ret(.05, -.96, .27, -.50, .025), F("#FFFFFF"), .036); for (int i = 1; i < 6; i++) c.drawLine(.08, -.96 + i * .076, .26, -.96 + i * .076, S(.012, "#8A98B8")); c.restore(); }), {{-40, G().E(-.62, -.35).D(.74, .14)}});
+  labareda(Q, 60, 0, V3(9.5, 38, 13), 2.6, 34, 5); labareda(Q, 60, 0, V3(-9.5, 38, 7.5), 2.6, 30, 9);
+  { Visto w = Q.proj(q, V3(1.35, 1.9, 4.45)); Q.brilho(w.p.x, w.p.y, 300, "#FFF0A0", .45); }
+  pinta(Q, q, j, os_tres()); frase(Q, "ELA VOLTOU", 900, "PELA ESCOVA", 950); }, "praca"); k.sol = V3(.5, .55, -.65); k.tons.ar = {"", 0, 1, 0}; return {k}; }
+inline vector<Emenda> trocas() { return {}; }

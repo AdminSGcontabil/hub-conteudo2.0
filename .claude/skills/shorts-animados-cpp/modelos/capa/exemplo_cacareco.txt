@@ -1,0 +1,9 @@
+#pragma once
+#include "lugares.hpp"
+#include "personagens.hpp"
+const int NQ = 6;
+#include "capa.hpp"
+inline vector<Clipe> cenas() { return {capa_([](Mundo& m) { cena_praca(m, 0); monte_capa(m, {0, 2.5, 0}, 3.3, CAPA_TOPO + .15, 13000, 5, {"#FFFDF4", "#F4E8CC", "#FFF8E4"}); }, [](Quadro& Q, int q) {
+  static const Rino r([](double) { return V3(-.12, 2.15, CAPA_TOPO); }, [](double) { PoseRino s; s.masca = 1.2; s.orelha = 6; s.cab = -4; s.cara = Cara("orgulho"); s.topo = "coroa"; return s; }, 1.72, 1, CAPA_TOPO);
+  pinta(Q, q, r, os_tres()); frase(Q, "NINGUÉM", 830, "PASSOU DELA", 940); }, "praca")}; }
+inline vector<Emenda> trocas() { return {}; }
