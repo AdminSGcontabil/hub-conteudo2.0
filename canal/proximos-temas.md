@@ -14,7 +14,7 @@ Estilo: motor C++ com o ritmo do nível 2. Ritmo proposto: 1 por dia. Nunca duas
 Cuidados: Daniel 6:24 (famílias mortas) não vira piada; Êutico volta com vida; Gn 8:13 é o calendário do relato, não 1º de janeiro.
 
 ## Série sobre Jesus (pedido do usuário em 30/12/2026)
-1. O que Jesus escreveu no chão? (João 8:1-11): rascunho em roteiros/escreveu-no-chao, falta a opinião do autor.
+1. O que Jesus escreveu no chão? (João 8:1-11): roteiro fechado em roteiros/escreveu-no-chao, falta o ok da narração.
 2. Jesus soube que o amigo tava morrendo. E esperou dois dias (João 11:1-44).
 3. A tempestade afundava o barco. E Jesus dormia (Marcos 4:35-41).
 4. O traidor também teve os pés lavados (João 13:1-30).
