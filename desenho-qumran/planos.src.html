@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lista de planos Qumran</title>
+<meta name="claude:search" content="Lista de planos de um desenho animado vertical de 10 segundos sobre a pedra jogada numa caverna de Qumran. Mostra 4 quadros numerados com fala, enquadramento, câmera, movimento e duração. Traço preto irregular e cores chapadas. Também chamada de storyboard ou shot list.">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Rubik:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:light;background:#E6A650;color:#17120F;font:16px/1.45 Rubik,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding:clamp(24px,4vw,52px) clamp(16px,4vw,48px)}
+h1,h2,b.n{font-family:'Dela Gothic One',Impact,sans-serif;font-weight:400;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,4.6vw,48px)}h2{font-size:19px;line-height:1.2;margin:14px 0 10px;text-wrap:balance}p{margin:10px 0 22px;max-width:62ch}
+#tempo{display:flex;border:5px solid #17120F;margin-bottom:28px;font-weight:600}
+#tempo span{padding:8px 4px;text-align:center;font-size:14px}
+#grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,26px)}
+figure{margin:0;position:relative}svg{display:block;width:100%;height:auto;border:5px solid #17120F}
+b.n{position:absolute;top:0;left:0;background:#17120F;color:#F8E6C1;font-size:28px;padding:8px 16px 10px}
+dl{margin:0}dt{font-size:14px;font-weight:600;margin-top:8px}dd{margin:0}
+@media(max-width:900px){#grade{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body><main>
+<h1>4 planos em 10 segundos</h1><p>Teste de “A pedra que revelou a Bíblia escondida”. Abre em close e fecha no rolo. Os tempos são estimados e serão ajustados à sua narração.</p>
+<div id="tempo"></div><div id="grade"></div></main>
+<script>/*ART*/</script><script>/*PLANOS*/</script><script>{
+const cor=[[C.terra,'#fff'],[C.indigo,'#fff'],[C.teal,C.ink],[C.cream,C.ink]],seg=n=>String(n).replace('.',',')+' s';
+document.getElementById('tempo').innerHTML=PLANOS.map((p,i)=>`<span style="width:${p.s*10}%;background:${cor[i][0]};color:${cor[i][1]}">${i+1}: ${seg(p.s)}</span>`).join('');
+document.getElementById('grade').innerHTML=PLANOS.map((p,i)=>`<figure><svg viewBox="0 0 1080 1920" role="img" aria-label="Quadro do plano ${i+1}">${quadro(i)}${grao('g'+i)}</svg><b class="n">${i+1}</b><figcaption><h2>${p.fala}</h2><dl><dt>Enquadramento</dt><dd>${p.enq}</dd><dt>Câmera</dt><dd>${p.mov}</dd><dt>O que se mexe</dt><dd>${p.mexe}</dd></dl></figcaption></figure>`).join('');
+}</script></body></html>
