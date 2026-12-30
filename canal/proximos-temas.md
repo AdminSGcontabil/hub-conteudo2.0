@@ -12,3 +12,11 @@ Estilo: motor C++ com o ritmo do nível 2. Ritmo proposto: 1 por dia. Nunca duas
 | 05/01 | Quem tirou o sono do rei? | Ester 6:1-11 (rascunho em roteiros/noite-sem-sono) | investigação |
 
 Cuidados: Daniel 6:24 (famílias mortas) não vira piada; Êutico volta com vida; Gn 8:13 é o calendário do relato, não 1º de janeiro.
+
+## Série sobre Jesus (pedido do usuário em 30/12/2026)
+1. O que Jesus escreveu no chão? (João 8:1-11): rascunho em roteiros/escreveu-no-chao, falta a opinião do autor.
+2. Jesus soube que o amigo tava morrendo. E esperou dois dias (João 11:1-44).
+3. A tempestade afundava o barco. E Jesus dormia (Marcos 4:35-41).
+4. O traidor também teve os pés lavados (João 13:1-30).
+
+Jesus nunca vira piada; humor só na reação dos outros. O trecho de João 8 falta nos manuscritos mais antigos: avisar na descrição.
