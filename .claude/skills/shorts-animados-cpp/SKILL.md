@@ -31,6 +31,8 @@ sh historia.sh final PASTA [--so A]        # 1080 x 1920; retoma de onde parou
 - `cpp/boneco.hpp`: cor da pele (`comPele`, campo `pele`). Vazio = branco original.
 - `modelos/biblico/biblico.hpp`: `tunica`, `lenco`, `cachos` (com barba curta), elenco `gideao` e `s1` a `s6`, `judeia`, `lagar`, `arraial`, `tenda_`, `calcario`.
 - `modelos/biblico/daniel.hpp` (inclui o anterior): `leao_em` com `Leao{pos, escala, semente, "calmo|bravo|dorme|curioso", deitado, boca, vira}`, `coroa` (com olheira), `gorro`, elenco `rei`, `rei2`, `daniel`, `r1` a `r3`; lugares `salao`, `quarto_rei`, `quarto_daniel`, `rua`, `cova`, `boca_cova`; `rolos`, `lampiao_`, `zzz`; tons `noite_`, `lamp_`, `tarde_`, `manha_`. Exemplo completo de vídeo em `canal/roteiros/daniel/cenas/plano.hpp`.
+- `modelos/biblico/templo.hpp` (inclui os anteriores): elenco `jesus`, `mulher`, `mulher2`, `velho`, `f1` a `f3`; `patio(m, "dia|tarde|manha")` com sol alto (`SOLD`, `SOLT`, `SOLM`: use o mesmo no clipe); `mao_escreve`, `sulco` e `Escrita` (riscos sem letra); `pedra_mao`, `cai`, `caidas`. Rostos novos em `vivo.hpp`: `sereno`, `serio`, `vergonha`. Defina `NQ_FILME` antes dos includes.
+- Jesus aparece adulto, com respeito: rosto sereno ou sério, nunca em piada nem com objeto na frente do rosto.
 - `som/tempo.json` precisa da lista `boca` (volume da voz por quadro, 0 a 1). Vazia, ninguém mexe a boca.
 - `Op().h(1.22).Lp(.92)` deixa a túnica mais longa.
 

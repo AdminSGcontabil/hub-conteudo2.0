@@ -6,6 +6,9 @@ struct RV { double ab = 1, lid = 0, inf = 0, gx = 0, gy = 0, y1 = 0, a1 = 0, y2 
 constexpr int NRV = 18; inline double* num(RV& r) { return &r.ab; } inline const double* num(const RV& r) { return &r.ab; }
 inline const map<string, RV>& VIVAS() { static const map<string, RV> M{
   {"folgado",   {.ab = .55, .inf = .18, .gx = .5, .gy = .1, .y1 = -.004, .a1 = 5, .y2 = -.050, .a2 = -7, .mw = .080, .mc = .95, .mx = .018, .cab = -3}},
+  {"sereno",    {.ab = .80, .inf = .12, .y1 = -.020, .a1 = -5, .y2 = -.020, .a2 = -5, .mw = .058, .mc = .50}},
+  {"serio",     {.ab = .74, .inf = .10, .y1 = -.006, .a1 = 2, .y2 = -.006, .a2 = 2, .mw = .054, .mc = -.08}},
+  {"vergonha",  {.ab = .50, .lid = -10, .inf = .16, .gy = 1.1, .y1 = -.018, .a1 = -20, .y2 = -.018, .a2 = -20, .mw = .040, .mc = -.75, .cab = 7}},
   {"ouve",      {.ab = .95, .gx = -1.9, .y1 = -.030, .a1 = -4, .y2 = -.045, .a2 = -6, .mw = .046, .mc = -.05, .mx = -.015, .cab = 4}},
   {"pavor",     {.ab = 1.12, .y1 = -.066, .a1 = -20, .y2 = -.060, .a2 = -18, .mw = .092, .mh = .088, .mc = -.45, .dente = 1, .ling = 1, .br = 1, .pu = .62}},
   {"exausto",   {.ab = .40, .lid = -9, .inf = .10, .gy = .9, .y1 = .002, .a1 = -17, .y2 = -.004, .a2 = -19, .mw = .056, .mh = .034, .mc = -.5, .ling = 1, .cab = 7}},

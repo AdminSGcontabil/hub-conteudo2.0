@@ -1,7 +1,10 @@
 // daniel.hpp : elenco de Daniel 6, leoes desenhados e lugares (palacio, quartos, rua, cova)
 #pragma once
 #include "biblico.hpp"
-const int NQ = 1494;
+#ifndef NQ_FILME
+#define NQ_FILME 1494
+#endif
+const int NQ = NQ_FILME;   // defina NQ_FILME antes do include para outro video
 inline NaMao na(int lado, function<void(Canvas&, const EmCena&)> f, double gira = 0) { return [=](Canvas& c, const EmCena& s) { V2 p = lado > 0 ? s.D : s.E; c.save(); c.translate(p.x, p.y); c.rotate(gira); f(c, s); c.restore(); }; }
 inline NaMao quando(double a, NaMao f, double b = 1e9) { return [=](Canvas& c, const EmCena& s) { if (s.q >= a && s.q < b) f(c, s); }; }
 inline Caminho linha3_(vector<pair<double, V3>> v) { return Caminho([v](double q) { if (q <= v[0].first) return v[0].second; for (size_t i = 1; i < v.size(); i++) if (q < v[i].first) { double u = (q - v[i - 1].first) / (v[i].first - v[i - 1].first); return v[i - 1].second + (v[i].second - v[i - 1].second) * u; } return v.back().second; }); }
