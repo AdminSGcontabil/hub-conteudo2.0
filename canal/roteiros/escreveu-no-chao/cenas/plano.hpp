@@ -10,7 +10,7 @@ struct Gente { const char* n; V3 p; const char* rosto; double fr; int mao_; };
 /// roda de gente olhando para c. mao_: 0 solta, 1 pedra na mao, 2 pedra no alto, 3 aponta, 4 cochicha
 inline VA roda(vector<Gente> L, V3 c, int a, int b, double apaga = 0) { VA A; int s = 3; for (auto& g : L) { s++; double r = para(g.p, c); G k = G().r(r).fr(g.fr); if (g.mao_ == 0) k.E(-.42, .85).D(.42, .85); if (g.mao_ == 1) k.E(-.42, .8).D(.44, .25); if (g.mao_ == 2) k.E(-.42, .7).D(.62, -.72); if (g.mao_ == 3) k.E(-.42, .7).D(.70, -.20); if (g.mao_ == 4) k.E(-.2, .1).D(.2, .1); Op o = o_(s * 3).apaga(apaga); if (g.mao_ == 1 || g.mao_ == 2) o.frente(pedra_mao(1)); A.push_back(vivo(g.n, g.p, VE{{a, g.rosto}}, a, b, o, {{a, k}})); } return A; }
 const V3 J0(0, 1.2, 0);
-const Escrita ES{0, .62, 1.10, .26, 3, 4}, EF{0, .95, 1.25, .26, 3, 4};
+const Escrita ES{-.06, .62, .78, .24, 3, 4}, EF{0, .95, 1.25, .26, 3, 4};
 // ============================================================ 1. gancho
 inline void c_A(Quadro& Q, int q) { double u = .10 + .62 * (q + 4) / 66.; sulco(Q, q, ES, u); mao_escreve(Q, q, ponta(ES, u)); }
 inline VA atras(int a, int b, const char* r1, const char* r2, int m = 1) { return roda({{"f1", {-1.05, 2.5, 0}, r1, 14, m}, {"f2", {1.15, 2.6, 0}, r2, 14, m}, {"velho", {.10, 2.9, 0}, r1, 12, 0}, {"f3", {-1.95, 2.2, 0}, r2, 10, m}, {"s4", {2.05, 2.3, 0}, r1, 8, 0}, {"s2", {-.55, 3.5, 0}, r2, 0, 0}, {"s6", {.75, 3.6, 0}, r1, 0, 0}, {"s5", {1.75, 3.5, 0}, r2, 0, 0}, {"s1", {-1.65, 3.5, 0}, r1, 0, 0}}, {0, .6, 0}, a, b); }
