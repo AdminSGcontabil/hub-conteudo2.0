@@ -15,7 +15,7 @@ Cuidados: Daniel 6:24 (famílias mortas) não vira piada; Êutico volta com vida
 
 ## Série sobre Jesus (pedido do usuário em 30/12/2026)
 1. O que Jesus escreveu no chão? (João 8:1-11): pronto em 30/12, em roteiros/escreveu-no-chao.
-2. O amigo tava doente, e Jesus esperou dois dias (João 11:1-44): narração pronta e cenas montadas em roteiros/lazaro; falta aprovar o rascunho.
+2. O amigo tava doente, e Jesus esperou dois dias (João 11:1-44): pronto em 31/12/2026 (roteiros/lazaro).
 3. A tempestade afundava o barco. E Jesus dormia (Marcos 4:35-41).
 4. O traidor também teve os pés lavados (João 13:1-30).
 
