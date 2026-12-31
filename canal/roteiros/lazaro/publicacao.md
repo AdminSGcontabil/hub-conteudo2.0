@@ -1,22 +1,24 @@
 # O amigo tava doente, e Jesus esperou dois dias
 
 ## Título
-O AMIGO TAVA DOENTE, E JESUS ESPEROU 2 DIAS 😳
+LÁZARO TAVA DOENTE, E JESUS ESPEROU 2 DIAS 😳
 
 Variação: Jesus sabia o final. E mesmo assim, chorou
 
 ## Descrição do YouTube
-Avisaram que o amigo dele tava doente. Ele ficou mais dois dias onde tava. E depois chorou. 👀
+Por que Jesus esperou dois dias quando soube que Lázaro tava doente? Ele sabia o final. E mesmo assim, chorou. 👀
+
+A história da ressurreição de Lázaro, com Marta e Maria, em 1 minuto de animação.
 
 📖 João 11:1-44
 História contada em palavras próprias. As imagens são ilustrativas: a Bíblia não descreve o quarto, o mensageiro nem o abraço das irmãs no final.
 
-Você já achou que Deus tava demorando? Conta aqui 👇
+Você já achou que Deus tava demorando? Comenta aqui 👇 e se inscreve pra ver a próxima história.
 
-#biblia #jesus #lazaro #historiasdabiblia #animacao
+#lazaro #jesus #historiasdabiblia
 
 ## Tags
-lázaro, ressurreição de lázaro, jesus e lázaro, jesus chorou, joão 11, lázaro vem para fora, marta e maria, betânia, jesus, história de jesus, milagres de jesus, evangelho de joão, novo testamento, por que jesus chorou, amigo de jesus, tirem a pedra, histórias da bíblia, curiosidades da bíblia, bíblia animada, desenho bíblico
+ressurreição de lázaro, por que jesus esperou dois dias, jesus ressuscita lázaro, lázaro e jesus, história de lázaro, lázaro marta e maria, joão 11, por que jesus chorou, lazaro, ressureição de lazaro, ressureicao de lazaro, lázaro vem para fora, lázaro desenho, milagres de jesus, histórias da bíblia, história bíblica animada, desenho bíblico, bíblia em cena
 
 ## Legenda do Instagram
 Repara numa coisa: Marta e Maria falaram a mesma frase pra Jesus. 👀
