@@ -21,7 +21,7 @@ Você já achou que Deus tava demorando? Comenta aqui 👇 e se inscreve pra ver
 jesus ressuscita lázaro, ressurreição de lázaro, por que jesus chorou, porque jesus chorou na morte de lázaro, jesus ressuscita lazaro, ressurreição de lazaro, ressureição de lazaro, jesus e lázaro, história de lázaro da bíblia, lázaro marta e maria, lázaro irmão de marta e maria, joão 11, joão 11 35, lázaro desenho bíblico, história bíblica animada, histórias da bíblia, desenho bíblico, bíblia em cena
 
 ## Legenda do Instagram
-Repara numa coisa: Marta e Maria falaram a mesma frase pra Jesus. 👀
+As duas irmãs de Lázaro falaram a mesma frase pra Jesus. Só que ele reagiu diferente com cada uma. 👀
 
 Pra Marta, ele respondeu com palavras.
 Com Maria, ele chorou.
