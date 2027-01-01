@@ -133,7 +133,9 @@ Regras:
    nenhuma cena parada, nenhum objeto moderno, legenda sem cobrir o rosto.
 9. **Capa:** modelo aprovado do canal, JPG 1080x1920 abaixo de 2 MB.
 10. **Pacote de publicação:** título, descrição curta sem links externos,
-    20 tags, comentário fixado, legenda do Instagram curta.
+    até 20 tags, comentário fixado, legenda do Instagram curta. Siga
+    `referencias/publicacao-canal.md` (título, hashtags, horário e abertura,
+    a partir dos dados do canal).
 
 ## Identidade do canal
 - Marca: escudo azul-marinho/dourado com Leão e Cordeiro.
