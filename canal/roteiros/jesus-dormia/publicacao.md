@@ -38,7 +38,7 @@ Comenta o emoji e manda pra quem tá no meio de uma tempestade.
 #biblia #jesus #tempestade #curiosidadesbiblicas #animacao
 
 ## Comentário fixado
-Detalhe que quase ninguém repara: tinha outros barcos indo junto naquela noite (Marcos 4:36).
+Detalhe que quase ninguém repara: tinha outros barcos indo junto com eles (Marcos 4:36).
 Imagina ver a tempestade parar sem saber por quê. 👇
 
 ## Fontes (não vão na descrição)
