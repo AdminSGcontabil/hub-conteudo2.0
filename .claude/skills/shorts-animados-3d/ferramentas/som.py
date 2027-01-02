@@ -40,8 +40,14 @@ def subida(d=1.5): t = tt(d); u = t / d; f = 90 * 2 ** (2.6 * u ** 1.6); fa = 2 
 def coracao(d=.7): x = np.zeros(int(d * R)); k = np.sin(2 * np.pi * 46 * tt(.3)) * np.exp(-14 * tt(.3)); [x.__setitem__(slice(i, i + len(k)), x[i:i + len(k)] + k * g) for i, g in ((0, 1), (int(.22 * R), .7))]; return norm(x)
 def susto(d=1.): t = tt(d); return norm(sum(np.sign(np.sin(2 * np.pi * f * t * (1 + .004 * np.sin(2 * np.pi * 7 * t)))) for f in (311, 330, 466, 494)) * np.exp(-4.2 * t) * np.minimum(1, t / .008) + impacto(d) * 2.5)
 def rugido(d=1.2): t = tt(d); f = 62 + 26 * np.sin(np.pi * t / d); x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / R)) * (.6 + .4 * np.sin(2 * np.pi * 29 * t)) + .8 * ru(d); return norm(filtro(x, 40, 900) * np.sin(np.pi * t / d) ** .7)
+def galo(d=1.5):   # cocorico: tres notas curtas e uma longa que cai
+    t = tt(d); K = [(0, .13, 620, 700), (.19, .33, 760, 800), (.38, .52, 720, 780), (.57, 1.38, 1010, 640)]; x = np.zeros(len(t))
+    for a0, b0, f0, f1 in K:
+        m = (t >= a0) & (t < b0); u = (t[m] - a0) / (b0 - a0); f = f0 + (f1 - f0) * u ** 1.8; f = f * (1 + .012 * np.sin(2 * np.pi * 23 * t[m])); fa = 2 * np.pi * np.cumsum(f) / R; x[m] = (sum(np.sin(k * fa) / k ** .55 for k in range(1, 8)) + .35 * rng.standard_normal(m.sum())) * np.sin(np.pi * np.clip(u, 0, 1)) ** .45
+    return norm(filtro(x, 480, 4200))
+def fogo(d=4): x = filtro(ru(d), 60, 420) * .25; [x.__setitem__(slice(i, i + len(k)), x[i:i + len(k)] + k) for i, k in ((i, filtro(ru(.05), 900, 7000) * np.exp(-110 * tt(.05)) * rng.random() ** 2 * 1.6) for i in rng.integers(0, max(1, int((d - .06) * R)), int(d * 11)))]; return norm(x * np.minimum(1, np.minimum(tt(d), d - tt(d)) / .25))
 def notas(d=.5): return norm(sum(np.pad(tom(f, d - i * .09, 9, (1, 2), (1, .3)), (int(i * .09 * R), 9))[:int(d * R)] for i, f in enumerate((392, 494, 587))))
-SONS = {k: v for k, v in list(globals().items()) if k in 'whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos metralha motor correria emu mugido zurro chifre tambor subida coracao susto rugido notas'.split()}
+SONS = {k: v for k, v in list(globals().items()) if k in 'whoosh impacto clique sino ting passo rangido explosao pop ronco virada cadeado vento mar grilos metralha motor correria emu mugido zurro chifre tambor subida coracao susto rugido galo fogo notas'.split()}
 voz = le('voz.wav') if os.path.exists('voz.wav') else None
 quadro = int(.05 * R)
 def rms_fala(x): r = np.sqrt((x[:len(x) // quadro * quadro].reshape(-1, quadro) ** 2).mean(1)); return np.sqrt((r[r > r.max() * .1] ** 2).mean()) + 1e-9
