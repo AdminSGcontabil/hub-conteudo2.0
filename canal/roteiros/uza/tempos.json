@@ -1,0 +1,704 @@
+{
+ "duracao": 43.591,
+ "modo": "alinhamento",
+ "frases": [
+  {
+   "texto": "Ele só quis ajudar. E morreu na hora.",
+   "ini": 0.0,
+   "fim": 3.24
+  },
+  {
+   "texto": "Lembra da arca que os filisteus devolveram numa carroça?",
+   "ini": 3.68,
+   "fim": 6.68
+  },
+  {
+   "texto": "Anos depois, Davi foi buscar. Com festa, música e outra carroça.",
+   "ini": 6.96,
+   "fim": 12.2
+  },
+  {
+   "texto": "No caminho, os bois tropeçaram.",
+   "ini": 12.4,
+   "fim": 14.4
+  },
+  {
+   "texto": "Uzá esticou a mão pra segurar a arca. E caiu morto.",
+   "ini": 14.72,
+   "fim": 18.4
+  },
+  {
+   "texto": "A festa acabou ali. Davi ficou com medo.",
+   "ini": 18.72,
+   "fim": 21.92
+  },
+  {
+   "texto": "Só que o aviso já existia: ninguém podia tocar na arca.",
+   "ini": 22.32,
+   "fim": 26.28
+  },
+  {
+   "texto": "E ela nem devia tá numa carroça. Era pra ir no ombro.",
+   "ini": 26.4,
+   "fim": 29.68
+  },
+  {
+   "texto": "Três meses depois, Davi tentou de novo. Dessa vez, no ombro.",
+   "ini": 30.16,
+   "fim": 34.72
+  },
+  {
+   "texto": "E a arca chegou.",
+   "ini": 34.76,
+   "fim": 36.16
+  },
+  {
+   "texto": "Pra mim, boa intenção não substitui ouvir a instrução.",
+   "ini": 36.213,
+   "fim": 40.32
+  },
+  {
+   "texto": "E você, também teria esticado a mão?",
+   "ini": 40.36,
+   "fim": 42.453
+  }
+ ],
+ "palavras": [
+  {
+   "p": "Ele",
+   "ini": 0.0,
+   "fim": 0.24,
+   "frase": 1
+  },
+  {
+   "p": "só",
+   "ini": 0.32,
+   "fim": 0.4,
+   "frase": 1
+  },
+  {
+   "p": "quis",
+   "ini": 0.56,
+   "fim": 0.72,
+   "frase": 1
+  },
+  {
+   "p": "ajudar.",
+   "ini": 0.8,
+   "fim": 1.44,
+   "frase": 1
+  },
+  {
+   "p": "E",
+   "ini": 1.84,
+   "fim": 1.92,
+   "frase": 1
+  },
+  {
+   "p": "morreu",
+   "ini": 2.0,
+   "fim": 2.32,
+   "frase": 1
+  },
+  {
+   "p": "na",
+   "ini": 2.4,
+   "fim": 2.48,
+   "frase": 1
+  },
+  {
+   "p": "hora.",
+   "ini": 2.64,
+   "fim": 3.24,
+   "frase": 1
+  },
+  {
+   "p": "Lembra",
+   "ini": 3.68,
+   "fim": 3.92,
+   "frase": 2
+  },
+  {
+   "p": "da",
+   "ini": 4.0,
+   "fim": 4.08,
+   "frase": 2
+  },
+  {
+   "p": "arca",
+   "ini": 4.16,
+   "fim": 4.4,
+   "frase": 2
+  },
+  {
+   "p": "que",
+   "ini": 4.48,
+   "fim": 4.56,
+   "frase": 2
+  },
+  {
+   "p": "os",
+   "ini": 4.6,
+   "fim": 4.64,
+   "frase": 2
+  },
+  {
+   "p": "filisteus",
+   "ini": 4.72,
+   "fim": 5.12,
+   "frase": 2
+  },
+  {
+   "p": "devolveram",
+   "ini": 5.2,
+   "fim": 5.68,
+   "frase": 2
+  },
+  {
+   "p": "numa",
+   "ini": 5.72,
+   "fim": 5.84,
+   "frase": 2
+  },
+  {
+   "p": "carroça?",
+   "ini": 5.92,
+   "fim": 6.68,
+   "frase": 2
+  },
+  {
+   "p": "Anos",
+   "ini": 6.96,
+   "fim": 7.2,
+   "frase": 3
+  },
+  {
+   "p": "depois,",
+   "ini": 7.28,
+   "fim": 7.92,
+   "frase": 3
+  },
+  {
+   "p": "Davi",
+   "ini": 8.0,
+   "fim": 8.32,
+   "frase": 3
+  },
+  {
+   "p": "foi",
+   "ini": 8.36,
+   "fim": 8.48,
+   "frase": 3
+  },
+  {
+   "p": "buscar.",
+   "ini": 8.72,
+   "fim": 9.12,
+   "frase": 3
+  },
+  {
+   "p": "Com",
+   "ini": 9.28,
+   "fim": 9.44,
+   "frase": 3
+  },
+  {
+   "p": "festa,",
+   "ini": 9.52,
+   "fim": 10.24,
+   "frase": 3
+  },
+  {
+   "p": "música",
+   "ini": 10.32,
+   "fim": 10.88,
+   "frase": 3
+  },
+  {
+   "p": "e",
+   "ini": 10.96,
+   "fim": 11.04,
+   "frase": 3
+  },
+  {
+   "p": "outra",
+   "ini": 11.12,
+   "fim": 11.44,
+   "frase": 3
+  },
+  {
+   "p": "carroça.",
+   "ini": 11.52,
+   "fim": 12.2,
+   "frase": 3
+  },
+  {
+   "p": "No",
+   "ini": 12.4,
+   "fim": 12.48,
+   "frase": 4
+  },
+  {
+   "p": "caminho,",
+   "ini": 12.56,
+   "fim": 13.12,
+   "frase": 4
+  },
+  {
+   "p": "os",
+   "ini": 13.2,
+   "fim": 13.28,
+   "frase": 4
+  },
+  {
+   "p": "bois",
+   "ini": 13.36,
+   "fim": 13.6,
+   "frase": 4
+  },
+  {
+   "p": "tropeçaram.",
+   "ini": 13.68,
+   "fim": 14.4,
+   "frase": 4
+  },
+  {
+   "p": "Uzá",
+   "ini": 14.72,
+   "fim": 15.12,
+   "frase": 5
+  },
+  {
+   "p": "esticou",
+   "ini": 15.36,
+   "fim": 15.68,
+   "frase": 5
+  },
+  {
+   "p": "a",
+   "ini": 15.76,
+   "fim": 15.84,
+   "frase": 5
+  },
+  {
+   "p": "mão",
+   "ini": 15.92,
+   "fim": 16.08,
+   "frase": 5
+  },
+  {
+   "p": "pra",
+   "ini": 16.16,
+   "fim": 16.24,
+   "frase": 5
+  },
+  {
+   "p": "segurar",
+   "ini": 16.32,
+   "fim": 16.64,
+   "frase": 5
+  },
+  {
+   "p": "a",
+   "ini": 16.68,
+   "fim": 16.72,
+   "frase": 5
+  },
+  {
+   "p": "arca.",
+   "ini": 16.8,
+   "fim": 17.28,
+   "frase": 5
+  },
+  {
+   "p": "E",
+   "ini": 17.44,
+   "fim": 17.52,
+   "frase": 5
+  },
+  {
+   "p": "caiu",
+   "ini": 17.6,
+   "fim": 17.84,
+   "frase": 5
+  },
+  {
+   "p": "morto.",
+   "ini": 17.92,
+   "fim": 18.4,
+   "frase": 5
+  },
+  {
+   "p": "A",
+   "ini": 18.72,
+   "fim": 18.8,
+   "frase": 6
+  },
+  {
+   "p": "festa",
+   "ini": 18.96,
+   "fim": 19.36,
+   "frase": 6
+  },
+  {
+   "p": "acabou",
+   "ini": 19.52,
+   "fim": 19.84,
+   "frase": 6
+  },
+  {
+   "p": "ali.",
+   "ini": 19.92,
+   "fim": 20.4,
+   "frase": 6
+  },
+  {
+   "p": "Davi",
+   "ini": 20.64,
+   "fim": 21.04,
+   "frase": 6
+  },
+  {
+   "p": "ficou",
+   "ini": 21.12,
+   "fim": 21.28,
+   "frase": 6
+  },
+  {
+   "p": "com",
+   "ini": 21.36,
+   "fim": 21.44,
+   "frase": 6
+  },
+  {
+   "p": "medo.",
+   "ini": 21.52,
+   "fim": 21.92,
+   "frase": 6
+  },
+  {
+   "p": "Só",
+   "ini": 22.32,
+   "fim": 22.44,
+   "frase": 7
+  },
+  {
+   "p": "que",
+   "ini": 22.48,
+   "fim": 22.56,
+   "frase": 7
+  },
+  {
+   "p": "o",
+   "ini": 22.6,
+   "fim": 22.64,
+   "frase": 7
+  },
+  {
+   "p": "aviso",
+   "ini": 22.76,
+   "fim": 23.12,
+   "frase": 7
+  },
+  {
+   "p": "já",
+   "ini": 23.2,
+   "fim": 23.28,
+   "frase": 7
+  },
+  {
+   "p": "existia:",
+   "ini": 23.36,
+   "fim": 24.24,
+   "frase": 7
+  },
+  {
+   "p": "ninguém",
+   "ini": 24.4,
+   "fim": 24.8,
+   "frase": 7
+  },
+  {
+   "p": "podia",
+   "ini": 24.88,
+   "fim": 25.28,
+   "frase": 7
+  },
+  {
+   "p": "tocar",
+   "ini": 25.36,
+   "fim": 25.6,
+   "frase": 7
+  },
+  {
+   "p": "na",
+   "ini": 25.68,
+   "fim": 25.76,
+   "frase": 7
+  },
+  {
+   "p": "arca.",
+   "ini": 25.84,
+   "fim": 26.28,
+   "frase": 7
+  },
+  {
+   "p": "E",
+   "ini": 26.4,
+   "fim": 26.48,
+   "frase": 8
+  },
+  {
+   "p": "ela",
+   "ini": 26.56,
+   "fim": 26.72,
+   "frase": 8
+  },
+  {
+   "p": "nem",
+   "ini": 26.8,
+   "fim": 26.96,
+   "frase": 8
+  },
+  {
+   "p": "devia",
+   "ini": 27.08,
+   "fim": 27.36,
+   "frase": 8
+  },
+  {
+   "p": "tá",
+   "ini": 27.44,
+   "fim": 27.52,
+   "frase": 8
+  },
+  {
+   "p": "numa",
+   "ini": 27.56,
+   "fim": 27.68,
+   "frase": 8
+  },
+  {
+   "p": "carroça.",
+   "ini": 27.76,
+   "fim": 28.44,
+   "frase": 8
+  },
+  {
+   "p": "Era",
+   "ini": 28.56,
+   "fim": 28.72,
+   "frase": 8
+  },
+  {
+   "p": "pra",
+   "ini": 28.8,
+   "fim": 28.88,
+   "frase": 8
+  },
+  {
+   "p": "ir",
+   "ini": 28.92,
+   "fim": 28.96,
+   "frase": 8
+  },
+  {
+   "p": "no",
+   "ini": 29.04,
+   "fim": 29.2,
+   "frase": 8
+  },
+  {
+   "p": "ombro.",
+   "ini": 29.32,
+   "fim": 29.68,
+   "frase": 8
+  },
+  {
+   "p": "Três",
+   "ini": 30.16,
+   "fim": 30.4,
+   "frase": 9
+  },
+  {
+   "p": "meses",
+   "ini": 30.56,
+   "fim": 30.8,
+   "frase": 9
+  },
+  {
+   "p": "depois,",
+   "ini": 30.88,
+   "fim": 31.52,
+   "frase": 9
+  },
+  {
+   "p": "Davi",
+   "ini": 31.6,
+   "fim": 31.84,
+   "frase": 9
+  },
+  {
+   "p": "tentou",
+   "ini": 31.92,
+   "fim": 32.24,
+   "frase": 9
+  },
+  {
+   "p": "de",
+   "ini": 32.32,
+   "fim": 32.4,
+   "frase": 9
+  },
+  {
+   "p": "novo.",
+   "ini": 32.48,
+   "fim": 33.04,
+   "frase": 9
+  },
+  {
+   "p": "Dessa",
+   "ini": 33.12,
+   "fim": 33.28,
+   "frase": 9
+  },
+  {
+   "p": "vez,",
+   "ini": 33.36,
+   "fim": 33.84,
+   "frase": 9
+  },
+  {
+   "p": "no",
+   "ini": 33.92,
+   "fim": 34.08,
+   "frase": 9
+  },
+  {
+   "p": "ombro.",
+   "ini": 34.16,
+   "fim": 34.72,
+   "frase": 9
+  },
+  {
+   "p": "E",
+   "ini": 34.76,
+   "fim": 34.8,
+   "frase": 10
+  },
+  {
+   "p": "a",
+   "ini": 34.84,
+   "fim": 34.88,
+   "frase": 10
+  },
+  {
+   "p": "arca",
+   "ini": 34.96,
+   "fim": 35.28,
+   "frase": 10
+  },
+  {
+   "p": "chegou.",
+   "ini": 35.36,
+   "fim": 36.16,
+   "frase": 10
+  },
+  {
+   "p": "Pra",
+   "ini": 36.213,
+   "fim": 36.32,
+   "frase": 11
+  },
+  {
+   "p": "mim,",
+   "ini": 36.4,
+   "fim": 36.88,
+   "frase": 11
+  },
+  {
+   "p": "boa",
+   "ini": 36.96,
+   "fim": 37.12,
+   "frase": 11
+  },
+  {
+   "p": "intenção",
+   "ini": 37.2,
+   "fim": 37.84,
+   "frase": 11
+  },
+  {
+   "p": "não",
+   "ini": 38.0,
+   "fim": 38.16,
+   "frase": 11
+  },
+  {
+   "p": "substitui",
+   "ini": 38.24,
+   "fim": 38.88,
+   "frase": 11
+  },
+  {
+   "p": "ouvir",
+   "ini": 39.0,
+   "fim": 39.28,
+   "frase": 11
+  },
+  {
+   "p": "a",
+   "ini": 39.32,
+   "fim": 39.36,
+   "frase": 11
+  },
+  {
+   "p": "instrução.",
+   "ini": 39.48,
+   "fim": 40.32,
+   "frase": 11
+  },
+  {
+   "p": "E",
+   "ini": 40.36,
+   "fim": 40.4,
+   "frase": 12
+  },
+  {
+   "p": "você,",
+   "ini": 40.48,
+   "fim": 41.04,
+   "frase": 12
+  },
+  {
+   "p": "também",
+   "ini": 41.12,
+   "fim": 41.4,
+   "frase": 12
+  },
+  {
+   "p": "teria",
+   "ini": 41.44,
+   "fim": 41.68,
+   "frase": 12
+  },
+  {
+   "p": "esticado",
+   "ini": 41.84,
+   "fim": 42.08,
+   "frase": 12
+  },
+  {
+   "p": "a",
+   "ini": 42.12,
+   "fim": 42.16,
+   "frase": 12
+  },
+  {
+   "p": "mão?",
+   "ini": 42.24,
+   "fim": 42.453,
+   "frase": 12
+  }
+ ]
+}

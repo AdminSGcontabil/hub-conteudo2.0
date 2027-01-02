@@ -1,0 +1,9 @@
+Latidos e buzina gravados de verdade. Todos em dominio publico (CC0): http://creativecommons.org/publicdomain/zero/1.0/
+- [4-199261-A.ogg]: clip derived from A dog barking (close recording) (http://www.freesound.org/people/felix.blume/sounds/199261/) by felix.blume [CC0]
+- [2-114587-A.ogg]: clip derived from Buddy Bark.wav (http://www.freesound.org/people/InDaHouse20/sounds/114587/) by InDaHouse20 [CC0]
+- [4-191687-A.ogg]: clip derived from Dog Barks.wav (http://www.freesound.org/people/UnderlinedDesigns/sounds/191687/) by UnderlinedDesigns [CC0]
+- [5-203128-A.ogg]: clip derived from Toupie1.mp3 (http://www.freesound.org/people/Pierre%20Grandjean/sounds/203128/) by Pierre Grandjean [CC0]
+- [3-170015-A.ogg]: clip derived from one bark of a poodle dog (http://www.freesound.org/people/fabiopx/sounds/170015/) by fabiopx [CC0]
+- [1-32318-A.ogg]: clip derived from MABEL 1.aif (http://www.freesound.org/people/Bobby%20Beck/sounds/32318/) by Bobby Beck [CC0]
+- [4-178402-A.ogg]: clip derived from honk2.mp3 (http://www.freesound.org/people/genel/sounds/178402/) by genel [CC0]
+au_a=199261 au_b=114587 au_c=191687 au_d=203128 au_e=170015 au_f=32318 fom_a,fom_b=178402. So cortados no tempo, sem efeito.

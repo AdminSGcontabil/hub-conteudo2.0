@@ -1,0 +1,1171 @@
+{
+ "duracao": 71.931,
+ "modo": "alinhamento",
+ "frases": [
+  {
+   "texto": "Por que um profeta ficaria furioso quando todo mundo se salva?",
+   "ini": 0.0,
+   "fim": 3.92
+  },
+  {
+   "texto": "Jonas fugiu. Isso você já sabe.",
+   "ini": 4.64,
+   "fim": 6.96
+  },
+  {
+   "texto": "Mandaram ele pra Nínive, e ele comprou passagem pro lado contrário.",
+   "ini": 7.36,
+   "fim": 11.24
+  },
+  {
+   "texto": "Teve tempestade. Teve peixe. Três dias lá dentro.",
+   "ini": 11.44,
+   "fim": 14.96
+  },
+  {
+   "texto": "Aí ele foi. Andou um dia pela cidade e avisou: em quarenta dias, acabou.",
+   "ini": 15.28,
+   "fim": 20.48
+  },
+  {
+   "texto": "E o impossível aconteceu. Acreditaram.",
+   "ini": 20.96,
+   "fim": 24.2
+  },
+  {
+   "texto": "O rei desceu do trono e sentou na cinza. Até os bichos fizeram jejum.",
+   "ini": 24.4,
+   "fim": 29.04
+  },
+  {
+   "texto": "A cidade foi poupada.",
+   "ini": 29.2,
+   "fim": 30.72
+  },
+  {
+   "texto": "E Jonas? Ficou com raiva.",
+   "ini": 31.2,
+   "fim": 33.4
+  },
+  {
+   "texto": "E só aí ele conta por que fugiu.",
+   "ini": 33.6,
+   "fim": 36.24
+  },
+  {
+   "texto": "Não era medo de Nínive. Era medo de Deus perdoar Nínive.",
+   "ini": 36.32,
+   "fim": 40.4
+  },
+  {
+   "texto": "Ele senta do lado de fora, esperando pra ver.",
+   "ini": 40.88,
+   "fim": 43.44
+  },
+  {
+   "texto": "Nasce uma planta e faz sombra. Jonas adora.",
+   "ini": 43.84,
+   "fim": 47.28
+  },
+  {
+   "texto": "No dia seguinte, uma lagarta acaba com ela. Jonas se revolta de novo.",
+   "ini": 47.52,
+   "fim": 52.2
+  },
+  {
+   "texto": "Aí Deus pergunta: você tem pena da planta, e eu não posso ter pena da cidade?",
+   "ini": 52.4,
+   "fim": 57.2
+  },
+  {
+   "texto": "E o livro acaba. Assim, na pergunta.",
+   "ini": 57.68,
+   "fim": 60.16
+  },
+  {
+   "texto": "O texto não conta o que Jonas respondeu.",
+   "ini": 60.56,
+   "fim": 62.8
+  },
+  {
+   "texto": "Pra mim, todo mundo tem uma Nínive: alguém que a gente não quer ver perdoado.",
+   "ini": 63.28,
+   "fim": 68.24
+  },
+  {
+   "texto": "E você, responderia o quê?",
+   "ini": 68.48,
+   "fim": 70.32
+  }
+ ],
+ "palavras": [
+  {
+   "p": "Por",
+   "ini": 0.0,
+   "fim": 0.16,
+   "frase": 1
+  },
+  {
+   "p": "que",
+   "ini": 0.24,
+   "fim": 0.32,
+   "frase": 1
+  },
+  {
+   "p": "um",
+   "ini": 0.36,
+   "fim": 0.4,
+   "frase": 1
+  },
+  {
+   "p": "profeta",
+   "ini": 0.48,
+   "fim": 0.96,
+   "frase": 1
+  },
+  {
+   "p": "ficaria",
+   "ini": 1.04,
+   "fim": 1.44,
+   "frase": 1
+  },
+  {
+   "p": "furioso",
+   "ini": 1.52,
+   "fim": 2.16,
+   "frase": 1
+  },
+  {
+   "p": "quando",
+   "ini": 2.24,
+   "fim": 2.48,
+   "frase": 1
+  },
+  {
+   "p": "todo",
+   "ini": 2.64,
+   "fim": 2.88,
+   "frase": 1
+  },
+  {
+   "p": "mundo",
+   "ini": 2.96,
+   "fim": 3.2,
+   "frase": 1
+  },
+  {
+   "p": "se",
+   "ini": 3.28,
+   "fim": 3.44,
+   "frase": 1
+  },
+  {
+   "p": "salva?",
+   "ini": 3.56,
+   "fim": 3.92,
+   "frase": 1
+  },
+  {
+   "p": "Jonas",
+   "ini": 4.64,
+   "fim": 5.04,
+   "frase": 2
+  },
+  {
+   "p": "fugiu.",
+   "ini": 5.08,
+   "fim": 5.72,
+   "frase": 2
+  },
+  {
+   "p": "Isso",
+   "ini": 5.92,
+   "fim": 6.16,
+   "frase": 2
+  },
+  {
+   "p": "você",
+   "ini": 6.24,
+   "fim": 6.4,
+   "frase": 2
+  },
+  {
+   "p": "já",
+   "ini": 6.44,
+   "fim": 6.56,
+   "frase": 2
+  },
+  {
+   "p": "sabe.",
+   "ini": 6.64,
+   "fim": 6.96,
+   "frase": 2
+  },
+  {
+   "p": "Mandaram",
+   "ini": 7.36,
+   "fim": 7.84,
+   "frase": 3
+  },
+  {
+   "p": "ele",
+   "ini": 7.92,
+   "fim": 8.0,
+   "frase": 3
+  },
+  {
+   "p": "pra",
+   "ini": 8.08,
+   "fim": 8.16,
+   "frase": 3
+  },
+  {
+   "p": "Nínive,",
+   "ini": 8.24,
+   "fim": 8.88,
+   "frase": 3
+  },
+  {
+   "p": "e",
+   "ini": 8.92,
+   "fim": 8.96,
+   "frase": 3
+  },
+  {
+   "p": "ele",
+   "ini": 9.04,
+   "fim": 9.12,
+   "frase": 3
+  },
+  {
+   "p": "comprou",
+   "ini": 9.24,
+   "fim": 9.44,
+   "frase": 3
+  },
+  {
+   "p": "passagem",
+   "ini": 9.52,
+   "fim": 10.0,
+   "frase": 3
+  },
+  {
+   "p": "pro",
+   "ini": 10.08,
+   "fim": 10.16,
+   "frase": 3
+  },
+  {
+   "p": "lado",
+   "ini": 10.2,
+   "fim": 10.4,
+   "frase": 3
+  },
+  {
+   "p": "contrário.",
+   "ini": 10.48,
+   "fim": 11.24,
+   "frase": 3
+  },
+  {
+   "p": "Teve",
+   "ini": 11.44,
+   "fim": 11.6,
+   "frase": 4
+  },
+  {
+   "p": "tempestade.",
+   "ini": 11.68,
+   "fim": 12.52,
+   "frase": 4
+  },
+  {
+   "p": "Teve",
+   "ini": 12.64,
+   "fim": 12.8,
+   "frase": 4
+  },
+  {
+   "p": "peixe.",
+   "ini": 12.96,
+   "fim": 13.44,
+   "frase": 4
+  },
+  {
+   "p": "Três",
+   "ini": 13.68,
+   "fim": 14.0,
+   "frase": 4
+  },
+  {
+   "p": "dias",
+   "ini": 14.16,
+   "fim": 14.4,
+   "frase": 4
+  },
+  {
+   "p": "lá",
+   "ini": 14.48,
+   "fim": 14.56,
+   "frase": 4
+  },
+  {
+   "p": "dentro.",
+   "ini": 14.68,
+   "fim": 14.96,
+   "frase": 4
+  },
+  {
+   "p": "Aí",
+   "ini": 15.28,
+   "fim": 15.4,
+   "frase": 5
+  },
+  {
+   "p": "ele",
+   "ini": 15.44,
+   "fim": 15.52,
+   "frase": 5
+  },
+  {
+   "p": "foi.",
+   "ini": 15.68,
+   "fim": 15.92,
+   "frase": 5
+  },
+  {
+   "p": "Andou",
+   "ini": 16.24,
+   "fim": 16.56,
+   "frase": 5
+  },
+  {
+   "p": "um",
+   "ini": 16.64,
+   "fim": 16.72,
+   "frase": 5
+  },
+  {
+   "p": "dia",
+   "ini": 16.8,
+   "fim": 16.96,
+   "frase": 5
+  },
+  {
+   "p": "pela",
+   "ini": 17.04,
+   "fim": 17.2,
+   "frase": 5
+  },
+  {
+   "p": "cidade",
+   "ini": 17.28,
+   "fim": 17.68,
+   "frase": 5
+  },
+  {
+   "p": "e",
+   "ini": 17.76,
+   "fim": 17.84,
+   "frase": 5
+  },
+  {
+   "p": "avisou:",
+   "ini": 18.0,
+   "fim": 18.4,
+   "frase": 5
+  },
+  {
+   "p": "em",
+   "ini": 18.64,
+   "fim": 18.8,
+   "frase": 5
+  },
+  {
+   "p": "quarenta",
+   "ini": 18.84,
+   "fim": 19.28,
+   "frase": 5
+  },
+  {
+   "p": "dias,",
+   "ini": 19.36,
+   "fim": 19.92,
+   "frase": 5
+  },
+  {
+   "p": "acabou.",
+   "ini": 20.0,
+   "fim": 20.48,
+   "frase": 5
+  },
+  {
+   "p": "E",
+   "ini": 20.96,
+   "fim": 21.04,
+   "frase": 6
+  },
+  {
+   "p": "o",
+   "ini": 21.08,
+   "fim": 21.12,
+   "frase": 6
+  },
+  {
+   "p": "impossível",
+   "ini": 21.2,
+   "fim": 22.0,
+   "frase": 6
+  },
+  {
+   "p": "aconteceu.",
+   "ini": 22.12,
+   "fim": 22.88,
+   "frase": 6
+  },
+  {
+   "p": "Acreditaram.",
+   "ini": 23.04,
+   "fim": 24.2,
+   "frase": 6
+  },
+  {
+   "p": "O",
+   "ini": 24.4,
+   "fim": 24.48,
+   "frase": 7
+  },
+  {
+   "p": "rei",
+   "ini": 24.6,
+   "fim": 24.72,
+   "frase": 7
+  },
+  {
+   "p": "desceu",
+   "ini": 24.84,
+   "fim": 25.12,
+   "frase": 7
+  },
+  {
+   "p": "do",
+   "ini": 25.2,
+   "fim": 25.28,
+   "frase": 7
+  },
+  {
+   "p": "trono",
+   "ini": 25.36,
+   "fim": 25.68,
+   "frase": 7
+  },
+  {
+   "p": "e",
+   "ini": 25.76,
+   "fim": 25.84,
+   "frase": 7
+  },
+  {
+   "p": "sentou",
+   "ini": 26.0,
+   "fim": 26.24,
+   "frase": 7
+  },
+  {
+   "p": "na",
+   "ini": 26.32,
+   "fim": 26.4,
+   "frase": 7
+  },
+  {
+   "p": "cinza.",
+   "ini": 26.48,
+   "fim": 27.04,
+   "frase": 7
+  },
+  {
+   "p": "Até",
+   "ini": 27.2,
+   "fim": 27.4,
+   "frase": 7
+  },
+  {
+   "p": "os",
+   "ini": 27.44,
+   "fim": 27.6,
+   "frase": 7
+  },
+  {
+   "p": "bichos",
+   "ini": 27.68,
+   "fim": 28.0,
+   "frase": 7
+  },
+  {
+   "p": "fizeram",
+   "ini": 28.08,
+   "fim": 28.4,
+   "frase": 7
+  },
+  {
+   "p": "jejum.",
+   "ini": 28.48,
+   "fim": 29.04,
+   "frase": 7
+  },
+  {
+   "p": "A",
+   "ini": 29.2,
+   "fim": 29.28,
+   "frase": 8
+  },
+  {
+   "p": "cidade",
+   "ini": 29.36,
+   "fim": 29.84,
+   "frase": 8
+  },
+  {
+   "p": "foi",
+   "ini": 29.88,
+   "fim": 30.0,
+   "frase": 8
+  },
+  {
+   "p": "poupada.",
+   "ini": 30.08,
+   "fim": 30.72,
+   "frase": 8
+  },
+  {
+   "p": "E",
+   "ini": 31.2,
+   "fim": 31.28,
+   "frase": 9
+  },
+  {
+   "p": "Jonas?",
+   "ini": 31.4,
+   "fim": 31.96,
+   "frase": 9
+  },
+  {
+   "p": "Ficou",
+   "ini": 32.16,
+   "fim": 32.4,
+   "frase": 9
+  },
+  {
+   "p": "com",
+   "ini": 32.48,
+   "fim": 32.64,
+   "frase": 9
+  },
+  {
+   "p": "raiva.",
+   "ini": 32.72,
+   "fim": 33.4,
+   "frase": 9
+  },
+  {
+   "p": "E",
+   "ini": 33.6,
+   "fim": 33.68,
+   "frase": 10
+  },
+  {
+   "p": "só",
+   "ini": 33.84,
+   "fim": 34.0,
+   "frase": 10
+  },
+  {
+   "p": "aí",
+   "ini": 34.08,
+   "fim": 34.32,
+   "frase": 10
+  },
+  {
+   "p": "ele",
+   "ini": 34.4,
+   "fim": 34.56,
+   "frase": 10
+  },
+  {
+   "p": "conta",
+   "ini": 34.64,
+   "fim": 34.96,
+   "frase": 10
+  },
+  {
+   "p": "por",
+   "ini": 35.04,
+   "fim": 35.2,
+   "frase": 10
+  },
+  {
+   "p": "que",
+   "ini": 35.28,
+   "fim": 35.36,
+   "frase": 10
+  },
+  {
+   "p": "fugiu.",
+   "ini": 35.44,
+   "fim": 36.24,
+   "frase": 10
+  },
+  {
+   "p": "Não",
+   "ini": 36.32,
+   "fim": 36.48,
+   "frase": 11
+  },
+  {
+   "p": "era",
+   "ini": 36.56,
+   "fim": 36.64,
+   "frase": 11
+  },
+  {
+   "p": "medo",
+   "ini": 36.72,
+   "fim": 37.04,
+   "frase": 11
+  },
+  {
+   "p": "de",
+   "ini": 37.08,
+   "fim": 37.12,
+   "frase": 11
+  },
+  {
+   "p": "Nínive.",
+   "ini": 37.2,
+   "fim": 37.92,
+   "frase": 11
+  },
+  {
+   "p": "Era",
+   "ini": 37.96,
+   "fim": 38.16,
+   "frase": 11
+  },
+  {
+   "p": "medo",
+   "ini": 38.24,
+   "fim": 38.56,
+   "frase": 11
+  },
+  {
+   "p": "de",
+   "ini": 38.6,
+   "fim": 38.64,
+   "frase": 11
+  },
+  {
+   "p": "Deus",
+   "ini": 38.8,
+   "fim": 39.12,
+   "frase": 11
+  },
+  {
+   "p": "perdoar",
+   "ini": 39.2,
+   "fim": 39.84,
+   "frase": 11
+  },
+  {
+   "p": "Nínive.",
+   "ini": 39.92,
+   "fim": 40.4,
+   "frase": 11
+  },
+  {
+   "p": "Ele",
+   "ini": 40.88,
+   "fim": 41.04,
+   "frase": 12
+  },
+  {
+   "p": "senta",
+   "ini": 41.12,
+   "fim": 41.36,
+   "frase": 12
+  },
+  {
+   "p": "do",
+   "ini": 41.44,
+   "fim": 41.52,
+   "frase": 12
+  },
+  {
+   "p": "lado",
+   "ini": 41.573,
+   "fim": 41.68,
+   "frase": 12
+  },
+  {
+   "p": "de",
+   "ini": 41.76,
+   "fim": 41.84,
+   "frase": 12
+  },
+  {
+   "p": "fora,",
+   "ini": 41.92,
+   "fim": 42.32,
+   "frase": 12
+  },
+  {
+   "p": "esperando",
+   "ini": 42.4,
+   "fim": 42.88,
+   "frase": 12
+  },
+  {
+   "p": "pra",
+   "ini": 42.96,
+   "fim": 43.04,
+   "frase": 12
+  },
+  {
+   "p": "ver.",
+   "ini": 43.12,
+   "fim": 43.44,
+   "frase": 12
+  },
+  {
+   "p": "Nasce",
+   "ini": 43.84,
+   "fim": 44.08,
+   "frase": 13
+  },
+  {
+   "p": "uma",
+   "ini": 44.16,
+   "fim": 44.24,
+   "frase": 13
+  },
+  {
+   "p": "planta",
+   "ini": 44.4,
+   "fim": 44.8,
+   "frase": 13
+  },
+  {
+   "p": "e",
+   "ini": 44.88,
+   "fim": 44.96,
+   "frase": 13
+  },
+  {
+   "p": "faz",
+   "ini": 45.0,
+   "fim": 45.2,
+   "frase": 13
+  },
+  {
+   "p": "sombra.",
+   "ini": 45.28,
+   "fim": 45.84,
+   "frase": 13
+  },
+  {
+   "p": "Jonas",
+   "ini": 46.0,
+   "fim": 46.4,
+   "frase": 13
+  },
+  {
+   "p": "adora.",
+   "ini": 46.72,
+   "fim": 47.28,
+   "frase": 13
+  },
+  {
+   "p": "No",
+   "ini": 47.52,
+   "fim": 47.6,
+   "frase": 14
+  },
+  {
+   "p": "dia",
+   "ini": 47.68,
+   "fim": 47.76,
+   "frase": 14
+  },
+  {
+   "p": "seguinte,",
+   "ini": 47.84,
+   "fim": 48.4,
+   "frase": 14
+  },
+  {
+   "p": "uma",
+   "ini": 48.48,
+   "fim": 48.56,
+   "frase": 14
+  },
+  {
+   "p": "lagarta",
+   "ini": 48.72,
+   "fim": 49.2,
+   "frase": 14
+  },
+  {
+   "p": "acaba",
+   "ini": 49.32,
+   "fim": 49.68,
+   "frase": 14
+  },
+  {
+   "p": "com",
+   "ini": 49.76,
+   "fim": 49.84,
+   "frase": 14
+  },
+  {
+   "p": "ela.",
+   "ini": 49.92,
+   "fim": 50.16,
+   "frase": 14
+  },
+  {
+   "p": "Jonas",
+   "ini": 50.48,
+   "fim": 50.8,
+   "frase": 14
+  },
+  {
+   "p": "se",
+   "ini": 50.88,
+   "fim": 50.96,
+   "frase": 14
+  },
+  {
+   "p": "revolta",
+   "ini": 51.08,
+   "fim": 51.44,
+   "frase": 14
+  },
+  {
+   "p": "de",
+   "ini": 51.48,
+   "fim": 51.52,
+   "frase": 14
+  },
+  {
+   "p": "novo.",
+   "ini": 51.68,
+   "fim": 52.2,
+   "frase": 14
+  },
+  {
+   "p": "Aí",
+   "ini": 52.4,
+   "fim": 52.6,
+   "frase": 15
+  },
+  {
+   "p": "Deus",
+   "ini": 52.64,
+   "fim": 52.88,
+   "frase": 15
+  },
+  {
+   "p": "pergunta:",
+   "ini": 52.96,
+   "fim": 53.44,
+   "frase": 15
+  },
+  {
+   "p": "você",
+   "ini": 53.84,
+   "fim": 54.0,
+   "frase": 15
+  },
+  {
+   "p": "tem",
+   "ini": 54.08,
+   "fim": 54.32,
+   "frase": 15
+  },
+  {
+   "p": "pena",
+   "ini": 54.4,
+   "fim": 54.56,
+   "frase": 15
+  },
+  {
+   "p": "da",
+   "ini": 54.6,
+   "fim": 54.64,
+   "frase": 15
+  },
+  {
+   "p": "planta,",
+   "ini": 54.8,
+   "fim": 55.36,
+   "frase": 15
+  },
+  {
+   "p": "e",
+   "ini": 55.4,
+   "fim": 55.44,
+   "frase": 15
+  },
+  {
+   "p": "eu",
+   "ini": 55.48,
+   "fim": 55.52,
+   "frase": 15
+  },
+  {
+   "p": "não",
+   "ini": 55.6,
+   "fim": 55.68,
+   "frase": 15
+  },
+  {
+   "p": "posso",
+   "ini": 55.76,
+   "fim": 56.0,
+   "frase": 15
+  },
+  {
+   "p": "ter",
+   "ini": 56.08,
+   "fim": 56.16,
+   "frase": 15
+  },
+  {
+   "p": "pena",
+   "ini": 56.32,
+   "fim": 56.48,
+   "frase": 15
+  },
+  {
+   "p": "da",
+   "ini": 56.56,
+   "fim": 56.64,
+   "frase": 15
+  },
+  {
+   "p": "cidade?",
+   "ini": 56.72,
+   "fim": 57.2,
+   "frase": 15
+  },
+  {
+   "p": "E",
+   "ini": 57.68,
+   "fim": 57.72,
+   "frase": 16
+  },
+  {
+   "p": "o",
+   "ini": 57.76,
+   "fim": 57.8,
+   "frase": 16
+  },
+  {
+   "p": "livro",
+   "ini": 57.84,
+   "fim": 58.04,
+   "frase": 16
+  },
+  {
+   "p": "acaba.",
+   "ini": 58.08,
+   "fim": 58.56,
+   "frase": 16
+  },
+  {
+   "p": "Assim,",
+   "ini": 58.8,
+   "fim": 59.36,
+   "frase": 16
+  },
+  {
+   "p": "na",
+   "ini": 59.44,
+   "fim": 59.52,
+   "frase": 16
+  },
+  {
+   "p": "pergunta.",
+   "ini": 59.64,
+   "fim": 60.16,
+   "frase": 16
+  },
+  {
+   "p": "O",
+   "ini": 60.56,
+   "fim": 60.64,
+   "frase": 17
+  },
+  {
+   "p": "texto",
+   "ini": 60.72,
+   "fim": 61.04,
+   "frase": 17
+  },
+  {
+   "p": "não",
+   "ini": 61.12,
+   "fim": 61.36,
+   "frase": 17
+  },
+  {
+   "p": "conta",
+   "ini": 61.48,
+   "fim": 61.68,
+   "frase": 17
+  },
+  {
+   "p": "o",
+   "ini": 61.72,
+   "fim": 61.76,
+   "frase": 17
+  },
+  {
+   "p": "que",
+   "ini": 61.8,
+   "fim": 61.84,
+   "frase": 17
+  },
+  {
+   "p": "Jonas",
+   "ini": 61.92,
+   "fim": 62.16,
+   "frase": 17
+  },
+  {
+   "p": "respondeu.",
+   "ini": 62.24,
+   "fim": 62.8,
+   "frase": 17
+  },
+  {
+   "p": "Pra",
+   "ini": 63.28,
+   "fim": 63.36,
+   "frase": 18
+  },
+  {
+   "p": "mim,",
+   "ini": 63.44,
+   "fim": 63.92,
+   "frase": 18
+  },
+  {
+   "p": "todo",
+   "ini": 64.04,
+   "fim": 64.16,
+   "frase": 18
+  },
+  {
+   "p": "mundo",
+   "ini": 64.24,
+   "fim": 64.48,
+   "frase": 18
+  },
+  {
+   "p": "tem",
+   "ini": 64.56,
+   "fim": 64.72,
+   "frase": 18
+  },
+  {
+   "p": "uma",
+   "ini": 64.8,
+   "fim": 64.88,
+   "frase": 18
+  },
+  {
+   "p": "Nínive:",
+   "ini": 64.96,
+   "fim": 65.68,
+   "frase": 18
+  },
+  {
+   "p": "alguém",
+   "ini": 65.8,
+   "fim": 66.08,
+   "frase": 18
+  },
+  {
+   "p": "que",
+   "ini": 66.16,
+   "fim": 66.2,
+   "frase": 18
+  },
+  {
+   "p": "a",
+   "ini": 66.24,
+   "fim": 66.28,
+   "frase": 18
+  },
+  {
+   "p": "gente",
+   "ini": 66.32,
+   "fim": 66.56,
+   "frase": 18
+  },
+  {
+   "p": "não",
+   "ini": 66.72,
+   "fim": 66.8,
+   "frase": 18
+  },
+  {
+   "p": "quer",
+   "ini": 66.96,
+   "fim": 67.12,
+   "frase": 18
+  },
+  {
+   "p": "ver",
+   "ini": 67.2,
+   "fim": 67.28,
+   "frase": 18
+  },
+  {
+   "p": "perdoado.",
+   "ini": 67.36,
+   "fim": 68.24,
+   "frase": 18
+  },
+  {
+   "p": "E",
+   "ini": 68.48,
+   "fim": 68.56,
+   "frase": 19
+  },
+  {
+   "p": "você,",
+   "ini": 68.64,
+   "fim": 69.04,
+   "frase": 19
+  },
+  {
+   "p": "responderia",
+   "ini": 69.36,
+   "fim": 69.84,
+   "frase": 19
+  },
+  {
+   "p": "o",
+   "ini": 69.88,
+   "fim": 69.92,
+   "frase": 19
+  },
+  {
+   "p": "quê?",
+   "ini": 70.0,
+   "fim": 70.32,
+   "frase": 19
+  }
+ ]
+}

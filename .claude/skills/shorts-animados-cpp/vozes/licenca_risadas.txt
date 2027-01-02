@@ -1,0 +1,7 @@
+Risadas gravadas de verdade. Todas em dominio publico (CC0): http://creativecommons.org/publicdomain/zero/1.0/
+riso_a, riso_b = Male Laughter.wav, Eneasz, freesound.org/people/Eneasz/sounds/119459/
+riso_c = laugh5_woman.wav, sagetyrtle, freesound.org/people/sagetyrtle/sounds/72695/
+riso_d = FemaleLaughing.wav, morningfrost, freesound.org/people/morningfrost/sounds/118487/
+riso_e = Laughing Man, scottemoil, freesound.org/people/scottemoil/sounds/263775/
+riso_f = 0524laugh.wav, sagetyrtle, freesound.org/people/sagetyrtle/sounds/73123/
+So cortadas no tempo, sem efeito.

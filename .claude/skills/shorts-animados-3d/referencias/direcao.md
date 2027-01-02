@@ -13,6 +13,8 @@ Medidos em três vídeos do gênero (64 a 75 s, 720x1280, 30 fps), por detecçã
 - Continue o movimento quando o lugar é o mesmo. Corte ao mudar lugar ou tempo; `clarao: true` marca salto de tempo.
 
 ## Câmera
+**Câmera nunca fica parada:** sem outra intenção, avanço lento do início ao fim do plano.
+
 | Intenção | Movimento |
 |---|---|
 | Tensão, descoberta | aproxima devagar |
@@ -30,6 +32,7 @@ Dia neutro para normalidade, dourado para calor ou ironia, azul-noite para mist�
 
 ## Atuação
 - Gesto em três tempos: prepara, passa do ponto, assenta (`mola`).
+- A reação começa de 0 a 3 quadros antes da palavra que ilustra, nunca depois.
 - Um rosto por ideia, e ele muda **na palavra**. Rosto parado por mais de 2 s é defeito.
 - Duas pessoas em cena: quem não fala reage.
 - Olhos vão antes do corpo: `olhar` muda uns 0,15 s antes de `virar`.
@@ -38,4 +41,6 @@ Dia neutro para normalidade, dourado para calor ou ironia, azul-noite para mist�
 ## Cenário
 - Cada um precisa de chão com textura, fundo com profundidade e 3 objetos que contam quem vive ali.
 - Paleta de 3 cores por cenário. O protagonista usa a cor que não aparece no fundo.
+- Em cerca de 1 a cada 3 planos, ponha um objeto reconhecível em primeiro plano (galho, coluna, lança), sem tapar a ação.
+- A névoa tem a cor do horizonte.
 - Sempre algo se move: água, chama, poeira, cortina, nuvem.

@@ -1,0 +1,10 @@
+#pragma once
+#include "lugares.hpp"
+#include "personagens.hpp"
+const int NQ = 6;
+#include "capa.hpp"
+inline vector<Clipe> cenas() { return {capa_([](Mundo& m) { estacao(m, "dia", nullptr, 60); auto cx = [&](double x, double y, double z, double w, double h, double g, const char* c) { m.contorna(m.caixa({w, 1.0, h}, {x, y, z + h / 2}, TB(c, 1.6), {.r = {0, 0, g}, .bis = .03, .eixo = 0}), 3); };
+  const char* K[3] = {"#E0B078", "#C88A50", "#D89A60"}; double w[3] = {1.55, 1.55, 1.6}; for (int l = 0; l < 3; l++) { int n = 5 - l * 2 + (l == 2 ? 1 : 0); for (int i = 0; i < n; i++) cx((i - (n - 1) / 2.) * 1.42 + .06 * ((i + l) % 2), 1.5 + l * .32 + .05 * (i % 2), l * .905, w[l] * .88, .895, .05 * ((i * 2 + l) % 3 - 1), K[(i + l) % 3]); } }, [](Quadro& Q, int q) {
+  static const Ator j = atua("jackq", V3(0, 1.95, CAPA_TOPO + .12), {{-40, "empolgado"}}, -40, 70, oj(1).pisca(false).chao(CAPA_TOPO + .12).U(1.36), {{-40, G().E(-.62, -.62).D(.62, -.62)}});
+  pinta(Q, q, j, os_tres()); frase(Q, "CONTRATARAM", 940, "UM BABUÍNO", 900); }, "deserto")}; }
+inline vector<Emenda> trocas() { return {}; }

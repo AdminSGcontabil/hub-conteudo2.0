@@ -55,3 +55,5 @@ Rosto, objeto ou chapéu novo entra em `motor/personagens.js`.
 - **Perseguição:** faça `camera` virar função e some a mesma velocidade à câmera, ao veículo e aos atores.
 
 Segundo exemplo, mais rico (18 planos, bichos, multidão, perseguição): `exemplo/emus/`. Consulte quando precisar de cena com movimento.
+
+Terceiro exemplo (27 planos, história bíblica): `exemplo/dagom/`. Tem vaca e bezerro (`vaca({ pelo, mancha, cria })`, poses `boca`, `come`, `rabo`), carroça puxada, arca carregada por dois, estátua que cai e quebra, templo, cidade com portão e curral. Copie as funções de lá para a sua `historia.js`.

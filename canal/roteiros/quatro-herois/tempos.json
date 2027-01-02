@@ -1,0 +1,839 @@
+{
+ "duracao": 50.443,
+ "modo": "alinhamento",
+ "frases": [
+  {
+   "texto": "Quatro heróis da Bíblia.",
+   "ini": 0.0,
+   "fim": 1.52
+  },
+  {
+   "texto": "Um era canhoto.",
+   "ini": 1.76,
+   "fim": 3.28
+  },
+  {
+   "texto": "Um lutou com vara de tocar boi.",
+   "ini": 3.4,
+   "fim": 5.84
+  },
+  {
+   "texto": "Um usou osso de jumento.",
+   "ini": 5.96,
+   "fim": 7.92
+  },
+  {
+   "texto": "E um tava escondido.",
+   "ini": 7.96,
+   "fim": 9.68
+  },
+  {
+   "texto": "Só um venceu um exército com as mãos ocupadas.",
+   "ini": 9.76,
+   "fim": 12.72
+  },
+  {
+   "texto": "Adivinha qual.",
+   "ini": 12.88,
+   "fim": 13.76
+  },
+  {
+   "texto": "O canhoto enganou um rei.",
+   "ini": 14.24,
+   "fim": 16.16
+  },
+  {
+   "texto": "A espada tava do lado que ninguém esperava.",
+   "ini": 16.2,
+   "fim": 18.92
+  },
+  {
+   "texto": "O da vara derrubou seiscentos.",
+   "ini": 19.12,
+   "fim": 21.28
+  },
+  {
+   "texto": "O do osso, mil.",
+   "ini": 21.6,
+   "fim": 22.96
+  },
+  {
+   "texto": "Só que os dois tavam com a arma na mão.",
+   "ini": 23.36,
+   "fim": 25.2
+  },
+  {
+   "texto": "O escondido? Gideão.",
+   "ini": 25.68,
+   "fim": 27.52
+  },
+  {
+   "texto": "Ele tinha trinta e dois mil homens.",
+   "ini": 27.92,
+   "fim": 30.32
+  },
+  {
+   "texto": "Deus achou muito.",
+   "ini": 30.48,
+   "fim": 31.76
+  },
+  {
+   "texto": "Sobraram trezentos.",
+   "ini": 32.08,
+   "fim": 33.64
+  },
+  {
+   "texto": "Numa mão, uma tocha. Na outra, uma corneta.",
+   "ini": 33.84,
+   "fim": 37.28
+  },
+  {
+   "texto": "Eles tocaram, gritaram e ficaram parados.",
+   "ini": 37.32,
+   "fim": 40.56
+  },
+  {
+   "texto": "E o inimigo fugiu.",
+   "ini": 40.6,
+   "fim": 42.16
+  },
+  {
+   "texto": "Pra mim, às vezes Deus tira gente do seu lado pra você ver quem tava lutando.",
+   "ini": 42.213,
+   "fim": 47.2
+  },
+  {
+   "texto": "E você, qual dos quatro escolheria?",
+   "ini": 47.24,
+   "fim": 49.387
+  }
+ ],
+ "palavras": [
+  {
+   "p": "Quatro",
+   "ini": 0.0,
+   "fim": 0.32,
+   "frase": 1
+  },
+  {
+   "p": "heróis",
+   "ini": 0.44,
+   "fim": 0.72,
+   "frase": 1
+  },
+  {
+   "p": "da",
+   "ini": 0.76,
+   "fim": 0.8,
+   "frase": 1
+  },
+  {
+   "p": "Bíblia.",
+   "ini": 0.88,
+   "fim": 1.52,
+   "frase": 1
+  },
+  {
+   "p": "Um",
+   "ini": 1.76,
+   "fim": 2.0,
+   "frase": 2
+  },
+  {
+   "p": "era",
+   "ini": 2.16,
+   "fim": 2.32,
+   "frase": 2
+  },
+  {
+   "p": "canhoto.",
+   "ini": 2.4,
+   "fim": 3.28,
+   "frase": 2
+  },
+  {
+   "p": "Um",
+   "ini": 3.4,
+   "fim": 3.52,
+   "frase": 3
+  },
+  {
+   "p": "lutou",
+   "ini": 3.68,
+   "fim": 4.0,
+   "frase": 3
+  },
+  {
+   "p": "com",
+   "ini": 4.08,
+   "fim": 4.24,
+   "frase": 3
+  },
+  {
+   "p": "vara",
+   "ini": 4.4,
+   "fim": 4.56,
+   "frase": 3
+  },
+  {
+   "p": "de",
+   "ini": 4.6,
+   "fim": 4.64,
+   "frase": 3
+  },
+  {
+   "p": "tocar",
+   "ini": 4.72,
+   "fim": 4.96,
+   "frase": 3
+  },
+  {
+   "p": "boi.",
+   "ini": 5.12,
+   "fim": 5.84,
+   "frase": 3
+  },
+  {
+   "p": "Um",
+   "ini": 5.96,
+   "fim": 6.08,
+   "frase": 4
+  },
+  {
+   "p": "usou",
+   "ini": 6.24,
+   "fim": 6.56,
+   "frase": 4
+  },
+  {
+   "p": "osso",
+   "ini": 6.68,
+   "fim": 6.88,
+   "frase": 4
+  },
+  {
+   "p": "de",
+   "ini": 6.92,
+   "fim": 6.96,
+   "frase": 4
+  },
+  {
+   "p": "jumento.",
+   "ini": 7.04,
+   "fim": 7.92,
+   "frase": 4
+  },
+  {
+   "p": "E",
+   "ini": 7.96,
+   "fim": 8.0,
+   "frase": 5
+  },
+  {
+   "p": "um",
+   "ini": 8.16,
+   "fim": 8.24,
+   "frase": 5
+  },
+  {
+   "p": "tava",
+   "ini": 8.4,
+   "fim": 8.56,
+   "frase": 5
+  },
+  {
+   "p": "escondido.",
+   "ini": 8.64,
+   "fim": 9.68,
+   "frase": 5
+  },
+  {
+   "p": "Só",
+   "ini": 9.76,
+   "fim": 9.92,
+   "frase": 6
+  },
+  {
+   "p": "um",
+   "ini": 10.08,
+   "fim": 10.16,
+   "frase": 6
+  },
+  {
+   "p": "venceu",
+   "ini": 10.24,
+   "fim": 10.6,
+   "frase": 6
+  },
+  {
+   "p": "um",
+   "ini": 10.64,
+   "fim": 10.72,
+   "frase": 6
+  },
+  {
+   "p": "exército",
+   "ini": 10.84,
+   "fim": 11.36,
+   "frase": 6
+  },
+  {
+   "p": "com",
+   "ini": 11.4,
+   "fim": 11.44,
+   "frase": 6
+  },
+  {
+   "p": "as",
+   "ini": 11.52,
+   "fim": 11.6,
+   "frase": 6
+  },
+  {
+   "p": "mãos",
+   "ini": 11.68,
+   "fim": 11.84,
+   "frase": 6
+  },
+  {
+   "p": "ocupadas.",
+   "ini": 11.92,
+   "fim": 12.72,
+   "frase": 6
+  },
+  {
+   "p": "Adivinha",
+   "ini": 12.88,
+   "fim": 13.36,
+   "frase": 7
+  },
+  {
+   "p": "qual.",
+   "ini": 13.44,
+   "fim": 13.76,
+   "frase": 7
+  },
+  {
+   "p": "O",
+   "ini": 14.24,
+   "fim": 14.32,
+   "frase": 8
+  },
+  {
+   "p": "canhoto",
+   "ini": 14.4,
+   "fim": 14.88,
+   "frase": 8
+  },
+  {
+   "p": "enganou",
+   "ini": 15.04,
+   "fim": 15.28,
+   "frase": 8
+  },
+  {
+   "p": "um",
+   "ini": 15.36,
+   "fim": 15.44,
+   "frase": 8
+  },
+  {
+   "p": "rei.",
+   "ini": 15.6,
+   "fim": 16.16,
+   "frase": 8
+  },
+  {
+   "p": "A",
+   "ini": 16.2,
+   "fim": 16.24,
+   "frase": 9
+  },
+  {
+   "p": "espada",
+   "ini": 16.32,
+   "fim": 16.8,
+   "frase": 9
+  },
+  {
+   "p": "tava",
+   "ini": 16.84,
+   "fim": 17.04,
+   "frase": 9
+  },
+  {
+   "p": "do",
+   "ini": 17.12,
+   "fim": 17.2,
+   "frase": 9
+  },
+  {
+   "p": "lado",
+   "ini": 17.28,
+   "fim": 17.44,
+   "frase": 9
+  },
+  {
+   "p": "que",
+   "ini": 17.52,
+   "fim": 17.6,
+   "frase": 9
+  },
+  {
+   "p": "ninguém",
+   "ini": 17.76,
+   "fim": 18.04,
+   "frase": 9
+  },
+  {
+   "p": "esperava.",
+   "ini": 18.08,
+   "fim": 18.92,
+   "frase": 9
+  },
+  {
+   "p": "O",
+   "ini": 19.12,
+   "fim": 19.2,
+   "frase": 10
+  },
+  {
+   "p": "da",
+   "ini": 19.28,
+   "fim": 19.36,
+   "frase": 10
+  },
+  {
+   "p": "vara",
+   "ini": 19.44,
+   "fim": 19.76,
+   "frase": 10
+  },
+  {
+   "p": "derrubou",
+   "ini": 19.8,
+   "fim": 20.32,
+   "frase": 10
+  },
+  {
+   "p": "seiscentos.",
+   "ini": 20.4,
+   "fim": 21.28,
+   "frase": 10
+  },
+  {
+   "p": "O",
+   "ini": 21.6,
+   "fim": 21.68,
+   "frase": 11
+  },
+  {
+   "p": "do",
+   "ini": 21.76,
+   "fim": 21.84,
+   "frase": 11
+  },
+  {
+   "p": "osso,",
+   "ini": 21.92,
+   "fim": 22.48,
+   "frase": 11
+  },
+  {
+   "p": "mil.",
+   "ini": 22.56,
+   "fim": 22.96,
+   "frase": 11
+  },
+  {
+   "p": "Só",
+   "ini": 23.36,
+   "fim": 23.44,
+   "frase": 12
+  },
+  {
+   "p": "que",
+   "ini": 23.48,
+   "fim": 23.52,
+   "frase": 12
+  },
+  {
+   "p": "os",
+   "ini": 23.6,
+   "fim": 23.68,
+   "frase": 12
+  },
+  {
+   "p": "dois",
+   "ini": 23.76,
+   "fim": 24.0,
+   "frase": 12
+  },
+  {
+   "p": "tavam",
+   "ini": 24.08,
+   "fim": 24.32,
+   "frase": 12
+  },
+  {
+   "p": "com",
+   "ini": 24.4,
+   "fim": 24.48,
+   "frase": 12
+  },
+  {
+   "p": "a",
+   "ini": 24.507,
+   "fim": 24.533,
+   "frase": 12
+  },
+  {
+   "p": "arma",
+   "ini": 24.56,
+   "fim": 24.8,
+   "frase": 12
+  },
+  {
+   "p": "na",
+   "ini": 24.84,
+   "fim": 24.88,
+   "frase": 12
+  },
+  {
+   "p": "mão.",
+   "ini": 24.96,
+   "fim": 25.2,
+   "frase": 12
+  },
+  {
+   "p": "O",
+   "ini": 25.68,
+   "fim": 25.76,
+   "frase": 13
+  },
+  {
+   "p": "escondido?",
+   "ini": 25.84,
+   "fim": 26.4,
+   "frase": 13
+  },
+  {
+   "p": "Gideão.",
+   "ini": 26.88,
+   "fim": 27.52,
+   "frase": 13
+  },
+  {
+   "p": "Ele",
+   "ini": 27.92,
+   "fim": 28.08,
+   "frase": 14
+  },
+  {
+   "p": "tinha",
+   "ini": 28.16,
+   "fim": 28.4,
+   "frase": 14
+  },
+  {
+   "p": "trinta",
+   "ini": 28.56,
+   "fim": 28.88,
+   "frase": 14
+  },
+  {
+   "p": "e",
+   "ini": 28.96,
+   "fim": 29.04,
+   "frase": 14
+  },
+  {
+   "p": "dois",
+   "ini": 29.08,
+   "fim": 29.2,
+   "frase": 14
+  },
+  {
+   "p": "mil",
+   "ini": 29.44,
+   "fim": 29.6,
+   "frase": 14
+  },
+  {
+   "p": "homens.",
+   "ini": 29.68,
+   "fim": 30.32,
+   "frase": 14
+  },
+  {
+   "p": "Deus",
+   "ini": 30.48,
+   "fim": 30.8,
+   "frase": 15
+  },
+  {
+   "p": "achou",
+   "ini": 30.88,
+   "fim": 31.12,
+   "frase": 15
+  },
+  {
+   "p": "muito.",
+   "ini": 31.28,
+   "fim": 31.76,
+   "frase": 15
+  },
+  {
+   "p": "Sobraram",
+   "ini": 32.08,
+   "fim": 32.64,
+   "frase": 16
+  },
+  {
+   "p": "trezentos.",
+   "ini": 32.72,
+   "fim": 33.64,
+   "frase": 16
+  },
+  {
+   "p": "Numa",
+   "ini": 33.84,
+   "fim": 34.08,
+   "frase": 17
+  },
+  {
+   "p": "mão,",
+   "ini": 34.16,
+   "fim": 34.56,
+   "frase": 17
+  },
+  {
+   "p": "uma",
+   "ini": 34.64,
+   "fim": 34.72,
+   "frase": 17
+  },
+  {
+   "p": "tocha.",
+   "ini": 34.88,
+   "fim": 35.52,
+   "frase": 17
+  },
+  {
+   "p": "Na",
+   "ini": 35.56,
+   "fim": 35.6,
+   "frase": 17
+  },
+  {
+   "p": "outra,",
+   "ini": 35.68,
+   "fim": 36.16,
+   "frase": 17
+  },
+  {
+   "p": "uma",
+   "ini": 36.24,
+   "fim": 36.32,
+   "frase": 17
+  },
+  {
+   "p": "corneta.",
+   "ini": 36.4,
+   "fim": 37.28,
+   "frase": 17
+  },
+  {
+   "p": "Eles",
+   "ini": 37.32,
+   "fim": 37.52,
+   "frase": 18
+  },
+  {
+   "p": "tocaram,",
+   "ini": 37.6,
+   "fim": 38.32,
+   "frase": 18
+  },
+  {
+   "p": "gritaram",
+   "ini": 38.36,
+   "fim": 38.96,
+   "frase": 18
+  },
+  {
+   "p": "e",
+   "ini": 39.2,
+   "fim": 39.24,
+   "frase": 18
+  },
+  {
+   "p": "ficaram",
+   "ini": 39.28,
+   "fim": 39.68,
+   "frase": 18
+  },
+  {
+   "p": "parados.",
+   "ini": 39.76,
+   "fim": 40.56,
+   "frase": 18
+  },
+  {
+   "p": "E",
+   "ini": 40.6,
+   "fim": 40.64,
+   "frase": 19
+  },
+  {
+   "p": "o",
+   "ini": 40.68,
+   "fim": 40.72,
+   "frase": 19
+  },
+  {
+   "p": "inimigo",
+   "ini": 40.76,
+   "fim": 41.2,
+   "frase": 19
+  },
+  {
+   "p": "fugiu.",
+   "ini": 41.28,
+   "fim": 42.16,
+   "frase": 19
+  },
+  {
+   "p": "Pra",
+   "ini": 42.213,
+   "fim": 42.32,
+   "frase": 20
+  },
+  {
+   "p": "mim,",
+   "ini": 42.4,
+   "fim": 42.8,
+   "frase": 20
+  },
+  {
+   "p": "às",
+   "ini": 42.84,
+   "fim": 42.96,
+   "frase": 20
+  },
+  {
+   "p": "vezes",
+   "ini": 43.04,
+   "fim": 43.36,
+   "frase": 20
+  },
+  {
+   "p": "Deus",
+   "ini": 43.4,
+   "fim": 43.68,
+   "frase": 20
+  },
+  {
+   "p": "tira",
+   "ini": 43.72,
+   "fim": 43.92,
+   "frase": 20
+  },
+  {
+   "p": "gente",
+   "ini": 44.0,
+   "fim": 44.32,
+   "frase": 20
+  },
+  {
+   "p": "do",
+   "ini": 44.36,
+   "fim": 44.4,
+   "frase": 20
+  },
+  {
+   "p": "seu",
+   "ini": 44.48,
+   "fim": 44.64,
+   "frase": 20
+  },
+  {
+   "p": "lado",
+   "ini": 44.747,
+   "fim": 44.96,
+   "frase": 20
+  },
+  {
+   "p": "pra",
+   "ini": 45.04,
+   "fim": 45.12,
+   "frase": 20
+  },
+  {
+   "p": "você",
+   "ini": 45.16,
+   "fim": 45.44,
+   "frase": 20
+  },
+  {
+   "p": "ver",
+   "ini": 45.52,
+   "fim": 45.76,
+   "frase": 20
+  },
+  {
+   "p": "quem",
+   "ini": 45.813,
+   "fim": 45.92,
+   "frase": 20
+  },
+  {
+   "p": "tava",
+   "ini": 46.0,
+   "fim": 46.24,
+   "frase": 20
+  },
+  {
+   "p": "lutando.",
+   "ini": 46.32,
+   "fim": 47.2,
+   "frase": 20
+  },
+  {
+   "p": "E",
+   "ini": 47.24,
+   "fim": 47.28,
+   "frase": 21
+  },
+  {
+   "p": "você,",
+   "ini": 47.36,
+   "fim": 48.0,
+   "frase": 21
+  },
+  {
+   "p": "qual",
+   "ini": 48.12,
+   "fim": 48.24,
+   "frase": 21
+  },
+  {
+   "p": "dos",
+   "ini": 48.32,
+   "fim": 48.4,
+   "frase": 21
+  },
+  {
+   "p": "quatro",
+   "ini": 48.48,
+   "fim": 48.72,
+   "frase": 21
+  },
+  {
+   "p": "escolheria?",
+   "ini": 48.8,
+   "fim": 49.387,
+   "frase": 21
+  }
+ ]
+}

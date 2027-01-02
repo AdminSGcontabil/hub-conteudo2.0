@@ -1,0 +1,10 @@
+// capa do ep. 6: o corredor 4 com o vidro de veneno no alto dos caixotes. Nao conta quem ganhou
+#pragma once
+#include "cenas.hpp"
+#include "capa.hpp"
+inline vector<Clipe> cenas() { Clipe k = capa_([](Mundo& m) { estadio(m, [](double) { return 1.; }, false);
+  const char* K[4] = {"#E0A23A", "#4E9A5A", "#C8643A", "#D8B860"}; auto cx = [&](double x, double y, double z, double w, double h, double g, int c) { No* v = m.vazio({x, y, z}); v->l = lugar({x, y, z}, {0, 0, g}); m.contorna(m.caixa({w, .9, h - .02}, {0, 0, h / 2}, TB(K[c % 4], 1.9), {.bis = .03, .pai = v, .eixo = 0}), 3.6); for (int s : {-1, 1}) m.contorna(m.caixa({.12, .95, h + .01}, {s * w * .42, 0, h / 2}, tinta3("#4A3A24", .6), {.bis = .02, .pai = v}), 2); auto t = mdesenho(300, 300, [](Canvas& c, int) { c.drawRect(0, 0, 300, 300, F("#FFF8E0")); c.drawPath(ret(10, 10, 290, 290, 10), S(12, "#D8241F")); c.translate(150, 160); c.scale(430); veneno_(c, .85); }); m.tela({0, -.48, h * .47}, .62, .62, t, {.pai = v}); };
+  int c = 0; for (int l = 0; l < 3; l++) { int n = 5 - l * 2 + (l == 2 ? 1 : 0); for (int i = 0; i < n; i++) cx((i - (n - 1) / 2.) * 1.42 + .06 * ((i + l) % 2), 1.5 + l * .32 + .05 * (i % 2), l * .905, 1.38, .895, .05 * ((i * 2 + l) % 3 - 1), c++ + l); } }, [](Quadro& Q, int q) {
+  static const Ator w = atua("c4", V3(0, 1.95, CAPA_TOPO + .10), {{-40, "tonto"}}, -40, 70, Op().U(1.10).pisca(false).anda(false).chao(CAPA_TOPO + .10).sem(8).frente(na(1, [](Canvas& c, const EmCena&) { c.translate(.02, -.18); c.rotate(12); veneno_(c, 1.75); })), {{-40, G().E(-.72, -.30).D(.86, -.28)}});
+  { Visto v = Q.proj(q, V3(0, 2.0, 4.4)); Q.brilho(v.p.x, v.p.y, 420, "#FFF0A0", .45); } pinta(Q, q, w, os_tres()); frase(Q, "TOMOU VENENO", 930, "E CORREU", 850); }, "praca"); k.tons.ar = {"", 0, 1, 0}; return {k}; }
+inline vector<Emenda> trocas() { return {}; }
