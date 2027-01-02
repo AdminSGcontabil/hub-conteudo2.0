@@ -22,5 +22,5 @@
 - O soco: mostrar só a reação, sem sangue.
 
 ## Frase final
-- Em teste (C): "Pra mim, aquele olhar doeu mais que qualquer bronca."
-- Guardada (A, escolhida antes): "Pra mim, o galo não cantou pra envergonhar Pedro. Cantou pra ele lembrar que tinha volta."
+- Escolhida pelo usuário (C): "Pra mim, aquele olhar doeu mais que qualquer bronca."
+- Reserva (A): "Pra mim, o galo não cantou pra envergonhar Pedro. Cantou pra ele lembrar que tinha volta."
