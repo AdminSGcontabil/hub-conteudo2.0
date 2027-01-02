@@ -47,7 +47,7 @@ struct Quadro {
   double e = 1, desl = 0; int W = 0, H = 0, q = 0; const Clipe* P = nullptr; V3 sol{-.5, .4, -.75}; V2 luz2d{-.5, -.8}; Tons tons;
   /// comeca o quadro q do clipe: cor = imagem do cenario, dist = distancia em metros (pode ser vazia)
   void comeca(const Clipe& c, int quadro, Img cor, Img dist = {}) {
-    a = std::move(cor); z = std::move(dist); zf = z; top = {}; W = a.w; H = a.h; e = W / 1080.; q = quadro; P = &c; sol = c.sol; tons = c.tons; nc = 0; Cam k = cam(q); V3 s = -sol; V2 l{ponto(s, k.R.a), ponto(s, k.R.b)}; luz2d = tam(l) > .25 ? l : V2{-.5, -.8};
+    a = std::move(cor); z = std::move(dist); zf = z; top = {}; W = a.w; H = a.h; e = W / double(LARG_); q = quadro; P = &c; sol = c.sol; tons = c.tons; nc = 0; Cam k = cam(q); V3 s = -sol; V2 l{ponto(s, k.R.a), ponto(s, k.R.b)}; luz2d = tam(l) > .25 ? l : V2{-.5, -.8};
   }
   Cam cam(double qq) const { qq += desl; for (int i = 0; i < min(nc, 2); i++) if (cq[i] == qq) return cc[i]; int i = nc++ & 1; cq[i] = qq; return cc[i] = posec(*P, qq); }
   Visto proj(double qq, const V3& p) const { return projeta(cam(qq), p); }
@@ -96,7 +96,7 @@ struct Quadro {
 /// texto com contorno grosso, centrado em (x, y). Devolve a largura. larg = largura maxima (encolhe para caber)
 inline double letra(Canvas& c, const string& s, double x, double y, double t, const string& cor = "#FFFFFF", double larg = 0, double esp = .16, const string& borda = "#1A1420", double ancora = .5, double alfa = 1) { const Fonte& f = fonte_letreiro(); double w = f.largura(s, t); if (larg > 0 && w > larg) { t *= larg / w; w = larg; } Path p = f.texto(s, x - w * ancora, y + t * .36, t); if (esp > 0) c.drawPath(p, S(t * esp, borda, alfa)); c.drawPath(p, F(cor, alfa)); return w; }
 /// segura o letreiro inteiro dentro da tela enquanto o alvo dele estiver por perto
-inline double cabe(double x, const string& txt, double t, double larg = 0, double folga = 34) { double m = fonte_letreiro().largura(txt, t); m = (larg > 0 ? min(m, larg) : m) / 2 + t * .08 + folga; return m < 540 && x > -m && x < 1080 + m ? limita(x, m, 1080 - m) : x; }
+inline double cabe(double x, const string& txt, double t, double larg = 0, double folga = 34) { double m = fonte_letreiro().largura(txt, t); m = (larg > 0 ? min(m, larg) : m) / 2 + t * .08 + folga; return m < MEIOX_ && x > -m && x < LARG_ + m ? limita(x, m, LARG_ - m) : x; }
 inline void titulo(Quadro& Q, double q, double q0, double q1, const string& txt, V2 xy, double t = 190, const string& cor = "#FFD23E") { if (q < q0 || q >= q1) return; double k = salta(q - q0, .7, .35, .55), X = cabe(xy.x, txt, t * k, 900 * k); Q.pinta([&](Canvas& c) { c.translate(X, xy.y); c.scale(k); letra(c, txt, 0, 0, t, cor, 900); }, min(1., (q1 - q) / 6)); }
 /// texto grande que salta, de q0 a q1. Com V2, preso na tela; com V3, preso num ponto do mundo
 inline void titulo(Quadro& Q, double q, double q0, double q1, const string& txt, V3 P, double t = 190, const string& cor = "#FFD23E") { if (q >= q0 && q < q1) titulo(Q, q, q0, q1, txt, Q.proj(q, P).p, t, cor); }

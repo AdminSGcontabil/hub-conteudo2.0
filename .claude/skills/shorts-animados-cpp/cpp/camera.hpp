@@ -1,5 +1,12 @@
 // camera.hpp : o clipe (uma cena), as chaves de camera e o caminho continuo dela.
 #pragma once
+// tamanho da tela em px. Em pe: 1080 x 1920. Video deitado: escreva #define DEITADO antes de incluir historia.hpp
+#ifdef DEITADO
+constexpr int LARG_ = 1920, ALT_ = 1080;
+#else
+constexpr int LARG_ = 1080, ALT_ = 1920;
+#endif
+constexpr double MEIOX_ = LARG_ / 2., MEIOY_ = ALT_ / 2.;
 #include "base.hpp"
 struct Quadro; struct Mundo;                                   // efeitos.hpp e mundo.hpp
 /// C = lugar; R = colunas (direita, baixo, frente); f = lente em px de 1080; F = distancia do foco
@@ -40,4 +47,4 @@ struct Passo { double q; V3 p; Bez c = EASE; };
 inline V3 entre(const vector<Passo>& K, double q) { if (q <= K[0].q) return K[0].p; for (size_t i = 1; i < K.size(); i++) if (q <= K[i].q) return mistura(K[i - 1].p, K[i].p, bez((q - K[i - 1].q) / (K[i].q - K[i - 1].q), K[i].c)); return K.back().p; }
 /// onde o ponto do mundo cai na tela (px de 1080 x 1920) e a que distancia
 struct Visto { V2 p; double z, f; };
-inline Visto projeta(const Cam& c, const V3& P) { V3 d = P - c.C; double x = ponto(d, c.R.a), y = ponto(d, c.R.b), z = ponto(d, c.R.c), k = max(z, 1e-3); return {{c.f * x / k + 540, c.f * y / k + 960}, z, c.f}; }
+inline Visto projeta(const Cam& c, const V3& P) { V3 d = P - c.C; double x = ponto(d, c.R.a), y = ponto(d, c.R.b), z = ponto(d, c.R.c), k = max(z, 1e-3); return {{c.f * x / k + MEIOX_, c.f * y / k + MEIOY_}, z, c.f}; }

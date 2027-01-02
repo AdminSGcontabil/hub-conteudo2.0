@@ -20,3 +20,7 @@
 - Ligar as três perguntas às três negações é leitura comum, mas João não afirma isso. O roteiro diz "João não explica".
 - "Triste a ponto de morrer", a prisão e o soco: sem piada. Humor só na orelha e no lençol, e leve.
 - O soco: mostrar só a reação, sem sangue.
+
+## Frase final
+- Em teste (C): "Pra mim, aquele olhar doeu mais que qualquer bronca."
+- Guardada (A, escolhida antes): "Pra mim, o galo não cantou pra envergonhar Pedro. Cantou pra ele lembrar que tinha volta."
